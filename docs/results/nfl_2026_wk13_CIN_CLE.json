@@ -13,6 +13,1676 @@
   "qb_out_diff": 0.0,
   "win_prob_model": "elo+qb1",
   "market_home_prob": 0.2563,
-  "graded": false,
-  "actual": null
+  "graded": true,
+  "actual": {
+    "away_score": 10,
+    "home_score": 27,
+    "winner": "CLE",
+    "model_pick": "CIN",
+    "model_correct": false,
+    "market_pick": "CIN",
+    "market_correct": false
+  },
+  "graded_at": "2026-12-06T22:11:39",
+  "props_graded": [
+    {
+      "section": "Passing",
+      "player": "Joe Burrow",
+      "player_id": "00-0036442",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Passing Yds",
+      "line": 275.5,
+      "projected": 275.3,
+      "model_over_prob": 0.51,
+      "ladder": [
+        {
+          "line": 200.0,
+          "over_prob": 0.755,
+          "over_prob_raw": 0.809
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.68,
+          "over_prob_raw": 0.721
+        },
+        {
+          "line": 250.0,
+          "over_prob": 0.598,
+          "over_prob_raw": 0.616
+        },
+        {
+          "line": 275.0,
+          "over_prob": 0.512,
+          "over_prob_raw": 0.501
+        },
+        {
+          "line": 300.0,
+          "over_prob": 0.426,
+          "over_prob_raw": 0.387
+        },
+        {
+          "line": 325.0,
+          "over_prob": 0.342,
+          "over_prob_raw": 0.282
+        },
+        {
+          "line": 350.0,
+          "over_prob": 0.263,
+          "over_prob_raw": 0.192
+        }
+      ],
+      "model_over_prob_raw": 0.499,
+      "actual_value": 306.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Joe Burrow",
+      "player_id": "00-0036442",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Passing TDs",
+      "line": 2.0,
+      "projected": 2.1,
+      "model_over_prob": 0.357,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Joe Burrow",
+      "player_id": "00-0036442",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Completions",
+      "line": 24.0,
+      "projected": 24.1,
+      "model_over_prob": 0.506,
+      "actual_value": 24.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Joe Burrow",
+      "player_id": "00-0036442",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Pass Attempts",
+      "line": 33.5,
+      "projected": 33.6,
+      "model_over_prob": 0.504,
+      "actual_value": 46.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Joe Burrow",
+      "player_id": "00-0036442",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Rushing Yds",
+      "line": 11.5,
+      "projected": 11.7,
+      "model_over_prob": 0.415,
+      "model_over_prob_raw": 0.374,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Chase Brown",
+      "player_id": "00-0038597",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Rushing Yds",
+      "line": 39.5,
+      "projected": 39.6,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 25.0,
+          "over_prob": 0.678,
+          "over_prob_raw": 0.718
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.598,
+          "over_prob_raw": 0.616
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.498,
+          "over_prob_raw": 0.483
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.413,
+          "over_prob_raw": 0.371
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.363,
+          "over_prob_raw": 0.308
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.321,
+          "over_prob_raw": 0.257
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.284,
+          "over_prob_raw": 0.215
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": 26.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Chase Brown",
+      "player_id": "00-0038597",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Carries",
+      "line": 11.0,
+      "projected": 10.8,
+      "model_over_prob": 0.392,
+      "actual_value": 4.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Chase Brown",
+      "player_id": "00-0038597",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Anytime TD",
+      "model_prob": 0.365,
+      "trailing_n": 8,
+      "opp_per_gm": 16.6,
+      "dk_odds": 120,
+      "dk_implied_prob": 0.4545,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Chase Brown",
+      "player_id": "00-0038597",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Rush + Rec Yds",
+      "line": 68.0,
+      "projected": 67.9,
+      "model_over_prob": 0.432,
+      "ladder": [
+        {
+          "line": 55.0,
+          "over_prob": 0.611,
+          "over_prob_raw": 0.633
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.537,
+          "over_prob_raw": 0.535
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.465,
+          "over_prob_raw": 0.439
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.412,
+          "over_prob_raw": 0.37
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.372,
+          "over_prob_raw": 0.319
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.337,
+          "over_prob_raw": 0.276
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.303,
+          "over_prob_raw": 0.237
+        }
+      ],
+      "model_over_prob_raw": 0.396,
+      "actual_value": 63.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Chase Brown",
+      "player_id": "00-0038597",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Receiving Yds",
+      "line": 36.5,
+      "projected": 36.4,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 20.0,
+          "over_prob": 0.749,
+          "over_prob_raw": 0.802
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.667,
+          "over_prob_raw": 0.704
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.563,
+          "over_prob_raw": 0.569
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.442,
+          "over_prob_raw": 0.409
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.369,
+          "over_prob_raw": 0.315
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.317,
+          "over_prob_raw": 0.253
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.275,
+          "over_prob_raw": 0.205
+        }
+      ],
+      "model_over_prob_raw": 0.373,
+      "actual_value": 37.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Chase Brown",
+      "player_id": "00-0038597",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Receptions",
+      "line": 4.5,
+      "projected": 4.5,
+      "model_over_prob": 0.445,
+      "actual_value": 4.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Samaje Perine",
+      "player_id": "00-0033526",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Rushing Yds",
+      "line": 34.0,
+      "projected": 33.8,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 20.0,
+          "over_prob": 0.665,
+          "over_prob_raw": 0.702
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.584,
+          "over_prob_raw": 0.597
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.483,
+          "over_prob_raw": 0.462
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.404,
+          "over_prob_raw": 0.359
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.356,
+          "over_prob_raw": 0.299
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.315,
+          "over_prob_raw": 0.25
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.279,
+          "over_prob_raw": 0.21
+        }
+      ],
+      "model_over_prob_raw": 0.374,
+      "actual_value": 17.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Samaje Perine",
+      "player_id": "00-0033526",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Carries",
+      "line": 8.5,
+      "projected": 8.3,
+      "model_over_prob": 0.397,
+      "actual_value": 7.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Samaje Perine",
+      "player_id": "00-0033526",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Anytime TD",
+      "model_prob": 0.297,
+      "trailing_n": 8,
+      "opp_per_gm": 9.2,
+      "dk_odds": 230,
+      "dk_implied_prob": 0.303,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Samaje Perine",
+      "player_id": "00-0033526",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Rush + Rec Yds",
+      "line": 45.0,
+      "projected": 45.0,
+      "model_over_prob": 0.434,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.64,
+          "over_prob_raw": 0.67
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.568,
+          "over_prob_raw": 0.576
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.495,
+          "over_prob_raw": 0.478
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.434,
+          "over_prob_raw": 0.398
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.39,
+          "over_prob_raw": 0.342
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.351,
+          "over_prob_raw": 0.293
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.316,
+          "over_prob_raw": 0.252
+        }
+      ],
+      "model_over_prob_raw": 0.398,
+      "actual_value": 17.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Samaje Perine",
+      "player_id": "00-0033526",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Receiving Yds",
+      "line": 13.5,
+      "projected": 13.5,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.607,
+          "over_prob_raw": 0.628
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.492,
+          "over_prob_raw": 0.474
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.394,
+          "over_prob_raw": 0.347
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.337,
+          "over_prob_raw": 0.276
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.291,
+          "over_prob_raw": 0.223
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.253,
+          "over_prob_raw": 0.182
+        }
+      ],
+      "model_over_prob_raw": 0.375,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Samaje Perine",
+      "player_id": "00-0033526",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Receptions",
+      "line": 1.5,
+      "projected": 1.3,
+      "model_over_prob": 0.36,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Ja'Marr Chase",
+      "player_id": "00-0036900",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Receiving Yds",
+      "line": 78.0,
+      "projected": 78.0,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 65.0,
+          "over_prob": 0.693,
+          "over_prob_raw": 0.737
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.597,
+          "over_prob_raw": 0.614
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.478,
+          "over_prob_raw": 0.456
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.387,
+          "over_prob_raw": 0.338
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.332,
+          "over_prob_raw": 0.27
+        },
+        {
+          "line": 90.0,
+          "over_prob": 0.286,
+          "over_prob_raw": 0.218
+        },
+        {
+          "line": 95.0,
+          "over_prob": 0.249,
+          "over_prob_raw": 0.178
+        }
+      ],
+      "model_over_prob_raw": 0.374,
+      "actual_value": 172.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Ja'Marr Chase",
+      "player_id": "00-0036900",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Receptions",
+      "line": 6.0,
+      "projected": 5.8,
+      "model_over_prob": 0.363,
+      "actual_value": 12.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Ja'Marr Chase",
+      "player_id": "00-0036900",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Anytime TD",
+      "model_prob": 0.339,
+      "trailing_n": 8,
+      "opp_per_gm": 9.5,
+      "dk_odds": -110,
+      "dk_implied_prob": 0.5238,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Tee Higgins",
+      "player_id": "00-0036410",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Receiving Yds",
+      "line": 70.5,
+      "projected": 70.4,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 55.0,
+          "over_prob": 0.733,
+          "over_prob_raw": 0.784
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.648,
+          "over_prob_raw": 0.68
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.538,
+          "over_prob_raw": 0.536
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.423,
+          "over_prob_raw": 0.384
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.357,
+          "over_prob_raw": 0.301
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.308,
+          "over_prob_raw": 0.242
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.267,
+          "over_prob_raw": 0.197
+        }
+      ],
+      "model_over_prob_raw": 0.373,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Tee Higgins",
+      "player_id": "00-0036410",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Receptions",
+      "line": 5.0,
+      "projected": 5.0,
+      "model_over_prob": 0.381,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Tee Higgins",
+      "player_id": "00-0036410",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Anytime TD",
+      "model_prob": 0.338,
+      "trailing_n": 8,
+      "opp_per_gm": 7.5,
+      "dk_odds": 125,
+      "dk_implied_prob": 0.4444,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Andrei Iosivas",
+      "player_id": "00-0038619",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Receiving Yds",
+      "line": 19.5,
+      "projected": 19.7,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.722,
+          "over_prob_raw": 0.771
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.633,
+          "over_prob_raw": 0.661
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.52,
+          "over_prob_raw": 0.512
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.411,
+          "over_prob_raw": 0.368
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.35,
+          "over_prob_raw": 0.292
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.301,
+          "over_prob_raw": 0.234
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.261,
+          "over_prob_raw": 0.19
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": 45.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Andrei Iosivas",
+      "player_id": "00-0038619",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Receptions",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.496,
+      "actual_value": 3.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Andrei Iosivas",
+      "player_id": "00-0038619",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Anytime TD",
+      "model_prob": 0.123,
+      "trailing_n": 8,
+      "opp_per_gm": 2.6,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Mike Gesicki",
+      "player_id": "00-0034829",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Receiving Yds",
+      "line": 26.5,
+      "projected": 26.5,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.749,
+          "over_prob_raw": 0.802
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.668,
+          "over_prob_raw": 0.705
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.564,
+          "over_prob_raw": 0.57
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.443,
+          "over_prob_raw": 0.41
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.37,
+          "over_prob_raw": 0.316
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.318,
+          "over_prob_raw": 0.254
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.275,
+          "over_prob_raw": 0.205
+        }
+      ],
+      "model_over_prob_raw": 0.373,
+      "actual_value": 12.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Mike Gesicki",
+      "player_id": "00-0034829",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Receptions",
+      "line": 2.0,
+      "projected": 2.1,
+      "model_over_prob": 0.356,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Mike Gesicki",
+      "player_id": "00-0034829",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Anytime TD",
+      "model_prob": 0.228,
+      "trailing_n": 8,
+      "opp_per_gm": 3.2,
+      "dk_odds": 215,
+      "dk_implied_prob": 0.3175,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Evan McPherson",
+      "player_id": "00-0036854",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.6,
+      "model_over_prob": 0.468,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Evan McPherson",
+      "player_id": "00-0036854",
+      "team": "CIN",
+      "opp": "CLE",
+      "market": "Kicking Points",
+      "line": 7.5,
+      "projected": 7.4,
+      "model_over_prob": 0.461,
+      "actual_value": 4.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Deshaun Watson",
+      "player_id": "00-0033537",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Passing Yds",
+      "line": 229.5,
+      "projected": 229.7,
+      "model_over_prob": 0.512,
+      "ladder": [
+        {
+          "line": 150.0,
+          "over_prob": 0.768,
+          "over_prob_raw": 0.823
+        },
+        {
+          "line": 175.0,
+          "over_prob": 0.694,
+          "over_prob_raw": 0.738
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.613,
+          "over_prob_raw": 0.635
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.528,
+          "over_prob_raw": 0.522
+        },
+        {
+          "line": 250.0,
+          "over_prob": 0.441,
+          "over_prob_raw": 0.407
+        },
+        {
+          "line": 275.0,
+          "over_prob": 0.356,
+          "over_prob_raw": 0.299
+        },
+        {
+          "line": 300.0,
+          "over_prob": 0.277,
+          "over_prob_raw": 0.207
+        }
+      ],
+      "model_over_prob_raw": 0.501,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Passing",
+      "player": "Deshaun Watson",
+      "player_id": "00-0033537",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Passing TDs",
+      "line": 1.0,
+      "projected": 1.0,
+      "model_over_prob": 0.266,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Passing",
+      "player": "Deshaun Watson",
+      "player_id": "00-0033537",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Completions",
+      "line": 20.5,
+      "projected": 20.6,
+      "model_over_prob": 0.504,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Passing",
+      "player": "Deshaun Watson",
+      "player_id": "00-0033537",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Pass Attempts",
+      "line": 33.0,
+      "projected": 33.2,
+      "model_over_prob": 0.508,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Deshaun Watson",
+      "player_id": "00-0033537",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Rushing Yds",
+      "line": 29.0,
+      "projected": 28.8,
+      "model_over_prob": 0.408,
+      "model_over_prob_raw": 0.364,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Quinshon Judkins",
+      "player_id": "00-0040784",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Rushing Yds",
+      "line": 52.0,
+      "projected": 52.1,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 35.0,
+          "over_prob": 0.713,
+          "over_prob_raw": 0.76
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.64,
+          "over_prob_raw": 0.67
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.549,
+          "over_prob_raw": 0.551
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.451,
+          "over_prob_raw": 0.42
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.386,
+          "over_prob_raw": 0.337
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.341,
+          "over_prob_raw": 0.281
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.302,
+          "over_prob_raw": 0.236
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": 57.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Quinshon Judkins",
+      "player_id": "00-0040784",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Carries",
+      "line": 14.0,
+      "projected": 14.2,
+      "model_over_prob": 0.436,
+      "actual_value": 12.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Quinshon Judkins",
+      "player_id": "00-0040784",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Anytime TD",
+      "model_prob": 0.374,
+      "trailing_n": 8,
+      "opp_per_gm": 17.2,
+      "dk_odds": 145,
+      "dk_implied_prob": 0.4082,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Quinshon Judkins",
+      "player_id": "00-0040784",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Rush + Rec Yds",
+      "line": 68.5,
+      "projected": 68.6,
+      "model_over_prob": 0.435,
+      "ladder": [
+        {
+          "line": 55.0,
+          "over_prob": 0.621,
+          "over_prob_raw": 0.646
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.547,
+          "over_prob_raw": 0.548
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.474,
+          "over_prob_raw": 0.451
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.421,
+          "over_prob_raw": 0.381
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.378,
+          "over_prob_raw": 0.327
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.34,
+          "over_prob_raw": 0.28
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.308,
+          "over_prob_raw": 0.242
+        }
+      ],
+      "model_over_prob_raw": 0.399,
+      "actual_value": 84.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Quinshon Judkins",
+      "player_id": "00-0040784",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Receiving Yds",
+      "line": 19.0,
+      "projected": 18.9,
+      "model_over_prob": 0.414,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.708,
+          "over_prob_raw": 0.755
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.617,
+          "over_prob_raw": 0.64
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.501,
+          "over_prob_raw": 0.486
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.399,
+          "over_prob_raw": 0.353
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.341,
+          "over_prob_raw": 0.281
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.294,
+          "over_prob_raw": 0.226
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.255,
+          "over_prob_raw": 0.184
+        }
+      ],
+      "model_over_prob_raw": 0.372,
+      "actual_value": 27.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Quinshon Judkins",
+      "player_id": "00-0040784",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Receptions",
+      "line": 2.0,
+      "projected": 2.2,
+      "model_over_prob": 0.371,
+      "actual_value": 2.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Dylan Sampson",
+      "player_id": "00-0040162",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Rushing Yds",
+      "line": 21.0,
+      "projected": 21.1,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.7,
+          "over_prob_raw": 0.745
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.624,
+          "over_prob_raw": 0.65
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.529,
+          "over_prob_raw": 0.524
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.435,
+          "over_prob_raw": 0.399
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.378,
+          "over_prob_raw": 0.326
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.333,
+          "over_prob_raw": 0.272
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.295,
+          "over_prob_raw": 0.228
+        }
+      ],
+      "model_over_prob_raw": 0.38,
+      "actual_value": 25.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Dylan Sampson",
+      "player_id": "00-0040162",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Carries",
+      "line": 5.5,
+      "projected": 5.7,
+      "model_over_prob": 0.436,
+      "actual_value": 4.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Dylan Sampson",
+      "player_id": "00-0040162",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Anytime TD",
+      "model_prob": 0.154,
+      "trailing_n": 8,
+      "opp_per_gm": 9.6,
+      "dk_odds": 700,
+      "dk_implied_prob": 0.125,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Dylan Sampson",
+      "player_id": "00-0040162",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Rush + Rec Yds",
+      "line": 41.0,
+      "projected": 40.9,
+      "model_over_prob": 0.432,
+      "ladder": [
+        {
+          "line": 25.0,
+          "over_prob": 0.652,
+          "over_prob_raw": 0.686
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.583,
+          "over_prob_raw": 0.596
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.507,
+          "over_prob_raw": 0.495
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.443,
+          "over_prob_raw": 0.41
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.397,
+          "over_prob_raw": 0.351
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.358,
+          "over_prob_raw": 0.302
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.322,
+          "over_prob_raw": 0.259
+        }
+      ],
+      "model_over_prob_raw": 0.396,
+      "actual_value": 31.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Dylan Sampson",
+      "player_id": "00-0040162",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Receiving Yds",
+      "line": 25.0,
+      "projected": 24.8,
+      "model_over_prob": 0.413,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.724,
+          "over_prob_raw": 0.773
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.635,
+          "over_prob_raw": 0.664
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.524,
+          "over_prob_raw": 0.517
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.413,
+          "over_prob_raw": 0.371
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.352,
+          "over_prob_raw": 0.294
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.302,
+          "over_prob_raw": 0.235
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.263,
+          "over_prob_raw": 0.192
+        }
+      ],
+      "model_over_prob_raw": 0.371,
+      "actual_value": 6.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Dylan Sampson",
+      "player_id": "00-0040162",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.7,
+      "model_over_prob": 0.493,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Denzel Boston",
+      "player_id": "00-0041037",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Receiving Yds",
+      "line": 43.0,
+      "projected": 43.2,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.698,
+          "over_prob_raw": 0.742
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.602,
+          "over_prob_raw": 0.621
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.484,
+          "over_prob_raw": 0.464
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.39,
+          "over_prob_raw": 0.342
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.334,
+          "over_prob_raw": 0.273
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.288,
+          "over_prob_raw": 0.22
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.251,
+          "over_prob_raw": 0.18
+        }
+      ],
+      "model_over_prob_raw": 0.38,
+      "actual_value": 19.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Denzel Boston",
+      "player_id": "00-0041037",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.4,
+      "model_over_prob": 0.419,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Denzel Boston",
+      "player_id": "00-0041037",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Anytime TD",
+      "model_prob": 0.139,
+      "trailing_n": 8,
+      "opp_per_gm": 6.4,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "KC Concepcion",
+      "player_id": "00-0041547",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Receiving Yds",
+      "line": 48.0,
+      "projected": 47.9,
+      "model_over_prob": 0.414,
+      "ladder": [
+        {
+          "line": 35.0,
+          "over_prob": 0.692,
+          "over_prob_raw": 0.735
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.595,
+          "over_prob_raw": 0.612
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.476,
+          "over_prob_raw": 0.453
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.386,
+          "over_prob_raw": 0.337
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.331,
+          "over_prob_raw": 0.269
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.286,
+          "over_prob_raw": 0.218
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.249,
+          "over_prob_raw": 0.178
+        }
+      ],
+      "model_over_prob_raw": 0.372,
+      "actual_value": 84.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "KC Concepcion",
+      "player_id": "00-0041547",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Receptions",
+      "line": 4.0,
+      "projected": 3.8,
+      "model_over_prob": 0.34,
+      "actual_value": 3.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "KC Concepcion",
+      "player_id": "00-0041547",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Anytime TD",
+      "model_prob": 0.174,
+      "trailing_n": 8,
+      "opp_per_gm": 7.4,
+      "dk_odds": 265,
+      "dk_implied_prob": 0.274,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Jerry Jeudy",
+      "player_id": "00-0036407",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Receiving Yds",
+      "line": 34.5,
+      "projected": 34.6,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 20.0,
+          "over_prob": 0.719,
+          "over_prob_raw": 0.768
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.631,
+          "over_prob_raw": 0.658
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.516,
+          "over_prob_raw": 0.507
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.408,
+          "over_prob_raw": 0.365
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.348,
+          "over_prob_raw": 0.29
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.3,
+          "over_prob_raw": 0.233
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.26,
+          "over_prob_raw": 0.189
+        }
+      ],
+      "model_over_prob_raw": 0.376,
+      "actual_value": 12.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jerry Jeudy",
+      "player_id": "00-0036407",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.7,
+      "model_over_prob": 0.485,
+      "actual_value": 2.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jerry Jeudy",
+      "player_id": "00-0036407",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Anytime TD",
+      "model_prob": 0.119,
+      "trailing_n": 8,
+      "opp_per_gm": 4.4,
+      "dk_odds": 380,
+      "dk_implied_prob": 0.2083,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Harold Fannin Jr.",
+      "player_id": "00-0040663",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Receiving Yds",
+      "line": 50.0,
+      "projected": 49.9,
+      "model_over_prob": 0.414,
+      "ladder": [
+        {
+          "line": 35.0,
+          "over_prob": 0.724,
+          "over_prob_raw": 0.774
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.637,
+          "over_prob_raw": 0.666
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.525,
+          "over_prob_raw": 0.519
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.414,
+          "over_prob_raw": 0.372
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.352,
+          "over_prob_raw": 0.294
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.302,
+          "over_prob_raw": 0.236
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.263,
+          "over_prob_raw": 0.192
+        }
+      ],
+      "model_over_prob_raw": 0.372,
+      "actual_value": 61.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Harold Fannin Jr.",
+      "player_id": "00-0040663",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Receptions",
+      "line": 4.0,
+      "projected": 4.0,
+      "model_over_prob": 0.372,
+      "actual_value": 5.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Harold Fannin Jr.",
+      "player_id": "00-0040663",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Anytime TD",
+      "model_prob": 0.163,
+      "trailing_n": 8,
+      "opp_per_gm": 6.5,
+      "dk_odds": 270,
+      "dk_implied_prob": 0.2703,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Andre Szmyt",
+      "player_id": "00-0038428",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.501,
+      "actual_value": 2.0,
+      "hit": true
+    },
+    {
+      "section": "Kicking",
+      "player": "Andre Szmyt",
+      "player_id": "00-0038428",
+      "team": "CLE",
+      "opp": "CIN",
+      "market": "Kicking Points",
+      "line": 6.5,
+      "projected": 6.5,
+      "model_over_prob": 0.479,
+      "actual_value": 9.0,
+      "hit": true
+    }
+  ]
 }

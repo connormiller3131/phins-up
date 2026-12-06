@@ -13,6 +13,1643 @@
   "qb_out_diff": 0.0,
   "win_prob_model": "elo+qb1",
   "market_home_prob": 0.3085,
-  "graded": false,
-  "actual": null
+  "graded": true,
+  "actual": {
+    "away_score": 20,
+    "home_score": 12,
+    "winner": "DET",
+    "model_pick": "DET",
+    "model_correct": true,
+    "market_pick": "DET",
+    "market_correct": true
+  },
+  "graded_at": "2026-12-06T22:11:39",
+  "props_graded": [
+    {
+      "section": "Passing",
+      "player": "Jared Goff",
+      "player_id": "00-0033106",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Passing Yds",
+      "line": 250.5,
+      "projected": 250.3,
+      "model_over_prob": 0.51,
+      "ladder": [
+        {
+          "line": 175.0,
+          "over_prob": 0.755,
+          "over_prob_raw": 0.809
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.68,
+          "over_prob_raw": 0.721
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.598,
+          "over_prob_raw": 0.616
+        },
+        {
+          "line": 250.0,
+          "over_prob": 0.512,
+          "over_prob_raw": 0.501
+        },
+        {
+          "line": 275.0,
+          "over_prob": 0.426,
+          "over_prob_raw": 0.387
+        },
+        {
+          "line": 300.0,
+          "over_prob": 0.342,
+          "over_prob_raw": 0.282
+        },
+        {
+          "line": 325.0,
+          "over_prob": 0.263,
+          "over_prob_raw": 0.192
+        }
+      ],
+      "model_over_prob_raw": 0.499,
+      "actual_value": 258.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Jared Goff",
+      "player_id": "00-0033106",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Passing TDs",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.494,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Jared Goff",
+      "player_id": "00-0033106",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Completions",
+      "line": 20.0,
+      "projected": 20.0,
+      "model_over_prob": 0.5,
+      "actual_value": 19.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Jared Goff",
+      "player_id": "00-0033106",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Pass Attempts",
+      "line": 29.5,
+      "projected": 29.4,
+      "model_over_prob": 0.496,
+      "actual_value": 29.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Jared Goff",
+      "player_id": "00-0033106",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Rushing Yds",
+      "line": 6.0,
+      "projected": 6.1,
+      "model_over_prob": 0.414,
+      "model_over_prob_raw": 0.372,
+      "actual_value": 10.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Jahmyr Gibbs",
+      "player_id": "00-0039139",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Rushing Yds",
+      "line": 109.0,
+      "projected": 109.0,
+      "model_over_prob": 0.418,
+      "ladder": [
+        {
+          "line": 95.0,
+          "over_prob": 0.668,
+          "over_prob_raw": 0.705
+        },
+        {
+          "line": 100.0,
+          "over_prob": 0.588,
+          "over_prob_raw": 0.602
+        },
+        {
+          "line": 105.0,
+          "over_prob": 0.485,
+          "over_prob_raw": 0.465
+        },
+        {
+          "line": 110.0,
+          "over_prob": 0.405,
+          "over_prob_raw": 0.36
+        },
+        {
+          "line": 115.0,
+          "over_prob": 0.357,
+          "over_prob_raw": 0.3
+        },
+        {
+          "line": 120.0,
+          "over_prob": 0.315,
+          "over_prob_raw": 0.251
+        },
+        {
+          "line": 125.0,
+          "over_prob": 0.28,
+          "over_prob_raw": 0.211
+        }
+      ],
+      "model_over_prob_raw": 0.377,
+      "actual_value": 34.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Jahmyr Gibbs",
+      "player_id": "00-0039139",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Carries",
+      "line": 21.0,
+      "projected": 21.2,
+      "model_over_prob": 0.437,
+      "actual_value": 17.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Jahmyr Gibbs",
+      "player_id": "00-0039139",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Anytime TD",
+      "model_prob": 0.831,
+      "trailing_n": 8,
+      "opp_per_gm": 27.5,
+      "dk_odds": -360,
+      "dk_implied_prob": 0.7826,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Jahmyr Gibbs",
+      "player_id": "00-0039139",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Rush + Rec Yds",
+      "line": 142.0,
+      "projected": 141.8,
+      "model_over_prob": 0.432,
+      "ladder": [
+        {
+          "line": 125.0,
+          "over_prob": 0.664,
+          "over_prob_raw": 0.701
+        },
+        {
+          "line": 130.0,
+          "over_prob": 0.595,
+          "over_prob_raw": 0.612
+        },
+        {
+          "line": 135.0,
+          "over_prob": 0.52,
+          "over_prob_raw": 0.512
+        },
+        {
+          "line": 140.0,
+          "over_prob": 0.452,
+          "over_prob_raw": 0.421
+        },
+        {
+          "line": 145.0,
+          "over_prob": 0.405,
+          "over_prob_raw": 0.361
+        },
+        {
+          "line": 150.0,
+          "over_prob": 0.365,
+          "over_prob_raw": 0.31
+        },
+        {
+          "line": 155.0,
+          "over_prob": 0.329,
+          "over_prob_raw": 0.267
+        }
+      ],
+      "model_over_prob_raw": 0.395,
+      "actual_value": 125.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jahmyr Gibbs",
+      "player_id": "00-0039139",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Receiving Yds",
+      "line": 37.0,
+      "projected": 37.0,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 20.0,
+          "over_prob": 0.756,
+          "over_prob_raw": 0.81
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.676,
+          "over_prob_raw": 0.716
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.576,
+          "over_prob_raw": 0.587
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.455,
+          "over_prob_raw": 0.425
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.375,
+          "over_prob_raw": 0.323
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.322,
+          "over_prob_raw": 0.259
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.279,
+          "over_prob_raw": 0.21
+        }
+      ],
+      "model_over_prob_raw": 0.375,
+      "actual_value": 91.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Jahmyr Gibbs",
+      "player_id": "00-0039139",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.6,
+      "model_over_prob": 0.459,
+      "actual_value": 5.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Sione Vaki",
+      "player_id": "00-0039364",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Rushing Yds",
+      "line": 25.0,
+      "projected": 25.2,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.688,
+          "over_prob_raw": 0.73
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.607,
+          "over_prob_raw": 0.628
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.51,
+          "over_prob_raw": 0.498
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.42,
+          "over_prob_raw": 0.38
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.368,
+          "over_prob_raw": 0.314
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.326,
+          "over_prob_raw": 0.263
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.287,
+          "over_prob_raw": 0.219
+        }
+      ],
+      "model_over_prob_raw": 0.38,
+      "actual_value": 50.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Sione Vaki",
+      "player_id": "00-0039364",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Carries",
+      "line": 5.0,
+      "projected": 5.0,
+      "model_over_prob": 0.414,
+      "actual_value": 9.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Sione Vaki",
+      "player_id": "00-0039364",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Anytime TD",
+      "model_prob": 0.174,
+      "trailing_n": 8,
+      "opp_per_gm": 5.5,
+      "dk_odds": 500,
+      "dk_implied_prob": 0.1667,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Sione Vaki",
+      "player_id": "00-0039364",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Rush + Rec Yds",
+      "line": 32.5,
+      "projected": 32.4,
+      "model_over_prob": 0.433,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.672,
+          "over_prob_raw": 0.711
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.604,
+          "over_prob_raw": 0.624
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.531,
+          "over_prob_raw": 0.526
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.459,
+          "over_prob_raw": 0.431
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.409,
+          "over_prob_raw": 0.366
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.369,
+          "over_prob_raw": 0.315
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.333,
+          "over_prob_raw": 0.272
+        }
+      ],
+      "model_over_prob_raw": 0.397,
+      "actual_value": 54.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Sione Vaki",
+      "player_id": "00-0039364",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Receiving Yds",
+      "line": 9.0,
+      "projected": 9.1,
+      "model_over_prob": 0.418,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.505,
+          "over_prob_raw": 0.492
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.402,
+          "over_prob_raw": 0.357
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.343,
+          "over_prob_raw": 0.284
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.296,
+          "over_prob_raw": 0.229
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.257,
+          "over_prob_raw": 0.186
+        }
+      ],
+      "model_over_prob_raw": 0.377,
+      "actual_value": 4.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Sione Vaki",
+      "player_id": "00-0039364",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Receptions",
+      "line": 1.0,
+      "projected": 1.1,
+      "model_over_prob": 0.3,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Amon-Ra St. Brown",
+      "player_id": "00-0036963",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Receiving Yds",
+      "line": 75.5,
+      "projected": 75.3,
+      "model_over_prob": 0.412,
+      "ladder": [
+        {
+          "line": 60.0,
+          "over_prob": 0.731,
+          "over_prob_raw": 0.782
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.645,
+          "over_prob_raw": 0.677
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.535,
+          "over_prob_raw": 0.532
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.421,
+          "over_prob_raw": 0.381
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.356,
+          "over_prob_raw": 0.299
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.307,
+          "over_prob_raw": 0.241
+        },
+        {
+          "line": 90.0,
+          "over_prob": 0.266,
+          "over_prob_raw": 0.196
+        }
+      ],
+      "model_over_prob_raw": 0.37,
+      "actual_value": 61.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Amon-Ra St. Brown",
+      "player_id": "00-0036963",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Receptions",
+      "line": 6.0,
+      "projected": 5.9,
+      "model_over_prob": 0.375,
+      "actual_value": 6.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Amon-Ra St. Brown",
+      "player_id": "00-0036963",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Anytime TD",
+      "model_prob": 0.293,
+      "trailing_n": 8,
+      "opp_per_gm": 9.2,
+      "dk_odds": -135,
+      "dk_implied_prob": 0.5745,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jameson Williams",
+      "player_id": "00-0037240",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Receiving Yds",
+      "line": 56.5,
+      "projected": 56.5,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 40.0,
+          "over_prob": 0.75,
+          "over_prob_raw": 0.803
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.668,
+          "over_prob_raw": 0.706
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.564,
+          "over_prob_raw": 0.571
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.444,
+          "over_prob_raw": 0.411
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.37,
+          "over_prob_raw": 0.316
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.318,
+          "over_prob_raw": 0.254
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.275,
+          "over_prob_raw": 0.205
+        }
+      ],
+      "model_over_prob_raw": 0.375,
+      "actual_value": 28.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jameson Williams",
+      "player_id": "00-0037240",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Receptions",
+      "line": 4.0,
+      "projected": 3.8,
+      "model_over_prob": 0.334,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jameson Williams",
+      "player_id": "00-0037240",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Anytime TD",
+      "model_prob": 0.312,
+      "trailing_n": 8,
+      "opp_per_gm": 6.4,
+      "dk_odds": 145,
+      "dk_implied_prob": 0.4082,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Isaac TeSlaa",
+      "player_id": "00-0040669",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Receiving Yds",
+      "line": 25.0,
+      "projected": 24.9,
+      "model_over_prob": 0.413,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.724,
+          "over_prob_raw": 0.773
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.636,
+          "over_prob_raw": 0.665
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.524,
+          "over_prob_raw": 0.517
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.413,
+          "over_prob_raw": 0.371
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.352,
+          "over_prob_raw": 0.294
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.302,
+          "over_prob_raw": 0.236
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.263,
+          "over_prob_raw": 0.192
+        }
+      ],
+      "model_over_prob_raw": 0.371,
+      "actual_value": 38.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Isaac TeSlaa",
+      "player_id": "00-0040669",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Receptions",
+      "line": 2.0,
+      "projected": 1.8,
+      "model_over_prob": 0.262,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Isaac TeSlaa",
+      "player_id": "00-0040669",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Anytime TD",
+      "model_prob": 0.17,
+      "trailing_n": 8,
+      "opp_per_gm": 3.2,
+      "dk_odds": 425,
+      "dk_implied_prob": 0.1905,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Sam LaPorta",
+      "player_id": "00-0039065",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Receiving Yds",
+      "line": 43.5,
+      "projected": 43.5,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.703,
+          "over_prob_raw": 0.748
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.608,
+          "over_prob_raw": 0.629
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.492,
+          "over_prob_raw": 0.474
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.394,
+          "over_prob_raw": 0.347
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.337,
+          "over_prob_raw": 0.276
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.291,
+          "over_prob_raw": 0.223
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.253,
+          "over_prob_raw": 0.182
+        }
+      ],
+      "model_over_prob_raw": 0.375,
+      "actual_value": 23.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Sam LaPorta",
+      "player_id": "00-0039065",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.5,
+      "model_over_prob": 0.439,
+      "actual_value": 3.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Sam LaPorta",
+      "player_id": "00-0039065",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Anytime TD",
+      "model_prob": 0.265,
+      "trailing_n": 8,
+      "opp_per_gm": 5.8,
+      "dk_odds": 210,
+      "dk_implied_prob": 0.3226,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Jake Bates",
+      "player_id": "00-0039172",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.514,
+      "actual_value": 2.0,
+      "hit": true
+    },
+    {
+      "section": "Kicking",
+      "player": "Jake Bates",
+      "player_id": "00-0039172",
+      "team": "DET",
+      "opp": "ATL",
+      "market": "Kicking Points",
+      "line": 8.0,
+      "projected": 8.2,
+      "model_over_prob": 0.494,
+      "actual_value": 8.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Michael Penix Jr.",
+      "player_id": "00-0039917",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Passing Yds",
+      "line": 201.0,
+      "projected": 200.9,
+      "model_over_prob": 0.51,
+      "ladder": [
+        {
+          "line": 125.0,
+          "over_prob": 0.757,
+          "over_prob_raw": 0.811
+        },
+        {
+          "line": 150.0,
+          "over_prob": 0.682,
+          "over_prob_raw": 0.723
+        },
+        {
+          "line": 175.0,
+          "over_prob": 0.6,
+          "over_prob_raw": 0.618
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.514,
+          "over_prob_raw": 0.504
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.428,
+          "over_prob_raw": 0.39
+        },
+        {
+          "line": 250.0,
+          "over_prob": 0.343,
+          "over_prob_raw": 0.284
+        },
+        {
+          "line": 275.0,
+          "over_prob": 0.265,
+          "over_prob_raw": 0.194
+        }
+      ],
+      "model_over_prob_raw": 0.499,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Michael Penix Jr.",
+      "player_id": "00-0039917",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Passing TDs",
+      "line": 1.5,
+      "projected": 1.3,
+      "model_over_prob": 0.363,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Michael Penix Jr.",
+      "player_id": "00-0039917",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Completions",
+      "line": 18.0,
+      "projected": 17.9,
+      "model_over_prob": 0.495,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Michael Penix Jr.",
+      "player_id": "00-0039917",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Pass Attempts",
+      "line": 29.5,
+      "projected": 29.6,
+      "model_over_prob": 0.503,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Michael Penix Jr.",
+      "player_id": "00-0039917",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Rushing Yds",
+      "line": 14.5,
+      "projected": 14.3,
+      "model_over_prob": 0.408,
+      "model_over_prob_raw": 0.364,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Bijan Robinson",
+      "player_id": "00-0038542",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Rushing Yds",
+      "line": 78.0,
+      "projected": 78.2,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 65.0,
+          "over_prob": 0.657,
+          "over_prob_raw": 0.692
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.573,
+          "over_prob_raw": 0.583
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.471,
+          "over_prob_raw": 0.447
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.397,
+          "over_prob_raw": 0.35
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.351,
+          "over_prob_raw": 0.293
+        },
+        {
+          "line": 90.0,
+          "over_prob": 0.31,
+          "over_prob_raw": 0.245
+        },
+        {
+          "line": 95.0,
+          "over_prob": 0.276,
+          "over_prob_raw": 0.206
+        }
+      ],
+      "model_over_prob_raw": 0.38,
+      "actual_value": 18.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Bijan Robinson",
+      "player_id": "00-0038542",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Carries",
+      "line": 17.5,
+      "projected": 17.3,
+      "model_over_prob": 0.394,
+      "actual_value": 15.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Bijan Robinson",
+      "player_id": "00-0038542",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Anytime TD",
+      "model_prob": 0.588,
+      "trailing_n": 8,
+      "opp_per_gm": 22.1,
+      "dk_odds": -240,
+      "dk_implied_prob": 0.7059,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Bijan Robinson",
+      "player_id": "00-0038542",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Rush + Rec Yds",
+      "line": 102.0,
+      "projected": 101.8,
+      "model_over_prob": 0.432,
+      "ladder": [
+        {
+          "line": 85.0,
+          "over_prob": 0.664,
+          "over_prob_raw": 0.701
+        },
+        {
+          "line": 90.0,
+          "over_prob": 0.595,
+          "over_prob_raw": 0.612
+        },
+        {
+          "line": 95.0,
+          "over_prob": 0.52,
+          "over_prob_raw": 0.512
+        },
+        {
+          "line": 100.0,
+          "over_prob": 0.452,
+          "over_prob_raw": 0.421
+        },
+        {
+          "line": 105.0,
+          "over_prob": 0.405,
+          "over_prob_raw": 0.361
+        },
+        {
+          "line": 110.0,
+          "over_prob": 0.365,
+          "over_prob_raw": 0.31
+        },
+        {
+          "line": 115.0,
+          "over_prob": 0.329,
+          "over_prob_raw": 0.267
+        }
+      ],
+      "model_over_prob_raw": 0.395,
+      "actual_value": 92.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Bijan Robinson",
+      "player_id": "00-0038542",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Receiving Yds",
+      "line": 24.5,
+      "projected": 24.3,
+      "model_over_prob": 0.412,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.716,
+          "over_prob_raw": 0.764
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.626,
+          "over_prob_raw": 0.652
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.51,
+          "over_prob_raw": 0.499
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.405,
+          "over_prob_raw": 0.36
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.345,
+          "over_prob_raw": 0.286
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.298,
+          "over_prob_raw": 0.231
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.258,
+          "over_prob_raw": 0.187
+        }
+      ],
+      "model_over_prob_raw": 0.37,
+      "actual_value": 74.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Bijan Robinson",
+      "player_id": "00-0038542",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Receptions",
+      "line": 3.0,
+      "projected": 2.8,
+      "model_over_prob": 0.307,
+      "actual_value": 6.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Khalil Herbert",
+      "player_id": "00-0036906",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Rushing Yds",
+      "line": 10.5,
+      "projected": 10.4,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.513,
+          "over_prob_raw": 0.503
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.423,
+          "over_prob_raw": 0.384
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.37,
+          "over_prob_raw": 0.316
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.327,
+          "over_prob_raw": 0.265
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.288,
+          "over_prob_raw": 0.22
+        }
+      ],
+      "model_over_prob_raw": 0.376,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Khalil Herbert",
+      "player_id": "00-0036906",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Carries",
+      "line": 3.0,
+      "projected": 2.8,
+      "model_over_prob": 0.395,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Khalil Herbert",
+      "player_id": "00-0036906",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Anytime TD",
+      "model_prob": 0.13,
+      "trailing_n": 8,
+      "opp_per_gm": 4.4,
+      "dk_odds": 650,
+      "dk_implied_prob": 0.1333,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Khalil Herbert",
+      "player_id": "00-0036906",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Rush + Rec Yds",
+      "line": 19.0,
+      "projected": 18.8,
+      "model_over_prob": 0.432,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.624,
+          "over_prob_raw": 0.649
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.552,
+          "over_prob_raw": 0.554
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.479,
+          "over_prob_raw": 0.457
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.423,
+          "over_prob_raw": 0.384
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.38,
+          "over_prob_raw": 0.329
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.343,
+          "over_prob_raw": 0.283
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.309,
+          "over_prob_raw": 0.244
+        }
+      ],
+      "model_over_prob_raw": 0.396,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Khalil Herbert",
+      "player_id": "00-0036906",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Receiving Yds",
+      "line": 8.5,
+      "projected": 8.5,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.491,
+          "over_prob_raw": 0.473
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.394,
+          "over_prob_raw": 0.347
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.337,
+          "over_prob_raw": 0.276
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.291,
+          "over_prob_raw": 0.223
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.253,
+          "over_prob_raw": 0.182
+        }
+      ],
+      "model_over_prob_raw": 0.374,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Khalil Herbert",
+      "player_id": "00-0036906",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Receptions",
+      "line": 1.0,
+      "projected": 1.1,
+      "model_over_prob": 0.305,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Drake London",
+      "player_id": "00-0037238",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Receiving Yds",
+      "line": 69.0,
+      "projected": 69.2,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 55.0,
+          "over_prob": 0.714,
+          "over_prob_raw": 0.762
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.624,
+          "over_prob_raw": 0.649
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.507,
+          "over_prob_raw": 0.495
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.403,
+          "over_prob_raw": 0.358
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.344,
+          "over_prob_raw": 0.285
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.297,
+          "over_prob_raw": 0.23
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.257,
+          "over_prob_raw": 0.186
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": 88.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Drake London",
+      "player_id": "00-0037238",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Receptions",
+      "line": 5.0,
+      "projected": 5.0,
+      "model_over_prob": 0.38,
+      "actual_value": 8.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Drake London",
+      "player_id": "00-0037238",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Anytime TD",
+      "model_prob": 0.207,
+      "trailing_n": 8,
+      "opp_per_gm": 8.8,
+      "dk_odds": 145,
+      "dk_implied_prob": 0.4082,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Jahan Dotson",
+      "player_id": "00-0037741",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Receiving Yds",
+      "line": 38.5,
+      "projected": 38.6,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 25.0,
+          "over_prob": 0.703,
+          "over_prob_raw": 0.748
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.609,
+          "over_prob_raw": 0.63
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.492,
+          "over_prob_raw": 0.475
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.395,
+          "over_prob_raw": 0.348
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.338,
+          "over_prob_raw": 0.277
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.292,
+          "over_prob_raw": 0.224
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.253,
+          "over_prob_raw": 0.182
+        }
+      ],
+      "model_over_prob_raw": 0.376,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Jahan Dotson",
+      "player_id": "00-0037741",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Receptions",
+      "line": 2.0,
+      "projected": 2.2,
+      "model_over_prob": 0.382,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Jahan Dotson",
+      "player_id": "00-0037741",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Anytime TD",
+      "model_prob": 0.168,
+      "trailing_n": 8,
+      "opp_per_gm": 3.9,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Olamide Zaccheaus",
+      "player_id": "00-0035208",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Receiving Yds",
+      "line": 10.5,
+      "projected": 10.3,
+      "model_over_prob": 0.412,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.536,
+          "over_prob_raw": 0.533
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.421,
+          "over_prob_raw": 0.381
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.356,
+          "over_prob_raw": 0.299
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.307,
+          "over_prob_raw": 0.241
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.266,
+          "over_prob_raw": 0.196
+        }
+      ],
+      "model_over_prob_raw": 0.37,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Olamide Zaccheaus",
+      "player_id": "00-0035208",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Receptions",
+      "line": 1.0,
+      "projected": 1.2,
+      "model_over_prob": 0.331,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Olamide Zaccheaus",
+      "player_id": "00-0035208",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Anytime TD",
+      "model_prob": 0.109,
+      "trailing_n": 8,
+      "opp_per_gm": 2.1,
+      "dk_odds": 500,
+      "dk_implied_prob": 0.1667,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Kyle Pitts",
+      "player_id": "00-0036970",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Receiving Yds",
+      "line": 34.5,
+      "projected": 34.5,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 20.0,
+          "over_prob": 0.718,
+          "over_prob_raw": 0.767
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.629,
+          "over_prob_raw": 0.656
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.515,
+          "over_prob_raw": 0.505
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.408,
+          "over_prob_raw": 0.364
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.347,
+          "over_prob_raw": 0.289
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.299,
+          "over_prob_raw": 0.232
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.26,
+          "over_prob_raw": 0.189
+        }
+      ],
+      "model_over_prob_raw": 0.374,
+      "actual_value": 44.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Kyle Pitts",
+      "player_id": "00-0036970",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.5,
+      "model_over_prob": 0.435,
+      "actual_value": 3.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Kyle Pitts",
+      "player_id": "00-0036970",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Anytime TD",
+      "model_prob": 0.211,
+      "trailing_n": 8,
+      "opp_per_gm": 5.1,
+      "dk_odds": 235,
+      "dk_implied_prob": 0.2985,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Jake Moody",
+      "player_id": "00-0038562",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.6,
+      "model_over_prob": 0.465,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Jake Moody",
+      "player_id": "00-0038562",
+      "team": "ATL",
+      "opp": "DET",
+      "market": "Kicking Points",
+      "line": 7.0,
+      "projected": 6.9,
+      "model_over_prob": 0.463,
+      "actual_value": 4.0,
+      "hit": false
+    }
+  ]
 }

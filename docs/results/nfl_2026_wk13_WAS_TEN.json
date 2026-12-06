@@ -13,6 +13,1614 @@
   "qb_out_diff": 0.0,
   "win_prob_model": "elo+qb1",
   "market_home_prob": 0.3003,
-  "graded": false,
-  "actual": null
+  "graded": true,
+  "actual": {
+    "away_score": 20,
+    "home_score": 27,
+    "winner": "TEN",
+    "model_pick": "WAS",
+    "model_correct": false,
+    "market_pick": "WAS",
+    "market_correct": false
+  },
+  "graded_at": "2026-12-06T22:11:39",
+  "props_graded": [
+    {
+      "section": "Passing",
+      "player": "Jayden Daniels",
+      "player_id": "00-0039910",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Passing Yds",
+      "line": 230.5,
+      "projected": 230.5,
+      "model_over_prob": 0.511,
+      "ladder": [
+        {
+          "line": 150.0,
+          "over_prob": 0.77,
+          "over_prob_raw": 0.825
+        },
+        {
+          "line": 175.0,
+          "over_prob": 0.697,
+          "over_prob_raw": 0.741
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.616,
+          "over_prob_raw": 0.639
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.53,
+          "over_prob_raw": 0.525
+        },
+        {
+          "line": 250.0,
+          "over_prob": 0.443,
+          "over_prob_raw": 0.41
+        },
+        {
+          "line": 275.0,
+          "over_prob": 0.358,
+          "over_prob_raw": 0.302
+        },
+        {
+          "line": 300.0,
+          "over_prob": 0.278,
+          "over_prob_raw": 0.209
+        }
+      ],
+      "model_over_prob_raw": 0.5,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Jayden Daniels",
+      "player_id": "00-0039910",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Passing TDs",
+      "line": 1.5,
+      "projected": 1.4,
+      "model_over_prob": 0.402,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Jayden Daniels",
+      "player_id": "00-0039910",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Completions",
+      "line": 20.5,
+      "projected": 20.7,
+      "model_over_prob": 0.513,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Jayden Daniels",
+      "player_id": "00-0039910",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Pass Attempts",
+      "line": 29.5,
+      "projected": 29.4,
+      "model_over_prob": 0.497,
+      "actual_value": 4.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Jayden Daniels",
+      "player_id": "00-0039910",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Rushing Yds",
+      "line": 33.5,
+      "projected": 33.7,
+      "model_over_prob": 0.416,
+      "model_over_prob_raw": 0.375,
+      "actual_value": 4.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Jacory Croskey-Merritt",
+      "player_id": "00-0040242",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Rushing Yds",
+      "line": 46.5,
+      "projected": 46.6,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.706,
+          "over_prob_raw": 0.752
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.632,
+          "over_prob_raw": 0.66
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.539,
+          "over_prob_raw": 0.537
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.442,
+          "over_prob_raw": 0.409
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.382,
+          "over_prob_raw": 0.332
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.337,
+          "over_prob_raw": 0.276
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.299,
+          "over_prob_raw": 0.232
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": 45.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Jacory Croskey-Merritt",
+      "player_id": "00-0040242",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Carries",
+      "line": 13.0,
+      "projected": 13.2,
+      "model_over_prob": 0.429,
+      "actual_value": 14.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Jacory Croskey-Merritt",
+      "player_id": "00-0040242",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Anytime TD",
+      "model_prob": 0.476,
+      "trailing_n": 8,
+      "opp_per_gm": 14.9,
+      "dk_odds": -130,
+      "dk_implied_prob": 0.5652,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Jacory Croskey-Merritt",
+      "player_id": "00-0040242",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Rush + Rec Yds",
+      "line": 57.0,
+      "projected": 57.2,
+      "model_over_prob": 0.436,
+      "ladder": [
+        {
+          "line": 40.0,
+          "over_prob": 0.668,
+          "over_prob_raw": 0.706
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.601,
+          "over_prob_raw": 0.619
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.526,
+          "over_prob_raw": 0.52
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.456,
+          "over_prob_raw": 0.427
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.408,
+          "over_prob_raw": 0.364
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.367,
+          "over_prob_raw": 0.313
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.332,
+          "over_prob_raw": 0.27
+        }
+      ],
+      "model_over_prob_raw": 0.4,
+      "actual_value": 49.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jacory Croskey-Merritt",
+      "player_id": "00-0040242",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Receiving Yds",
+      "line": 13.0,
+      "projected": 13.2,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.602,
+          "over_prob_raw": 0.621
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.484,
+          "over_prob_raw": 0.464
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.39,
+          "over_prob_raw": 0.342
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.334,
+          "over_prob_raw": 0.273
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.288,
+          "over_prob_raw": 0.22
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.251,
+          "over_prob_raw": 0.18
+        }
+      ],
+      "model_over_prob_raw": 0.38,
+      "actual_value": 4.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jacory Croskey-Merritt",
+      "player_id": "00-0040242",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Receptions",
+      "line": 1.5,
+      "projected": 1.4,
+      "model_over_prob": 0.404,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Rachaad White",
+      "player_id": "00-0037256",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Rushing Yds",
+      "line": 29.5,
+      "projected": 29.4,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.674,
+          "over_prob_raw": 0.713
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.595,
+          "over_prob_raw": 0.611
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.494,
+          "over_prob_raw": 0.477
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.41,
+          "over_prob_raw": 0.367
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.361,
+          "over_prob_raw": 0.306
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.319,
+          "over_prob_raw": 0.255
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.283,
+          "over_prob_raw": 0.214
+        }
+      ],
+      "model_over_prob_raw": 0.376,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Rachaad White",
+      "player_id": "00-0037256",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Carries",
+      "line": 7.0,
+      "projected": 7.2,
+      "model_over_prob": 0.433,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Rachaad White",
+      "player_id": "00-0037256",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Anytime TD",
+      "model_prob": 0.312,
+      "trailing_n": 8,
+      "opp_per_gm": 9.0,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Rachaad White",
+      "player_id": "00-0037256",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Rush + Rec Yds",
+      "line": 41.5,
+      "projected": 41.6,
+      "model_over_prob": 0.436,
+      "ladder": [
+        {
+          "line": 25.0,
+          "over_prob": 0.663,
+          "over_prob_raw": 0.699
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.594,
+          "over_prob_raw": 0.61
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.518,
+          "over_prob_raw": 0.509
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.45,
+          "over_prob_raw": 0.419
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.404,
+          "over_prob_raw": 0.359
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.364,
+          "over_prob_raw": 0.309
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.327,
+          "over_prob_raw": 0.265
+        }
+      ],
+      "model_over_prob_raw": 0.4,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Rachaad White",
+      "player_id": "00-0037256",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Receiving Yds",
+      "line": 16.0,
+      "projected": 16.1,
+      "model_over_prob": 0.418,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.661,
+          "over_prob_raw": 0.697
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.555,
+          "over_prob_raw": 0.558
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.436,
+          "over_prob_raw": 0.4
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.365,
+          "over_prob_raw": 0.311
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.315,
+          "over_prob_raw": 0.25
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.273,
+          "over_prob_raw": 0.203
+        }
+      ],
+      "model_over_prob_raw": 0.377,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Rachaad White",
+      "player_id": "00-0037256",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Receptions",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.488,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Stefon Diggs",
+      "player_id": "00-0031588",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Receiving Yds",
+      "line": 50.5,
+      "projected": 50.6,
+      "model_over_prob": 0.418,
+      "ladder": [
+        {
+          "line": 35.0,
+          "over_prob": 0.736,
+          "over_prob_raw": 0.787
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.652,
+          "over_prob_raw": 0.685
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.543,
+          "over_prob_raw": 0.542
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.426,
+          "over_prob_raw": 0.388
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.359,
+          "over_prob_raw": 0.303
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.309,
+          "over_prob_raw": 0.244
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.269,
+          "over_prob_raw": 0.199
+        }
+      ],
+      "model_over_prob_raw": 0.377,
+      "actual_value": 30.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Stefon Diggs",
+      "player_id": "00-0031588",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Receptions",
+      "line": 4.5,
+      "projected": 4.5,
+      "model_over_prob": 0.453,
+      "actual_value": 3.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Stefon Diggs",
+      "player_id": "00-0031588",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Anytime TD",
+      "model_prob": 0.278,
+      "trailing_n": 8,
+      "opp_per_gm": 7.1,
+      "dk_odds": 125,
+      "dk_implied_prob": 0.4444,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Antonio Williams",
+      "player_id": "00-0041040",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Receiving Yds",
+      "line": 45.0,
+      "projected": 45.0,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.727,
+          "over_prob_raw": 0.777
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.64,
+          "over_prob_raw": 0.67
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.529,
+          "over_prob_raw": 0.524
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.416,
+          "over_prob_raw": 0.375
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.353,
+          "over_prob_raw": 0.296
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.304,
+          "over_prob_raw": 0.238
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.265,
+          "over_prob_raw": 0.194
+        }
+      ],
+      "model_over_prob_raw": 0.375,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Antonio Williams",
+      "player_id": "00-0041040",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Receptions",
+      "line": 4.0,
+      "projected": 3.8,
+      "model_over_prob": 0.338,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Antonio Williams",
+      "player_id": "00-0041040",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Anytime TD",
+      "model_prob": 0.193,
+      "trailing_n": 8,
+      "opp_per_gm": 5.6,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Treylon Burks",
+      "player_id": "00-0037742",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Receiving Yds",
+      "line": 34.5,
+      "projected": 34.7,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 20.0,
+          "over_prob": 0.721,
+          "over_prob_raw": 0.77
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.632,
+          "over_prob_raw": 0.66
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.519,
+          "over_prob_raw": 0.51
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.41,
+          "over_prob_raw": 0.367
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.349,
+          "over_prob_raw": 0.291
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.301,
+          "over_prob_raw": 0.234
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.261,
+          "over_prob_raw": 0.19
+        }
+      ],
+      "model_over_prob_raw": 0.378,
+      "actual_value": 76.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Treylon Burks",
+      "player_id": "00-0037742",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.4,
+      "model_over_prob": 0.41,
+      "actual_value": 2.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Treylon Burks",
+      "player_id": "00-0037742",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Anytime TD",
+      "model_prob": 0.192,
+      "trailing_n": 8,
+      "opp_per_gm": 3.6,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Chig Okonkwo",
+      "player_id": "00-0037809",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Receiving Yds",
+      "line": 44.0,
+      "projected": 43.8,
+      "model_over_prob": 0.412,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.707,
+          "over_prob_raw": 0.753
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.614,
+          "over_prob_raw": 0.636
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.498,
+          "over_prob_raw": 0.482
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.397,
+          "over_prob_raw": 0.351
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.339,
+          "over_prob_raw": 0.279
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.293,
+          "over_prob_raw": 0.225
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.254,
+          "over_prob_raw": 0.183
+        }
+      ],
+      "model_over_prob_raw": 0.369,
+      "actual_value": 12.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Chig Okonkwo",
+      "player_id": "00-0037809",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Receptions",
+      "line": 4.0,
+      "projected": 4.0,
+      "model_over_prob": 0.362,
+      "actual_value": 2.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Chig Okonkwo",
+      "player_id": "00-0037809",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Anytime TD",
+      "model_prob": 0.172,
+      "trailing_n": 8,
+      "opp_per_gm": 6.0,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Drew Stevens",
+      "player_id": "00-0041182",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "FG Made",
+      "line": 2.0,
+      "projected": 1.8,
+      "model_over_prob": 0.263,
+      "actual_value": 2.0,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Drew Stevens",
+      "player_id": "00-0041182",
+      "team": "WAS",
+      "opp": "TEN",
+      "market": "Kicking Points",
+      "line": 8.0,
+      "projected": 8.0,
+      "model_over_prob": 0.475,
+      "actual_value": 8.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Cam Ward",
+      "player_id": "00-0040676",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Passing Yds",
+      "line": 209.0,
+      "projected": 209.0,
+      "model_over_prob": 0.511,
+      "ladder": [
+        {
+          "line": 125.0,
+          "over_prob": 0.78,
+          "over_prob_raw": 0.836
+        },
+        {
+          "line": 150.0,
+          "over_prob": 0.708,
+          "over_prob_raw": 0.754
+        },
+        {
+          "line": 175.0,
+          "over_prob": 0.627,
+          "over_prob_raw": 0.654
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.543,
+          "over_prob_raw": 0.542
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.455,
+          "over_prob_raw": 0.426
+        },
+        {
+          "line": 250.0,
+          "over_prob": 0.37,
+          "over_prob_raw": 0.317
+        },
+        {
+          "line": 275.0,
+          "over_prob": 0.289,
+          "over_prob_raw": 0.221
+        }
+      ],
+      "model_over_prob_raw": 0.5,
+      "actual_value": 285.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Cam Ward",
+      "player_id": "00-0040676",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Passing TDs",
+      "line": 1.5,
+      "projected": 1.3,
+      "model_over_prob": 0.362,
+      "actual_value": 2.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Cam Ward",
+      "player_id": "00-0040676",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Completions",
+      "line": 21.5,
+      "projected": 21.6,
+      "model_over_prob": 0.505,
+      "actual_value": 19.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Cam Ward",
+      "player_id": "00-0040676",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Pass Attempts",
+      "line": 32.5,
+      "projected": 32.7,
+      "model_over_prob": 0.507,
+      "actual_value": 25.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Cam Ward",
+      "player_id": "00-0040676",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Rushing Yds",
+      "line": 18.5,
+      "projected": 18.5,
+      "model_over_prob": 0.412,
+      "model_over_prob_raw": 0.37,
+      "actual_value": 7.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Tony Pollard",
+      "player_id": "00-0035261",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Rushing Yds",
+      "line": 73.0,
+      "projected": 73.0,
+      "model_over_prob": 0.418,
+      "ladder": [
+        {
+          "line": 60.0,
+          "over_prob": 0.653,
+          "over_prob_raw": 0.687
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.567,
+          "over_prob_raw": 0.575
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.467,
+          "over_prob_raw": 0.441
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.395,
+          "over_prob_raw": 0.348
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.348,
+          "over_prob_raw": 0.29
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.308,
+          "over_prob_raw": 0.242
+        },
+        {
+          "line": 90.0,
+          "over_prob": 0.275,
+          "over_prob_raw": 0.205
+        }
+      ],
+      "model_over_prob_raw": 0.377,
+      "actual_value": 105.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Tony Pollard",
+      "player_id": "00-0035261",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Carries",
+      "line": 18.5,
+      "projected": 18.4,
+      "model_over_prob": 0.404,
+      "actual_value": 37.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Tony Pollard",
+      "player_id": "00-0035261",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Anytime TD",
+      "model_prob": 0.555,
+      "trailing_n": 8,
+      "opp_per_gm": 21.8,
+      "dk_odds": -140,
+      "dk_implied_prob": 0.5833,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Tony Pollard",
+      "player_id": "00-0035261",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Rush + Rec Yds",
+      "line": 92.0,
+      "projected": 91.8,
+      "model_over_prob": 0.432,
+      "ladder": [
+        {
+          "line": 75.0,
+          "over_prob": 0.664,
+          "over_prob_raw": 0.701
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.595,
+          "over_prob_raw": 0.611
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.519,
+          "over_prob_raw": 0.511
+        },
+        {
+          "line": 90.0,
+          "over_prob": 0.452,
+          "over_prob_raw": 0.421
+        },
+        {
+          "line": 95.0,
+          "over_prob": 0.405,
+          "over_prob_raw": 0.36
+        },
+        {
+          "line": 100.0,
+          "over_prob": 0.365,
+          "over_prob_raw": 0.31
+        },
+        {
+          "line": 105.0,
+          "over_prob": 0.328,
+          "over_prob_raw": 0.266
+        }
+      ],
+      "model_over_prob_raw": 0.395,
+      "actual_value": 107.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Tony Pollard",
+      "player_id": "00-0035261",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Receiving Yds",
+      "line": 20.5,
+      "projected": 20.5,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.735,
+          "over_prob_raw": 0.786
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.65,
+          "over_prob_raw": 0.683
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.54,
+          "over_prob_raw": 0.539
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.425,
+          "over_prob_raw": 0.386
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.358,
+          "over_prob_raw": 0.302
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.309,
+          "over_prob_raw": 0.243
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.268,
+          "over_prob_raw": 0.198
+        }
+      ],
+      "model_over_prob_raw": 0.375,
+      "actual_value": 2.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Tony Pollard",
+      "player_id": "00-0035261",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.5,
+      "model_over_prob": 0.444,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Julius Chestnut",
+      "player_id": "00-0037594",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Rushing Yds",
+      "line": 3.0,
+      "projected": 2.9,
+      "model_over_prob": 0.418,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.395,
+          "over_prob_raw": 0.348
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.348,
+          "over_prob_raw": 0.29
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.308,
+          "over_prob_raw": 0.242
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.274,
+          "over_prob_raw": 0.204
+        }
+      ],
+      "model_over_prob_raw": 0.377,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Julius Chestnut",
+      "player_id": "00-0037594",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Carries",
+      "line": 0.5,
+      "projected": 0.7,
+      "model_over_prob": 0.436,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Julius Chestnut",
+      "player_id": "00-0037594",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Anytime TD",
+      "model_prob": 0.084,
+      "trailing_n": 8,
+      "opp_per_gm": 0.0,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Julius Chestnut",
+      "player_id": "00-0037594",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Rush + Rec Yds",
+      "line": 4.5,
+      "projected": 4.6,
+      "model_over_prob": 0.435,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.43,
+          "over_prob_raw": 0.393
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.386,
+          "over_prob_raw": 0.337
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.348,
+          "over_prob_raw": 0.29
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.314,
+          "over_prob_raw": 0.249
+        }
+      ],
+      "model_over_prob_raw": 0.399,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Julius Chestnut",
+      "player_id": "00-0037594",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Receiving Yds",
+      "line": 1.5,
+      "projected": 1.3,
+      "model_over_prob": 0.412,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.367,
+          "over_prob_raw": 0.313
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.316,
+          "over_prob_raw": 0.252
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.274,
+          "over_prob_raw": 0.204
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.238,
+          "over_prob_raw": 0.166
+        }
+      ],
+      "model_over_prob_raw": 0.37,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Julius Chestnut",
+      "player_id": "00-0037594",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Receptions",
+      "line": 0.5,
+      "projected": 0.3,
+      "model_over_prob": 0.27,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Carnell Tate",
+      "player_id": "00-0041438",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Receiving Yds",
+      "line": 60.5,
+      "projected": 60.7,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 45.0,
+          "over_prob": 0.737,
+          "over_prob_raw": 0.788
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.652,
+          "over_prob_raw": 0.686
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.544,
+          "over_prob_raw": 0.544
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.428,
+          "over_prob_raw": 0.39
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.36,
+          "over_prob_raw": 0.304
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.309,
+          "over_prob_raw": 0.244
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.269,
+          "over_prob_raw": 0.199
+        }
+      ],
+      "model_over_prob_raw": 0.378,
+      "actual_value": 187.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Carnell Tate",
+      "player_id": "00-0041438",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Receptions",
+      "line": 4.5,
+      "projected": 4.6,
+      "model_over_prob": 0.464,
+      "actual_value": 6.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Carnell Tate",
+      "player_id": "00-0041438",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Anytime TD",
+      "model_prob": 0.199,
+      "trailing_n": 8,
+      "opp_per_gm": 7.4,
+      "dk_odds": 150,
+      "dk_implied_prob": 0.4,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Chimere Dike",
+      "player_id": "00-0040705",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Receiving Yds",
+      "line": 27.0,
+      "projected": 26.8,
+      "model_over_prob": 0.412,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.753,
+          "over_prob_raw": 0.807
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.672,
+          "over_prob_raw": 0.711
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.571,
+          "over_prob_raw": 0.58
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.449,
+          "over_prob_raw": 0.418
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.373,
+          "over_prob_raw": 0.32
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.321,
+          "over_prob_raw": 0.257
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.277,
+          "over_prob_raw": 0.208
+        }
+      ],
+      "model_over_prob_raw": 0.37,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Chimere Dike",
+      "player_id": "00-0040705",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.7,
+      "model_over_prob": 0.472,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Chimere Dike",
+      "player_id": "00-0040705",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Anytime TD",
+      "model_prob": 0.134,
+      "trailing_n": 8,
+      "opp_per_gm": 4.0,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Elic Ayomanor",
+      "player_id": "00-0040170",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Receiving Yds",
+      "line": 30.5,
+      "projected": 30.5,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.733,
+          "over_prob_raw": 0.784
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.649,
+          "over_prob_raw": 0.681
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.539,
+          "over_prob_raw": 0.537
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.424,
+          "over_prob_raw": 0.385
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.357,
+          "over_prob_raw": 0.301
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.308,
+          "over_prob_raw": 0.242
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.267,
+          "over_prob_raw": 0.197
+        }
+      ],
+      "model_over_prob_raw": 0.373,
+      "actual_value": 24.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Elic Ayomanor",
+      "player_id": "00-0040170",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.5,
+      "model_over_prob": 0.446,
+      "actual_value": 2.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Elic Ayomanor",
+      "player_id": "00-0040170",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Anytime TD",
+      "model_prob": 0.137,
+      "trailing_n": 8,
+      "opp_per_gm": 4.2,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Gunnar Helm",
+      "player_id": "00-0040584",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Receiving Yds",
+      "line": 24.0,
+      "projected": 24.2,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.713,
+          "over_prob_raw": 0.761
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.623,
+          "over_prob_raw": 0.648
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.507,
+          "over_prob_raw": 0.494
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.403,
+          "over_prob_raw": 0.358
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.344,
+          "over_prob_raw": 0.285
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.297,
+          "over_prob_raw": 0.23
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.257,
+          "over_prob_raw": 0.186
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Gunnar Helm",
+      "player_id": "00-0040584",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.5,
+      "model_over_prob": 0.435,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Gunnar Helm",
+      "player_id": "00-0040584",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Anytime TD",
+      "model_prob": 0.113,
+      "trailing_n": 8,
+      "opp_per_gm": 3.8,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Joey Slye",
+      "player_id": "00-0035192",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.5,
+      "actual_value": 2.0,
+      "hit": true
+    },
+    {
+      "section": "Kicking",
+      "player": "Joey Slye",
+      "player_id": "00-0035192",
+      "team": "TEN",
+      "opp": "WAS",
+      "market": "Kicking Points",
+      "line": 7.0,
+      "projected": 7.0,
+      "model_over_prob": 0.475,
+      "actual_value": 9.0,
+      "hit": true
+    }
+  ]
 }

@@ -13,6 +13,1650 @@
   "qb_out_diff": 0.0,
   "win_prob_model": "elo+qb1",
   "market_home_prob": 0.6361,
-  "graded": false,
-  "actual": null
+  "graded": true,
+  "actual": {
+    "away_score": 9,
+    "home_score": 27,
+    "winner": "CHI",
+    "model_pick": "CHI",
+    "model_correct": true,
+    "market_pick": "CHI",
+    "market_correct": true
+  },
+  "graded_at": "2026-12-06T22:11:39",
+  "props_graded": [
+    {
+      "section": "Passing",
+      "player": "Trevor Lawrence",
+      "player_id": "00-0036971",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Passing Yds",
+      "line": 261.0,
+      "projected": 261.1,
+      "model_over_prob": 0.511,
+      "ladder": [
+        {
+          "line": 175.0,
+          "over_prob": 0.785,
+          "over_prob_raw": 0.842
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.713,
+          "over_prob_raw": 0.761
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.634,
+          "over_prob_raw": 0.663
+        },
+        {
+          "line": 250.0,
+          "over_prob": 0.549,
+          "over_prob_raw": 0.551
+        },
+        {
+          "line": 275.0,
+          "over_prob": 0.463,
+          "over_prob_raw": 0.436
+        },
+        {
+          "line": 300.0,
+          "over_prob": 0.377,
+          "over_prob_raw": 0.325
+        },
+        {
+          "line": 325.0,
+          "over_prob": 0.296,
+          "over_prob_raw": 0.229
+        }
+      ],
+      "model_over_prob_raw": 0.5,
+      "actual_value": 149.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Trevor Lawrence",
+      "player_id": "00-0036971",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Passing TDs",
+      "line": 1.5,
+      "projected": 1.5,
+      "model_over_prob": 0.447,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Trevor Lawrence",
+      "player_id": "00-0036971",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Completions",
+      "line": 20.0,
+      "projected": 19.8,
+      "model_over_prob": 0.487,
+      "actual_value": 18.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Trevor Lawrence",
+      "player_id": "00-0036971",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Pass Attempts",
+      "line": 30.5,
+      "projected": 30.6,
+      "model_over_prob": 0.504,
+      "actual_value": 38.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Trevor Lawrence",
+      "player_id": "00-0036971",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Rushing Yds",
+      "line": 10.5,
+      "projected": 10.7,
+      "model_over_prob": 0.415,
+      "model_over_prob_raw": 0.373,
+      "actual_value": 46.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Bhayshul Tuten",
+      "player_id": "00-0040719",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Rushing Yds",
+      "line": 61.5,
+      "projected": 61.6,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 45.0,
+          "over_prob": 0.705,
+          "over_prob_raw": 0.751
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.631,
+          "over_prob_raw": 0.659
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.538,
+          "over_prob_raw": 0.536
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.442,
+          "over_prob_raw": 0.408
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.382,
+          "over_prob_raw": 0.331
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.337,
+          "over_prob_raw": 0.276
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.298,
+          "over_prob_raw": 0.231
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Bhayshul Tuten",
+      "player_id": "00-0040719",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Carries",
+      "line": 15.0,
+      "projected": 15.1,
+      "model_over_prob": 0.423,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Bhayshul Tuten",
+      "player_id": "00-0040719",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Anytime TD",
+      "model_prob": 0.538,
+      "trailing_n": 8,
+      "opp_per_gm": 18.8,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Bhayshul Tuten",
+      "player_id": "00-0040719",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Rush + Rec Yds",
+      "line": 83.0,
+      "projected": 82.9,
+      "model_over_prob": 0.432,
+      "ladder": [
+        {
+          "line": 70.0,
+          "over_prob": 0.611,
+          "over_prob_raw": 0.633
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.537,
+          "over_prob_raw": 0.535
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.465,
+          "over_prob_raw": 0.439
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.412,
+          "over_prob_raw": 0.37
+        },
+        {
+          "line": 90.0,
+          "over_prob": 0.372,
+          "over_prob_raw": 0.319
+        },
+        {
+          "line": 95.0,
+          "over_prob": 0.336,
+          "over_prob_raw": 0.275
+        },
+        {
+          "line": 100.0,
+          "over_prob": 0.302,
+          "over_prob_raw": 0.236
+        }
+      ],
+      "model_over_prob_raw": 0.396,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Bhayshul Tuten",
+      "player_id": "00-0040719",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Receiving Yds",
+      "line": 22.5,
+      "projected": 22.5,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.685,
+          "over_prob_raw": 0.727
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.587,
+          "over_prob_raw": 0.601
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.467,
+          "over_prob_raw": 0.441
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.382,
+          "over_prob_raw": 0.331
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.327,
+          "over_prob_raw": 0.265
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.284,
+          "over_prob_raw": 0.215
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.247,
+          "over_prob_raw": 0.175
+        }
+      ],
+      "model_over_prob_raw": 0.375,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Bhayshul Tuten",
+      "player_id": "00-0040719",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Receptions",
+      "line": 2.0,
+      "projected": 2.0,
+      "model_over_prob": 0.321,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Chris Rodriguez Jr.",
+      "player_id": "00-0038611",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Rushing Yds",
+      "line": 28.5,
+      "projected": 28.3,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.66,
+          "over_prob_raw": 0.695
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.576,
+          "over_prob_raw": 0.586
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.474,
+          "over_prob_raw": 0.45
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.398,
+          "over_prob_raw": 0.352
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.352,
+          "over_prob_raw": 0.294
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.311,
+          "over_prob_raw": 0.246
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.277,
+          "over_prob_raw": 0.207
+        }
+      ],
+      "model_over_prob_raw": 0.375,
+      "actual_value": 17.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Chris Rodriguez Jr.",
+      "player_id": "00-0038611",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Carries",
+      "line": 6.5,
+      "projected": 6.4,
+      "model_over_prob": 0.407,
+      "actual_value": 7.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Chris Rodriguez Jr.",
+      "player_id": "00-0038611",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Anytime TD",
+      "model_prob": 0.27,
+      "trailing_n": 8,
+      "opp_per_gm": 7.8,
+      "dk_odds": 100,
+      "dk_implied_prob": 0.5,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Chris Rodriguez Jr.",
+      "player_id": "00-0038611",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Rush + Rec Yds",
+      "line": 35.5,
+      "projected": 35.3,
+      "model_over_prob": 0.432,
+      "ladder": [
+        {
+          "line": 20.0,
+          "over_prob": 0.644,
+          "over_prob_raw": 0.675
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.573,
+          "over_prob_raw": 0.582
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.499,
+          "over_prob_raw": 0.484
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.437,
+          "over_prob_raw": 0.402
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.392,
+          "over_prob_raw": 0.344
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.353,
+          "over_prob_raw": 0.296
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.318,
+          "over_prob_raw": 0.254
+        }
+      ],
+      "model_over_prob_raw": 0.395,
+      "actual_value": 22.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Chris Rodriguez Jr.",
+      "player_id": "00-0038611",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Receiving Yds",
+      "line": 7.5,
+      "projected": 7.4,
+      "model_over_prob": 0.413,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.463,
+          "over_prob_raw": 0.436
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.38,
+          "over_prob_raw": 0.329
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.326,
+          "over_prob_raw": 0.263
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.282,
+          "over_prob_raw": 0.213
+        }
+      ],
+      "model_over_prob_raw": 0.371,
+      "actual_value": 5.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Chris Rodriguez Jr.",
+      "player_id": "00-0038611",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Receptions",
+      "line": 1.0,
+      "projected": 0.8,
+      "model_over_prob": 0.185,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Parker Washington",
+      "player_id": "00-0038606",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Receiving Yds",
+      "line": 62.0,
+      "projected": 61.9,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 45.0,
+          "over_prob": 0.755,
+          "over_prob_raw": 0.809
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.676,
+          "over_prob_raw": 0.715
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.575,
+          "over_prob_raw": 0.585
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.453,
+          "over_prob_raw": 0.423
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.374,
+          "over_prob_raw": 0.322
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.322,
+          "over_prob_raw": 0.259
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.278,
+          "over_prob_raw": 0.209
+        }
+      ],
+      "model_over_prob_raw": 0.373,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Parker Washington",
+      "player_id": "00-0038606",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Receptions",
+      "line": 4.0,
+      "projected": 4.1,
+      "model_over_prob": 0.389,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Parker Washington",
+      "player_id": "00-0038606",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Anytime TD",
+      "model_prob": 0.277,
+      "trailing_n": 8,
+      "opp_per_gm": 8.1,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Jakobi Meyers",
+      "player_id": "00-0034960",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Receiving Yds",
+      "line": 47.5,
+      "projected": 47.6,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 35.0,
+          "over_prob": 0.686,
+          "over_prob_raw": 0.728
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.588,
+          "over_prob_raw": 0.603
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.468,
+          "over_prob_raw": 0.443
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.382,
+          "over_prob_raw": 0.332
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.327,
+          "over_prob_raw": 0.265
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.284,
+          "over_prob_raw": 0.215
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.247,
+          "over_prob_raw": 0.175
+        }
+      ],
+      "model_over_prob_raw": 0.376,
+      "actual_value": 83.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Jakobi Meyers",
+      "player_id": "00-0034960",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.6,
+      "model_over_prob": 0.456,
+      "actual_value": 9.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Jakobi Meyers",
+      "player_id": "00-0034960",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Anytime TD",
+      "model_prob": 0.142,
+      "trailing_n": 8,
+      "opp_per_gm": 6.4,
+      "dk_odds": 185,
+      "dk_implied_prob": 0.3509,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Brian Thomas Jr.",
+      "player_id": "00-0039893",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Receiving Yds",
+      "line": 14.5,
+      "projected": 14.5,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.63,
+          "over_prob_raw": 0.657
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.516,
+          "over_prob_raw": 0.506
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.408,
+          "over_prob_raw": 0.364
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.347,
+          "over_prob_raw": 0.289
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.299,
+          "over_prob_raw": 0.232
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.26,
+          "over_prob_raw": 0.189
+        }
+      ],
+      "model_over_prob_raw": 0.375,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Brian Thomas Jr.",
+      "player_id": "00-0039893",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Receptions",
+      "line": 1.5,
+      "projected": 1.4,
+      "model_over_prob": 0.389,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Brian Thomas Jr.",
+      "player_id": "00-0039893",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Anytime TD",
+      "model_prob": 0.162,
+      "trailing_n": 8,
+      "opp_per_gm": 2.4,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Brenton Strange",
+      "player_id": "00-0038935",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Receiving Yds",
+      "line": 39.5,
+      "projected": 39.6,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 25.0,
+          "over_prob": 0.72,
+          "over_prob_raw": 0.769
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.632,
+          "over_prob_raw": 0.66
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.519,
+          "over_prob_raw": 0.51
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.41,
+          "over_prob_raw": 0.367
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.349,
+          "over_prob_raw": 0.291
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.301,
+          "over_prob_raw": 0.234
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.261,
+          "over_prob_raw": 0.19
+        }
+      ],
+      "model_over_prob_raw": 0.378,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Brenton Strange",
+      "player_id": "00-0038935",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.5,
+      "model_over_prob": 0.442,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Brenton Strange",
+      "player_id": "00-0038935",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Anytime TD",
+      "model_prob": 0.145,
+      "trailing_n": 8,
+      "opp_per_gm": 4.8,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Kicking",
+      "player": "Cam Little",
+      "player_id": "00-0039409",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.521,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Cam Little",
+      "player_id": "00-0039409",
+      "team": "JAX",
+      "opp": "CHI",
+      "market": "Kicking Points",
+      "line": 7.5,
+      "projected": 7.3,
+      "model_over_prob": 0.449,
+      "actual_value": 3.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Caleb Williams",
+      "player_id": "00-0039918",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Passing Yds",
+      "line": 235.5,
+      "projected": 235.3,
+      "model_over_prob": 0.51,
+      "ladder": [
+        {
+          "line": 150.0,
+          "over_prob": 0.783,
+          "over_prob_raw": 0.839
+        },
+        {
+          "line": 175.0,
+          "over_prob": 0.711,
+          "over_prob_raw": 0.758
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.631,
+          "over_prob_raw": 0.659
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.547,
+          "over_prob_raw": 0.548
+        },
+        {
+          "line": 250.0,
+          "over_prob": 0.46,
+          "over_prob_raw": 0.432
+        },
+        {
+          "line": 275.0,
+          "over_prob": 0.374,
+          "over_prob_raw": 0.322
+        },
+        {
+          "line": 300.0,
+          "over_prob": 0.294,
+          "over_prob_raw": 0.226
+        }
+      ],
+      "model_over_prob_raw": 0.499,
+      "actual_value": 234.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Caleb Williams",
+      "player_id": "00-0039918",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Passing TDs",
+      "line": 1.5,
+      "projected": 1.5,
+      "model_over_prob": 0.439,
+      "actual_value": 3.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Caleb Williams",
+      "player_id": "00-0039918",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Completions",
+      "line": 21.5,
+      "projected": 21.3,
+      "model_over_prob": 0.488,
+      "actual_value": 17.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Caleb Williams",
+      "player_id": "00-0039918",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Pass Attempts",
+      "line": 31.5,
+      "projected": 31.3,
+      "model_over_prob": 0.494,
+      "actual_value": 34.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Caleb Williams",
+      "player_id": "00-0039918",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Rushing Yds",
+      "line": 21.0,
+      "projected": 21.1,
+      "model_over_prob": 0.414,
+      "model_over_prob_raw": 0.372,
+      "actual_value": -2.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "D'Andre Swift",
+      "player_id": "00-0036275",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Rushing Yds",
+      "line": 53.5,
+      "projected": 53.6,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 40.0,
+          "over_prob": 0.663,
+          "over_prob_raw": 0.699
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.58,
+          "over_prob_raw": 0.592
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.478,
+          "over_prob_raw": 0.456
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.401,
+          "over_prob_raw": 0.355
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.354,
+          "over_prob_raw": 0.297
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.313,
+          "over_prob_raw": 0.248
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.278,
+          "over_prob_raw": 0.209
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": 35.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "D'Andre Swift",
+      "player_id": "00-0036275",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Carries",
+      "line": 14.0,
+      "projected": 13.8,
+      "model_over_prob": 0.397,
+      "actual_value": 12.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "D'Andre Swift",
+      "player_id": "00-0036275",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Anytime TD",
+      "model_prob": 0.621,
+      "trailing_n": 8,
+      "opp_per_gm": 19.1,
+      "dk_odds": -125,
+      "dk_implied_prob": 0.5556,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "D'Andre Swift",
+      "player_id": "00-0036275",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Rush + Rec Yds",
+      "line": 76.0,
+      "projected": 76.0,
+      "model_over_prob": 0.434,
+      "ladder": [
+        {
+          "line": 60.0,
+          "over_prob": 0.655,
+          "over_prob_raw": 0.689
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.585,
+          "over_prob_raw": 0.598
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.51,
+          "over_prob_raw": 0.498
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.445,
+          "over_prob_raw": 0.412
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.398,
+          "over_prob_raw": 0.352
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.359,
+          "over_prob_raw": 0.303
+        },
+        {
+          "line": 90.0,
+          "over_prob": 0.323,
+          "over_prob_raw": 0.26
+        }
+      ],
+      "model_over_prob_raw": 0.398,
+      "actual_value": 35.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "D'Andre Swift",
+      "player_id": "00-0036275",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Receiving Yds",
+      "line": 25.5,
+      "projected": 25.4,
+      "model_over_prob": 0.414,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.732,
+          "over_prob_raw": 0.783
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.648,
+          "over_prob_raw": 0.68
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.538,
+          "over_prob_raw": 0.536
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.423,
+          "over_prob_raw": 0.384
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.357,
+          "over_prob_raw": 0.301
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.308,
+          "over_prob_raw": 0.242
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.267,
+          "over_prob_raw": 0.197
+        }
+      ],
+      "model_over_prob_raw": 0.372,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "D'Andre Swift",
+      "player_id": "00-0036275",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Receptions",
+      "line": 3.0,
+      "projected": 2.8,
+      "model_over_prob": 0.313,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Kyle Monangai",
+      "player_id": "00-0040236",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Rushing Yds",
+      "line": 47.0,
+      "projected": 47.2,
+      "model_over_prob": 0.421,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.714,
+          "over_prob_raw": 0.762
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.641,
+          "over_prob_raw": 0.672
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.552,
+          "over_prob_raw": 0.555
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.453,
+          "over_prob_raw": 0.423
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.388,
+          "over_prob_raw": 0.339
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.343,
+          "over_prob_raw": 0.283
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.303,
+          "over_prob_raw": 0.237
+        }
+      ],
+      "model_over_prob_raw": 0.381,
+      "actual_value": 55.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Kyle Monangai",
+      "player_id": "00-0040236",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Carries",
+      "line": 11.0,
+      "projected": 10.9,
+      "model_over_prob": 0.407,
+      "actual_value": 12.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Kyle Monangai",
+      "player_id": "00-0040236",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Anytime TD",
+      "model_prob": 0.383,
+      "trailing_n": 8,
+      "opp_per_gm": 14.0,
+      "dk_odds": 145,
+      "dk_implied_prob": 0.4082,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Kyle Monangai",
+      "player_id": "00-0040236",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Rush + Rec Yds",
+      "line": 60.5,
+      "projected": 60.4,
+      "model_over_prob": 0.433,
+      "ladder": [
+        {
+          "line": 45.0,
+          "over_prob": 0.645,
+          "over_prob_raw": 0.677
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.576,
+          "over_prob_raw": 0.586
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.501,
+          "over_prob_raw": 0.486
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.439,
+          "over_prob_raw": 0.404
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.394,
+          "over_prob_raw": 0.346
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.355,
+          "over_prob_raw": 0.298
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.32,
+          "over_prob_raw": 0.256
+        }
+      ],
+      "model_over_prob_raw": 0.397,
+      "actual_value": 68.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Kyle Monangai",
+      "player_id": "00-0040236",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Receiving Yds",
+      "line": 14.0,
+      "projected": 14.1,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.622,
+          "over_prob_raw": 0.647
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.505,
+          "over_prob_raw": 0.492
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.402,
+          "over_prob_raw": 0.357
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.343,
+          "over_prob_raw": 0.284
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.296,
+          "over_prob_raw": 0.229
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.257,
+          "over_prob_raw": 0.186
+        }
+      ],
+      "model_over_prob_raw": 0.378,
+      "actual_value": 13.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Kyle Monangai",
+      "player_id": "00-0040236",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Receptions",
+      "line": 1.5,
+      "projected": 1.5,
+      "model_over_prob": 0.416,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Luther Burden III",
+      "player_id": "00-0040735",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Receiving Yds",
+      "line": 56.5,
+      "projected": 56.4,
+      "model_over_prob": 0.414,
+      "ladder": [
+        {
+          "line": 40.0,
+          "over_prob": 0.748,
+          "over_prob_raw": 0.801
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.667,
+          "over_prob_raw": 0.704
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.562,
+          "over_prob_raw": 0.568
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.442,
+          "over_prob_raw": 0.408
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.369,
+          "over_prob_raw": 0.315
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.317,
+          "over_prob_raw": 0.253
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.275,
+          "over_prob_raw": 0.205
+        }
+      ],
+      "model_over_prob_raw": 0.372,
+      "actual_value": 35.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Luther Burden III",
+      "player_id": "00-0040735",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Receptions",
+      "line": 4.5,
+      "projected": 4.4,
+      "model_over_prob": 0.427,
+      "actual_value": 5.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Luther Burden III",
+      "player_id": "00-0040735",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Anytime TD",
+      "model_prob": 0.261,
+      "trailing_n": 8,
+      "opp_per_gm": 7.6,
+      "dk_odds": 170,
+      "dk_implied_prob": 0.3704,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Rome Odunze",
+      "player_id": "00-0039919",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Receiving Yds",
+      "line": 54.5,
+      "projected": 54.3,
+      "model_over_prob": 0.412,
+      "ladder": [
+        {
+          "line": 40.0,
+          "over_prob": 0.715,
+          "over_prob_raw": 0.763
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.625,
+          "over_prob_raw": 0.651
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.51,
+          "over_prob_raw": 0.498
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.405,
+          "over_prob_raw": 0.36
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.345,
+          "over_prob_raw": 0.286
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.297,
+          "over_prob_raw": 0.23
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.258,
+          "over_prob_raw": 0.187
+        }
+      ],
+      "model_over_prob_raw": 0.37,
+      "actual_value": 129.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Rome Odunze",
+      "player_id": "00-0039919",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Receptions",
+      "line": 4.0,
+      "projected": 4.0,
+      "model_over_prob": 0.367,
+      "actual_value": 5.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Rome Odunze",
+      "player_id": "00-0039919",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Anytime TD",
+      "model_prob": 0.21,
+      "trailing_n": 8,
+      "opp_per_gm": 6.4,
+      "dk_odds": 190,
+      "dk_implied_prob": 0.3448,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Kalif Raymond",
+      "player_id": "00-0032464",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Receiving Yds",
+      "line": 19.0,
+      "projected": 19.2,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.713,
+          "over_prob_raw": 0.761
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.623,
+          "over_prob_raw": 0.648
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.507,
+          "over_prob_raw": 0.494
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.403,
+          "over_prob_raw": 0.358
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.344,
+          "over_prob_raw": 0.285
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.296,
+          "over_prob_raw": 0.229
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.257,
+          "over_prob_raw": 0.186
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": 8.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Kalif Raymond",
+      "player_id": "00-0032464",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Receptions",
+      "line": 2.0,
+      "projected": 2.2,
+      "model_over_prob": 0.382,
+      "actual_value": 2.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Kalif Raymond",
+      "player_id": "00-0032464",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Anytime TD",
+      "model_prob": 0.132,
+      "trailing_n": 8,
+      "opp_per_gm": 3.9,
+      "dk_odds": 370,
+      "dk_implied_prob": 0.2128,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Colston Loveland",
+      "player_id": "00-0040126",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Receiving Yds",
+      "line": 44.5,
+      "projected": 44.3,
+      "model_over_prob": 0.412,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.714,
+          "over_prob_raw": 0.762
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.624,
+          "over_prob_raw": 0.65
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.508,
+          "over_prob_raw": 0.496
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.404,
+          "over_prob_raw": 0.359
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.345,
+          "over_prob_raw": 0.286
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.297,
+          "over_prob_raw": 0.23
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.258,
+          "over_prob_raw": 0.187
+        }
+      ],
+      "model_over_prob_raw": 0.369,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Colston Loveland",
+      "player_id": "00-0040126",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Receptions",
+      "line": 4.0,
+      "projected": 4.1,
+      "model_over_prob": 0.392,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Colston Loveland",
+      "player_id": "00-0040126",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Anytime TD",
+      "model_prob": 0.242,
+      "trailing_n": 8,
+      "opp_per_gm": 6.5,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Kicking",
+      "player": "Cairo Santos",
+      "player_id": "00-0031203",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.503,
+      "actual_value": 2.0,
+      "hit": true
+    },
+    {
+      "section": "Kicking",
+      "player": "Cairo Santos",
+      "player_id": "00-0031203",
+      "team": "CHI",
+      "opp": "JAX",
+      "market": "Kicking Points",
+      "line": 7.5,
+      "projected": 7.6,
+      "model_over_prob": 0.485,
+      "actual_value": 9.0,
+      "hit": true
+    }
+  ]
 }

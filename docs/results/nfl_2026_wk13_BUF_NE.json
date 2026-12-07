@@ -13,6 +13,1636 @@
   "qb_out_diff": 0.0,
   "win_prob_model": "elo+qb1",
   "market_home_prob": 0.1998,
-  "graded": false,
-  "actual": null
+  "graded": true,
+  "actual": {
+    "away_score": 24,
+    "home_score": 26,
+    "winner": "NE",
+    "model_pick": "BUF",
+    "model_correct": false,
+    "market_pick": "BUF",
+    "market_correct": false
+  },
+  "graded_at": "2026-12-07T18:50:13",
+  "props_graded": [
+    {
+      "section": "Passing",
+      "player": "Josh Allen",
+      "player_id": "00-0034857",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Passing Yds",
+      "line": 220.5,
+      "projected": 220.7,
+      "model_over_prob": 0.512,
+      "ladder": [
+        {
+          "line": 150.0,
+          "over_prob": 0.743,
+          "over_prob_raw": 0.795
+        },
+        {
+          "line": 175.0,
+          "over_prob": 0.666,
+          "over_prob_raw": 0.703
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.582,
+          "over_prob_raw": 0.595
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.496,
+          "over_prob_raw": 0.48
+        },
+        {
+          "line": 250.0,
+          "over_prob": 0.41,
+          "over_prob_raw": 0.367
+        },
+        {
+          "line": 275.0,
+          "over_prob": 0.327,
+          "over_prob_raw": 0.264
+        },
+        {
+          "line": 300.0,
+          "over_prob": 0.249,
+          "over_prob_raw": 0.178
+        }
+      ],
+      "model_over_prob_raw": 0.501,
+      "actual_value": 217.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Josh Allen",
+      "player_id": "00-0034857",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Passing TDs",
+      "line": 1.5,
+      "projected": 1.3,
+      "model_over_prob": 0.379,
+      "actual_value": 2.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Josh Allen",
+      "player_id": "00-0034857",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Completions",
+      "line": 17.5,
+      "projected": 17.6,
+      "model_over_prob": 0.505,
+      "actual_value": 18.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Josh Allen",
+      "player_id": "00-0034857",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Pass Attempts",
+      "line": 28.0,
+      "projected": 28.0,
+      "model_over_prob": 0.501,
+      "actual_value": 31.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Josh Allen",
+      "player_id": "00-0034857",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Rushing Yds",
+      "line": 26.0,
+      "projected": 25.8,
+      "model_over_prob": 0.408,
+      "model_over_prob_raw": 0.364,
+      "actual_value": 70.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "James Cook",
+      "player_id": "00-0037248",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Rushing Yds",
+      "line": 94.5,
+      "projected": 94.7,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 80.0,
+          "over_prob": 0.679,
+          "over_prob_raw": 0.719
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.599,
+          "over_prob_raw": 0.617
+        },
+        {
+          "line": 90.0,
+          "over_prob": 0.499,
+          "over_prob_raw": 0.484
+        },
+        {
+          "line": 95.0,
+          "over_prob": 0.414,
+          "over_prob_raw": 0.372
+        },
+        {
+          "line": 100.0,
+          "over_prob": 0.364,
+          "over_prob_raw": 0.309
+        },
+        {
+          "line": 105.0,
+          "over_prob": 0.321,
+          "over_prob_raw": 0.258
+        },
+        {
+          "line": 110.0,
+          "over_prob": 0.285,
+          "over_prob_raw": 0.216
+        }
+      ],
+      "model_over_prob_raw": 0.38,
+      "actual_value": 53.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "James Cook",
+      "player_id": "00-0037248",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Carries",
+      "line": 21.5,
+      "projected": 21.7,
+      "model_over_prob": 0.437,
+      "actual_value": 15.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "James Cook",
+      "player_id": "00-0037248",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Anytime TD",
+      "model_prob": 0.795,
+      "trailing_n": 8,
+      "opp_per_gm": 24.6,
+      "dk_odds": -185,
+      "dk_implied_prob": 0.6491,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "James Cook",
+      "player_id": "00-0037248",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Rush + Rec Yds",
+      "line": 109.0,
+      "projected": 109.2,
+      "model_over_prob": 0.436,
+      "ladder": [
+        {
+          "line": 95.0,
+          "over_prob": 0.63,
+          "over_prob_raw": 0.657
+        },
+        {
+          "line": 100.0,
+          "over_prob": 0.558,
+          "over_prob_raw": 0.562
+        },
+        {
+          "line": 105.0,
+          "over_prob": 0.485,
+          "over_prob_raw": 0.465
+        },
+        {
+          "line": 110.0,
+          "over_prob": 0.426,
+          "over_prob_raw": 0.388
+        },
+        {
+          "line": 115.0,
+          "over_prob": 0.383,
+          "over_prob_raw": 0.333
+        },
+        {
+          "line": 120.0,
+          "over_prob": 0.345,
+          "over_prob_raw": 0.286
+        },
+        {
+          "line": 125.0,
+          "over_prob": 0.312,
+          "over_prob_raw": 0.247
+        }
+      ],
+      "model_over_prob_raw": 0.401,
+      "actual_value": 63.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "James Cook",
+      "player_id": "00-0037248",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Receiving Yds",
+      "line": 14.5,
+      "projected": 14.3,
+      "model_over_prob": 0.412,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.624,
+          "over_prob_raw": 0.65
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.509,
+          "over_prob_raw": 0.497
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.404,
+          "over_prob_raw": 0.359
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.345,
+          "over_prob_raw": 0.286
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.297,
+          "over_prob_raw": 0.23
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.258,
+          "over_prob_raw": 0.187
+        }
+      ],
+      "model_over_prob_raw": 0.369,
+      "actual_value": 10.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "James Cook",
+      "player_id": "00-0037248",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Receptions",
+      "line": 1.5,
+      "projected": 1.4,
+      "model_over_prob": 0.39,
+      "actual_value": 2.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Ty Johnson",
+      "player_id": "00-0035537",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Rushing Yds",
+      "line": 7.0,
+      "projected": 7.2,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.452,
+          "over_prob_raw": 0.422
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.388,
+          "over_prob_raw": 0.339
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.343,
+          "over_prob_raw": 0.283
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.302,
+          "over_prob_raw": 0.236
+        }
+      ],
+      "model_over_prob_raw": 0.38,
+      "actual_value": 6.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Ty Johnson",
+      "player_id": "00-0035537",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Carries",
+      "line": 1.5,
+      "projected": 1.6,
+      "model_over_prob": 0.426,
+      "actual_value": 2.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Ty Johnson",
+      "player_id": "00-0035537",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Anytime TD",
+      "model_prob": 0.137,
+      "trailing_n": 8,
+      "opp_per_gm": 4.0,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Ty Johnson",
+      "player_id": "00-0035537",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Rush + Rec Yds",
+      "line": 29.0,
+      "projected": 29.2,
+      "model_over_prob": 0.436,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.629,
+          "over_prob_raw": 0.656
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.557,
+          "over_prob_raw": 0.561
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.484,
+          "over_prob_raw": 0.464
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.426,
+          "over_prob_raw": 0.388
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.382,
+          "over_prob_raw": 0.332
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.345,
+          "over_prob_raw": 0.286
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.312,
+          "over_prob_raw": 0.247
+        }
+      ],
+      "model_over_prob_raw": 0.401,
+      "actual_value": 17.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Ty Johnson",
+      "player_id": "00-0035537",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Receiving Yds",
+      "line": 26.0,
+      "projected": 26.2,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.745,
+          "over_prob_raw": 0.798
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.663,
+          "over_prob_raw": 0.699
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.557,
+          "over_prob_raw": 0.561
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.438,
+          "over_prob_raw": 0.403
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.366,
+          "over_prob_raw": 0.312
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.315,
+          "over_prob_raw": 0.251
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.273,
+          "over_prob_raw": 0.203
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": 11.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Ty Johnson",
+      "player_id": "00-0035537",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.4,
+      "model_over_prob": 0.428,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "DJ Moore",
+      "player_id": "00-0034827",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Receiving Yds",
+      "line": 44.0,
+      "projected": 44.1,
+      "model_over_prob": 0.418,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.713,
+          "over_prob_raw": 0.76
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.621,
+          "over_prob_raw": 0.646
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.505,
+          "over_prob_raw": 0.492
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.402,
+          "over_prob_raw": 0.357
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.343,
+          "over_prob_raw": 0.284
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.296,
+          "over_prob_raw": 0.229
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.257,
+          "over_prob_raw": 0.186
+        }
+      ],
+      "model_over_prob_raw": 0.377,
+      "actual_value": 35.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "DJ Moore",
+      "player_id": "00-0034827",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.4,
+      "model_over_prob": 0.426,
+      "actual_value": 4.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "DJ Moore",
+      "player_id": "00-0034827",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Anytime TD",
+      "model_prob": 0.246,
+      "trailing_n": 8,
+      "opp_per_gm": 6.4,
+      "dk_odds": 180,
+      "dk_implied_prob": 0.3571,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Khalil Shakir",
+      "player_id": "00-0037261",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Receiving Yds",
+      "line": 50.0,
+      "projected": 50.2,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 35.0,
+          "over_prob": 0.729,
+          "over_prob_raw": 0.779
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.642,
+          "over_prob_raw": 0.673
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.532,
+          "over_prob_raw": 0.528
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.419,
+          "over_prob_raw": 0.378
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.354,
+          "over_prob_raw": 0.297
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.305,
+          "over_prob_raw": 0.239
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.265,
+          "over_prob_raw": 0.195
+        }
+      ],
+      "model_over_prob_raw": 0.378,
+      "actual_value": 90.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Khalil Shakir",
+      "player_id": "00-0037261",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.7,
+      "model_over_prob": 0.479,
+      "actual_value": 5.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Khalil Shakir",
+      "player_id": "00-0037261",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Anytime TD",
+      "model_prob": 0.187,
+      "trailing_n": 8,
+      "opp_per_gm": 6.2,
+      "dk_odds": 230,
+      "dk_implied_prob": 0.303,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Keon Coleman",
+      "player_id": "00-0039901",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Receiving Yds",
+      "line": 29.0,
+      "projected": 29.1,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.713,
+          "over_prob_raw": 0.76
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.622,
+          "over_prob_raw": 0.647
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.505,
+          "over_prob_raw": 0.492
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.402,
+          "over_prob_raw": 0.357
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.343,
+          "over_prob_raw": 0.284
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.296,
+          "over_prob_raw": 0.229
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.257,
+          "over_prob_raw": 0.186
+        }
+      ],
+      "model_over_prob_raw": 0.378,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Keon Coleman",
+      "player_id": "00-0039901",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.3,
+      "model_over_prob": 0.404,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Keon Coleman",
+      "player_id": "00-0039901",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Anytime TD",
+      "model_prob": 0.209,
+      "trailing_n": 8,
+      "opp_per_gm": 4.0,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Dalton Kincaid",
+      "player_id": "00-0038933",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Receiving Yds",
+      "line": 31.0,
+      "projected": 30.9,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.741,
+          "over_prob_raw": 0.793
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.658,
+          "over_prob_raw": 0.693
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.55,
+          "over_prob_raw": 0.552
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.432,
+          "over_prob_raw": 0.396
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.363,
+          "over_prob_raw": 0.308
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.312,
+          "over_prob_raw": 0.247
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.271,
+          "over_prob_raw": 0.201
+        }
+      ],
+      "model_over_prob_raw": 0.373,
+      "actual_value": 41.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Dalton Kincaid",
+      "player_id": "00-0038933",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.5,
+      "model_over_prob": 0.445,
+      "actual_value": 4.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Dalton Kincaid",
+      "player_id": "00-0038933",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Anytime TD",
+      "model_prob": 0.154,
+      "trailing_n": 8,
+      "opp_per_gm": 3.6,
+      "dk_odds": 300,
+      "dk_implied_prob": 0.25,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Kicking",
+      "player": "Tyler Bass",
+      "player_id": "00-0036162",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "FG Made",
+      "line": 2.0,
+      "projected": 1.8,
+      "model_over_prob": 0.28,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Tyler Bass",
+      "player_id": "00-0036162",
+      "team": "BUF",
+      "opp": "NE",
+      "market": "Kicking Points",
+      "line": 8.0,
+      "projected": 8.0,
+      "model_over_prob": 0.478,
+      "actual_value": 6.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Tommy DeVito",
+      "player_id": "00-0038476",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Passing Yds",
+      "line": 102.5,
+      "projected": 102.5,
+      "model_over_prob": 0.511,
+      "ladder": [
+        {
+          "line": 25.0,
+          "over_prob": 0.761,
+          "over_prob_raw": 0.816
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.687,
+          "over_prob_raw": 0.729
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.605,
+          "over_prob_raw": 0.625
+        },
+        {
+          "line": 100.0,
+          "over_prob": 0.519,
+          "over_prob_raw": 0.511
+        },
+        {
+          "line": 125.0,
+          "over_prob": 0.433,
+          "over_prob_raw": 0.397
+        },
+        {
+          "line": 150.0,
+          "over_prob": 0.348,
+          "over_prob_raw": 0.29
+        },
+        {
+          "line": 175.0,
+          "over_prob": 0.269,
+          "over_prob_raw": 0.199
+        }
+      ],
+      "model_over_prob_raw": 0.5,
+      "actual_value": 265.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Tommy DeVito",
+      "player_id": "00-0038476",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Passing TDs",
+      "line": 0.5,
+      "projected": 0.4,
+      "model_over_prob": 0.333,
+      "actual_value": 2.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Tommy DeVito",
+      "player_id": "00-0038476",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Completions",
+      "line": 11.5,
+      "projected": 11.3,
+      "model_over_prob": 0.487,
+      "actual_value": 19.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Tommy DeVito",
+      "player_id": "00-0038476",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Pass Attempts",
+      "line": 19.0,
+      "projected": 19.2,
+      "model_over_prob": 0.507,
+      "actual_value": 25.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Tommy DeVito",
+      "player_id": "00-0038476",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Rushing Yds",
+      "line": 9.0,
+      "projected": 9.2,
+      "model_over_prob": 0.416,
+      "model_over_prob_raw": 0.375,
+      "actual_value": 31.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Rhamondre Stevenson",
+      "player_id": "00-0036875",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Rushing Yds",
+      "line": 44.5,
+      "projected": 44.4,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.674,
+          "over_prob_raw": 0.713
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.595,
+          "over_prob_raw": 0.611
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.494,
+          "over_prob_raw": 0.477
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.41,
+          "over_prob_raw": 0.367
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.361,
+          "over_prob_raw": 0.305
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.319,
+          "over_prob_raw": 0.255
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.283,
+          "over_prob_raw": 0.214
+        }
+      ],
+      "model_over_prob_raw": 0.376,
+      "actual_value": 92.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Rhamondre Stevenson",
+      "player_id": "00-0036875",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Carries",
+      "line": 11.5,
+      "projected": 11.7,
+      "model_over_prob": 0.433,
+      "actual_value": 17.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Rhamondre Stevenson",
+      "player_id": "00-0036875",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Anytime TD",
+      "model_prob": 0.389,
+      "trailing_n": 8,
+      "opp_per_gm": 15.1,
+      "dk_odds": 105,
+      "dk_implied_prob": 0.4878,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Rhamondre Stevenson",
+      "player_id": "00-0036875",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Rush + Rec Yds",
+      "line": 67.5,
+      "projected": 67.5,
+      "model_over_prob": 0.434,
+      "ladder": [
+        {
+          "line": 55.0,
+          "over_prob": 0.607,
+          "over_prob_raw": 0.627
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.532,
+          "over_prob_raw": 0.528
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.461,
+          "over_prob_raw": 0.433
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.41,
+          "over_prob_raw": 0.367
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.37,
+          "over_prob_raw": 0.316
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.334,
+          "over_prob_raw": 0.273
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.301,
+          "over_prob_raw": 0.234
+        }
+      ],
+      "model_over_prob_raw": 0.398,
+      "actual_value": 116.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Rhamondre Stevenson",
+      "player_id": "00-0036875",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Receiving Yds",
+      "line": 24.5,
+      "projected": 24.3,
+      "model_over_prob": 0.412,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.714,
+          "over_prob_raw": 0.762
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.624,
+          "over_prob_raw": 0.65
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.509,
+          "over_prob_raw": 0.497
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.404,
+          "over_prob_raw": 0.359
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.345,
+          "over_prob_raw": 0.286
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.297,
+          "over_prob_raw": 0.23
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.258,
+          "over_prob_raw": 0.187
+        }
+      ],
+      "model_over_prob_raw": 0.369,
+      "actual_value": 24.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Rhamondre Stevenson",
+      "player_id": "00-0036875",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.4,
+      "model_over_prob": 0.413,
+      "actual_value": 4.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Corey Kiner",
+      "player_id": "00-0040556",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Rushing Yds",
+      "line": 28.0,
+      "projected": 27.8,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.652,
+          "over_prob_raw": 0.685
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.565,
+          "over_prob_raw": 0.572
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.464,
+          "over_prob_raw": 0.437
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.394,
+          "over_prob_raw": 0.346
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.347,
+          "over_prob_raw": 0.289
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.307,
+          "over_prob_raw": 0.241
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.273,
+          "over_prob_raw": 0.203
+        }
+      ],
+      "model_over_prob_raw": 0.374,
+      "actual_value": 16.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Corey Kiner",
+      "player_id": "00-0040556",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Carries",
+      "line": 6.5,
+      "projected": 6.6,
+      "model_over_prob": 0.423,
+      "actual_value": 6.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Corey Kiner",
+      "player_id": "00-0040556",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Anytime TD",
+      "model_prob": 0.132,
+      "trailing_n": 8,
+      "opp_per_gm": 6.8,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Corey Kiner",
+      "player_id": "00-0040556",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Rush + Rec Yds",
+      "line": 30.5,
+      "projected": 30.6,
+      "model_over_prob": 0.435,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.648,
+          "over_prob_raw": 0.68
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.578,
+          "over_prob_raw": 0.589
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.502,
+          "over_prob_raw": 0.488
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.439,
+          "over_prob_raw": 0.405
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.395,
+          "over_prob_raw": 0.348
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.357,
+          "over_prob_raw": 0.3
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.321,
+          "over_prob_raw": 0.257
+        }
+      ],
+      "model_over_prob_raw": 0.399,
+      "actual_value": 16.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Corey Kiner",
+      "player_id": "00-0040556",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Receiving Yds",
+      "line": 0.5,
+      "projected": 0.6,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.36,
+          "over_prob_raw": 0.304
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.309,
+          "over_prob_raw": 0.244
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.269,
+          "over_prob_raw": 0.199
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.233,
+          "over_prob_raw": 0.161
+        }
+      ],
+      "model_over_prob_raw": 0.378,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Corey Kiner",
+      "player_id": "00-0040556",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Receptions",
+      "line": 0.5,
+      "projected": 0.3,
+      "model_over_prob": 0.252,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Mack Hollins",
+      "player_id": "00-0033555",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Receiving Yds",
+      "line": 42.0,
+      "projected": 42.1,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 25.0,
+          "over_prob": 0.757,
+          "over_prob_raw": 0.811
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.677,
+          "over_prob_raw": 0.717
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.577,
+          "over_prob_raw": 0.588
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.455,
+          "over_prob_raw": 0.426
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.376,
+          "over_prob_raw": 0.324
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.323,
+          "over_prob_raw": 0.26
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.279,
+          "over_prob_raw": 0.21
+        }
+      ],
+      "model_over_prob_raw": 0.376,
+      "actual_value": 42.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Mack Hollins",
+      "player_id": "00-0033555",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.4,
+      "model_over_prob": 0.424,
+      "actual_value": 5.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Mack Hollins",
+      "player_id": "00-0033555",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Anytime TD",
+      "model_prob": 0.16,
+      "trailing_n": 8,
+      "opp_per_gm": 5.4,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "DeMario Douglas",
+      "player_id": "00-0038621",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Receiving Yds",
+      "line": 39.5,
+      "projected": 39.3,
+      "model_over_prob": 0.412,
+      "ladder": [
+        {
+          "line": 25.0,
+          "over_prob": 0.716,
+          "over_prob_raw": 0.764
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.626,
+          "over_prob_raw": 0.652
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.51,
+          "over_prob_raw": 0.499
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.405,
+          "over_prob_raw": 0.36
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.345,
+          "over_prob_raw": 0.286
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.298,
+          "over_prob_raw": 0.231
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.258,
+          "over_prob_raw": 0.187
+        }
+      ],
+      "model_over_prob_raw": 0.37,
+      "actual_value": 76.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "DeMario Douglas",
+      "player_id": "00-0038621",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Receptions",
+      "line": 3.0,
+      "projected": 3.0,
+      "model_over_prob": 0.36,
+      "actual_value": 5.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "DeMario Douglas",
+      "player_id": "00-0038621",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Anytime TD",
+      "model_prob": 0.154,
+      "trailing_n": 8,
+      "opp_per_gm": 4.9,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Efton Chism III",
+      "player_id": "00-0040563",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Receiving Yds",
+      "line": 22.0,
+      "projected": 22.2,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.759,
+          "over_prob_raw": 0.813
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.68,
+          "over_prob_raw": 0.721
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.581,
+          "over_prob_raw": 0.593
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.46,
+          "over_prob_raw": 0.432
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.378,
+          "over_prob_raw": 0.326
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.325,
+          "over_prob_raw": 0.262
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.281,
+          "over_prob_raw": 0.212
+        }
+      ],
+      "model_over_prob_raw": 0.38,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Efton Chism III",
+      "player_id": "00-0040563",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Receptions",
+      "line": 2.0,
+      "projected": 2.2,
+      "model_over_prob": 0.36,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Efton Chism III",
+      "player_id": "00-0040563",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Anytime TD",
+      "model_prob": 0.117,
+      "trailing_n": 8,
+      "opp_per_gm": 3.2,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Hunter Henry",
+      "player_id": "00-0033090",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Receiving Yds",
+      "line": 35.5,
+      "projected": 35.6,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 20.0,
+          "over_prob": 0.737,
+          "over_prob_raw": 0.788
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.652,
+          "over_prob_raw": 0.686
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.544,
+          "over_prob_raw": 0.544
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.427,
+          "over_prob_raw": 0.389
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.36,
+          "over_prob_raw": 0.304
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.309,
+          "over_prob_raw": 0.244
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.269,
+          "over_prob_raw": 0.199
+        }
+      ],
+      "model_over_prob_raw": 0.378,
+      "actual_value": 33.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Hunter Henry",
+      "player_id": "00-0033090",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.3,
+      "model_over_prob": 0.406,
+      "actual_value": 2.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Hunter Henry",
+      "player_id": "00-0033090",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Anytime TD",
+      "model_prob": 0.128,
+      "trailing_n": 8,
+      "opp_per_gm": 4.4,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Kicking",
+      "player": "Andy Borregales",
+      "player_id": "00-0040200",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.5,
+      "model_over_prob": 0.437,
+      "actual_value": 4.0,
+      "hit": true
+    },
+    {
+      "section": "Kicking",
+      "player": "Andy Borregales",
+      "player_id": "00-0040200",
+      "team": "NE",
+      "opp": "BUF",
+      "market": "Kicking Points",
+      "line": 6.0,
+      "projected": 6.0,
+      "model_over_prob": 0.478,
+      "actual_value": 14.0,
+      "hit": true
+    }
+  ]
 }

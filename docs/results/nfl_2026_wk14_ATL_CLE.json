@@ -13,6 +13,1454 @@
   "qb_out_diff": 0.0,
   "win_prob_model": "elo+qb1",
   "market_home_prob": 0.6471,
-  "graded": false,
-  "actual": null
+  "graded": true,
+  "actual": {
+    "away_score": 13,
+    "home_score": 27,
+    "winner": "CLE",
+    "model_pick": "CLE",
+    "model_correct": true,
+    "market_pick": "CLE",
+    "market_correct": true
+  },
+  "graded_at": "2026-12-14T05:23:47",
+  "props_graded": [
+    {
+      "section": "Passing",
+      "player": "Michael Penix Jr.",
+      "player_id": "00-0039917",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Passing Yds",
+      "line": 177.0,
+      "projected": 177.0,
+      "model_over_prob": 0.51,
+      "ladder": [
+        {
+          "line": 100.0,
+          "over_prob": 0.76,
+          "over_prob_raw": 0.814
+        },
+        {
+          "line": 125.0,
+          "over_prob": 0.685,
+          "over_prob_raw": 0.727
+        },
+        {
+          "line": 150.0,
+          "over_prob": 0.603,
+          "over_prob_raw": 0.623
+        },
+        {
+          "line": 175.0,
+          "over_prob": 0.517,
+          "over_prob_raw": 0.509
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.43,
+          "over_prob_raw": 0.395
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.345,
+          "over_prob_raw": 0.289
+        },
+        {
+          "line": 250.0,
+          "over_prob": 0.266,
+          "over_prob_raw": 0.198
+        }
+      ],
+      "model_over_prob_raw": 0.5,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Passing",
+      "player": "Michael Penix Jr.",
+      "player_id": "00-0039917",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Passing TDs",
+      "line": 1.0,
+      "projected": 0.9,
+      "model_over_prob": 0.224,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Passing",
+      "player": "Michael Penix Jr.",
+      "player_id": "00-0039917",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Completions",
+      "line": 16.0,
+      "projected": 16.0,
+      "model_over_prob": 0.498,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Passing",
+      "player": "Michael Penix Jr.",
+      "player_id": "00-0039917",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Pass Attempts",
+      "line": 28.0,
+      "projected": 28.1,
+      "model_over_prob": 0.504,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Michael Penix Jr.",
+      "player_id": "00-0039917",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Rushing Yds",
+      "line": 15.0,
+      "projected": 14.9,
+      "model_over_prob": 0.408,
+      "model_over_prob_raw": 0.367,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Bijan Robinson",
+      "player_id": "00-0038542",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Rushing Yds",
+      "line": 72.5,
+      "projected": 72.4,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 55.0,
+          "over_prob": 0.716,
+          "over_prob_raw": 0.764
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.644,
+          "over_prob_raw": 0.676
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.555,
+          "over_prob_raw": 0.56
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.455,
+          "over_prob_raw": 0.428
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.388,
+          "over_prob_raw": 0.341
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.341,
+          "over_prob_raw": 0.284
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.301,
+          "over_prob_raw": 0.237
+        }
+      ],
+      "model_over_prob_raw": 0.376,
+      "actual_value": 31.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Bijan Robinson",
+      "player_id": "00-0038542",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Carries",
+      "line": 18.0,
+      "projected": 18.2,
+      "model_over_prob": 0.438,
+      "actual_value": 8.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Bijan Robinson",
+      "player_id": "00-0038542",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Anytime TD",
+      "model_prob": 0.464,
+      "trailing_n": 8,
+      "opp_per_gm": 22.8,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Bijan Robinson",
+      "player_id": "00-0038542",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Rush + Rec Yds",
+      "line": 98.5,
+      "projected": 98.5,
+      "model_over_prob": 0.432,
+      "ladder": [
+        {
+          "line": 85.0,
+          "over_prob": 0.62,
+          "over_prob_raw": 0.645
+        },
+        {
+          "line": 90.0,
+          "over_prob": 0.545,
+          "over_prob_raw": 0.547
+        },
+        {
+          "line": 95.0,
+          "over_prob": 0.472,
+          "over_prob_raw": 0.45
+        },
+        {
+          "line": 100.0,
+          "over_prob": 0.417,
+          "over_prob_raw": 0.379
+        },
+        {
+          "line": 105.0,
+          "over_prob": 0.376,
+          "over_prob_raw": 0.326
+        },
+        {
+          "line": 110.0,
+          "over_prob": 0.338,
+          "over_prob_raw": 0.28
+        },
+        {
+          "line": 115.0,
+          "over_prob": 0.304,
+          "over_prob_raw": 0.241
+        }
+      ],
+      "model_over_prob_raw": 0.398,
+      "actual_value": 54.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Bijan Robinson",
+      "player_id": "00-0038542",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Receiving Yds",
+      "line": 30.0,
+      "projected": 30.1,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.728,
+          "over_prob_raw": 0.778
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.641,
+          "over_prob_raw": 0.672
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.53,
+          "over_prob_raw": 0.526
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.416,
+          "over_prob_raw": 0.377
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.352,
+          "over_prob_raw": 0.297
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.302,
+          "over_prob_raw": 0.238
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.262,
+          "over_prob_raw": 0.194
+        }
+      ],
+      "model_over_prob_raw": 0.377,
+      "actual_value": 23.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Bijan Robinson",
+      "player_id": "00-0038542",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Receptions",
+      "line": 3.0,
+      "projected": 3.2,
+      "model_over_prob": 0.385,
+      "actual_value": 3.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Drake London",
+      "player_id": "00-0037238",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Receiving Yds",
+      "line": 68.5,
+      "projected": 68.3,
+      "model_over_prob": 0.41,
+      "ladder": [
+        {
+          "line": 55.0,
+          "over_prob": 0.699,
+          "over_prob_raw": 0.743
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.602,
+          "over_prob_raw": 0.622
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.485,
+          "over_prob_raw": 0.467
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.389,
+          "over_prob_raw": 0.343
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.332,
+          "over_prob_raw": 0.273
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.287,
+          "over_prob_raw": 0.221
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.249,
+          "over_prob_raw": 0.18
+        }
+      ],
+      "model_over_prob_raw": 0.37,
+      "actual_value": 126.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Drake London",
+      "player_id": "00-0037238",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Receptions",
+      "line": 5.0,
+      "projected": 5.2,
+      "model_over_prob": 0.402,
+      "actual_value": 8.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Drake London",
+      "player_id": "00-0037238",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Anytime TD",
+      "model_prob": 0.183,
+      "trailing_n": 8,
+      "opp_per_gm": 9.4,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Jahan Dotson",
+      "player_id": "00-0037741",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Receiving Yds",
+      "line": 36.5,
+      "projected": 36.3,
+      "model_over_prob": 0.41,
+      "ladder": [
+        {
+          "line": 20.0,
+          "over_prob": 0.747,
+          "over_prob_raw": 0.799
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.664,
+          "over_prob_raw": 0.7
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.557,
+          "over_prob_raw": 0.563
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.438,
+          "over_prob_raw": 0.405
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.365,
+          "over_prob_raw": 0.313
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.313,
+          "over_prob_raw": 0.251
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.27,
+          "over_prob_raw": 0.203
+        }
+      ],
+      "model_over_prob_raw": 0.369,
+      "actual_value": 7.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jahan Dotson",
+      "player_id": "00-0037741",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Receptions",
+      "line": 2.0,
+      "projected": 2.1,
+      "model_over_prob": 0.339,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jahan Dotson",
+      "player_id": "00-0037741",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Anytime TD",
+      "model_prob": 0.121,
+      "trailing_n": 8,
+      "opp_per_gm": 3.9,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Olamide Zaccheaus",
+      "player_id": "00-0035208",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Receiving Yds",
+      "line": 6.5,
+      "projected": 6.7,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.447,
+          "over_prob_raw": 0.417
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.369,
+          "over_prob_raw": 0.318
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.317,
+          "over_prob_raw": 0.256
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.274,
+          "over_prob_raw": 0.207
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Olamide Zaccheaus",
+      "player_id": "00-0035208",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Receptions",
+      "line": 1.0,
+      "projected": 0.8,
+      "model_over_prob": 0.204,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Olamide Zaccheaus",
+      "player_id": "00-0035208",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Anytime TD",
+      "model_prob": 0.076,
+      "trailing_n": 8,
+      "opp_per_gm": 1.9,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Kyle Pitts",
+      "player_id": "00-0036970",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Receiving Yds",
+      "line": 33.0,
+      "projected": 33.1,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 20.0,
+          "over_prob": 0.697,
+          "over_prob_raw": 0.741
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.599,
+          "over_prob_raw": 0.618
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.481,
+          "over_prob_raw": 0.462
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.388,
+          "over_prob_raw": 0.341
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.331,
+          "over_prob_raw": 0.272
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.285,
+          "over_prob_raw": 0.219
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.248,
+          "over_prob_raw": 0.179
+        }
+      ],
+      "model_over_prob_raw": 0.378,
+      "actual_value": 28.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Kyle Pitts",
+      "player_id": "00-0036970",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.4,
+      "model_over_prob": 0.418,
+      "actual_value": 4.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Kyle Pitts",
+      "player_id": "00-0036970",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Anytime TD",
+      "model_prob": 0.159,
+      "trailing_n": 8,
+      "opp_per_gm": 5.5,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Jake Moody",
+      "player_id": "00-0038562",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.6,
+      "model_over_prob": 0.466,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Jake Moody",
+      "player_id": "00-0038562",
+      "team": "ATL",
+      "opp": "CLE",
+      "market": "Kicking Points",
+      "line": 6.0,
+      "projected": 6.1,
+      "model_over_prob": 0.48,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Shedeur Sanders",
+      "player_id": "00-0040668",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Passing Yds",
+      "line": 134.5,
+      "projected": 134.7,
+      "model_over_prob": 0.511,
+      "ladder": [
+        {
+          "line": 50.0,
+          "over_prob": 0.782,
+          "over_prob_raw": 0.837
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.71,
+          "over_prob_raw": 0.756
+        },
+        {
+          "line": 100.0,
+          "over_prob": 0.629,
+          "over_prob_raw": 0.656
+        },
+        {
+          "line": 125.0,
+          "over_prob": 0.544,
+          "over_prob_raw": 0.545
+        },
+        {
+          "line": 150.0,
+          "over_prob": 0.457,
+          "over_prob_raw": 0.43
+        },
+        {
+          "line": 175.0,
+          "over_prob": 0.371,
+          "over_prob_raw": 0.32
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.289,
+          "over_prob_raw": 0.224
+        }
+      ],
+      "model_over_prob_raw": 0.501,
+      "actual_value": 235.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Shedeur Sanders",
+      "player_id": "00-0040668",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Passing TDs",
+      "line": 0.5,
+      "projected": 0.7,
+      "model_over_prob": 0.518,
+      "actual_value": 1.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Shedeur Sanders",
+      "player_id": "00-0040668",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Completions",
+      "line": 12.0,
+      "projected": 11.9,
+      "model_over_prob": 0.494,
+      "actual_value": 30.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Shedeur Sanders",
+      "player_id": "00-0040668",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Pass Attempts",
+      "line": 18.0,
+      "projected": 18.2,
+      "model_over_prob": 0.508,
+      "actual_value": 33.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Shedeur Sanders",
+      "player_id": "00-0040668",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Rushing Yds",
+      "line": 21.5,
+      "projected": 21.4,
+      "model_over_prob": 0.406,
+      "model_over_prob_raw": 0.364,
+      "actual_value": 23.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Quinshon Judkins",
+      "player_id": "00-0040784",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Rushing Yds",
+      "line": 56.0,
+      "projected": 55.8,
+      "model_over_prob": 0.414,
+      "ladder": [
+        {
+          "line": 40.0,
+          "over_prob": 0.696,
+          "over_prob_raw": 0.74
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.618,
+          "over_prob_raw": 0.642
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.52,
+          "over_prob_raw": 0.514
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.428,
+          "over_prob_raw": 0.392
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.371,
+          "over_prob_raw": 0.321
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.328,
+          "over_prob_raw": 0.268
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.289,
+          "over_prob_raw": 0.224
+        }
+      ],
+      "model_over_prob_raw": 0.374,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Quinshon Judkins",
+      "player_id": "00-0040784",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Carries",
+      "line": 14.5,
+      "projected": 14.6,
+      "model_over_prob": 0.42,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Quinshon Judkins",
+      "player_id": "00-0040784",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Anytime TD",
+      "model_prob": 0.39,
+      "trailing_n": 8,
+      "opp_per_gm": 16.6,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Quinshon Judkins",
+      "player_id": "00-0040784",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Rush + Rec Yds",
+      "line": 75.0,
+      "projected": 75.0,
+      "model_over_prob": 0.432,
+      "ladder": [
+        {
+          "line": 60.0,
+          "over_prob": 0.641,
+          "over_prob_raw": 0.671
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.568,
+          "over_prob_raw": 0.577
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.494,
+          "over_prob_raw": 0.479
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.432,
+          "over_prob_raw": 0.398
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.388,
+          "over_prob_raw": 0.341
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.349,
+          "over_prob_raw": 0.293
+        },
+        {
+          "line": 90.0,
+          "over_prob": 0.314,
+          "over_prob_raw": 0.252
+        }
+      ],
+      "model_over_prob_raw": 0.398,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Quinshon Judkins",
+      "player_id": "00-0040784",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Receiving Yds",
+      "line": 21.0,
+      "projected": 21.1,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.743,
+          "over_prob_raw": 0.795
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.66,
+          "over_prob_raw": 0.696
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.552,
+          "over_prob_raw": 0.556
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.433,
+          "over_prob_raw": 0.399
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.363,
+          "over_prob_raw": 0.31
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.311,
+          "over_prob_raw": 0.249
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.269,
+          "over_prob_raw": 0.202
+        }
+      ],
+      "model_over_prob_raw": 0.376,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Quinshon Judkins",
+      "player_id": "00-0040784",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.3,
+      "model_over_prob": 0.383,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Dylan Sampson",
+      "player_id": "00-0040162",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Rushing Yds",
+      "line": 25.5,
+      "projected": 25.3,
+      "model_over_prob": 0.413,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.69,
+          "over_prob_raw": 0.732
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.609,
+          "over_prob_raw": 0.63
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.51,
+          "over_prob_raw": 0.5
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.42,
+          "over_prob_raw": 0.382
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.366,
+          "over_prob_raw": 0.314
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.324,
+          "over_prob_raw": 0.264
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.285,
+          "over_prob_raw": 0.219
+        }
+      ],
+      "model_over_prob_raw": 0.373,
+      "actual_value": 45.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Dylan Sampson",
+      "player_id": "00-0040162",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Carries",
+      "line": 6.0,
+      "projected": 5.8,
+      "model_over_prob": 0.391,
+      "actual_value": 10.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Dylan Sampson",
+      "player_id": "00-0040162",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Anytime TD",
+      "model_prob": 0.183,
+      "trailing_n": 8,
+      "opp_per_gm": 8.6,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Dylan Sampson",
+      "player_id": "00-0040162",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Rush + Rec Yds",
+      "line": 46.5,
+      "projected": 46.6,
+      "model_over_prob": 0.433,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.663,
+          "over_prob_raw": 0.699
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.592,
+          "over_prob_raw": 0.609
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.517,
+          "over_prob_raw": 0.509
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.448,
+          "over_prob_raw": 0.419
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.401,
+          "over_prob_raw": 0.358
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.361,
+          "over_prob_raw": 0.308
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.324,
+          "over_prob_raw": 0.264
+        }
+      ],
+      "model_over_prob_raw": 0.399,
+      "actual_value": 101.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Dylan Sampson",
+      "player_id": "00-0040162",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Receiving Yds",
+      "line": 25.5,
+      "projected": 25.5,
+      "model_over_prob": 0.414,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.735,
+          "over_prob_raw": 0.786
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.65,
+          "over_prob_raw": 0.683
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.54,
+          "over_prob_raw": 0.54
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.424,
+          "over_prob_raw": 0.387
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.356,
+          "over_prob_raw": 0.302
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.306,
+          "over_prob_raw": 0.243
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.266,
+          "over_prob_raw": 0.198
+        }
+      ],
+      "model_over_prob_raw": 0.375,
+      "actual_value": 56.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Dylan Sampson",
+      "player_id": "00-0040162",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.6,
+      "model_over_prob": 0.464,
+      "actual_value": 6.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Denzel Boston",
+      "player_id": "00-0041037",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Receiving Yds",
+      "line": 41.5,
+      "projected": 41.4,
+      "model_over_prob": 0.411,
+      "ladder": [
+        {
+          "line": 25.0,
+          "over_prob": 0.748,
+          "over_prob_raw": 0.8
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.666,
+          "over_prob_raw": 0.703
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.56,
+          "over_prob_raw": 0.567
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.439,
+          "over_prob_raw": 0.407
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.366,
+          "over_prob_raw": 0.314
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.314,
+          "over_prob_raw": 0.252
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.271,
+          "over_prob_raw": 0.204
+        }
+      ],
+      "model_over_prob_raw": 0.371,
+      "actual_value": 12.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Denzel Boston",
+      "player_id": "00-0041037",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Receptions",
+      "line": 3.0,
+      "projected": 3.2,
+      "model_over_prob": 0.396,
+      "actual_value": 2.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Denzel Boston",
+      "player_id": "00-0041037",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Anytime TD",
+      "model_prob": 0.15,
+      "trailing_n": 8,
+      "opp_per_gm": 6.0,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "KC Concepcion",
+      "player_id": "00-0041547",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Receiving Yds",
+      "line": 48.0,
+      "projected": 48.1,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 35.0,
+          "over_prob": 0.695,
+          "over_prob_raw": 0.738
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.598,
+          "over_prob_raw": 0.616
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.479,
+          "over_prob_raw": 0.459
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.386,
+          "over_prob_raw": 0.339
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.33,
+          "over_prob_raw": 0.271
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.284,
+          "over_prob_raw": 0.218
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.248,
+          "over_prob_raw": 0.179
+        }
+      ],
+      "model_over_prob_raw": 0.376,
+      "actual_value": 79.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "KC Concepcion",
+      "player_id": "00-0041547",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.6,
+      "model_over_prob": 0.457,
+      "actual_value": 9.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "KC Concepcion",
+      "player_id": "00-0041547",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Anytime TD",
+      "model_prob": 0.211,
+      "trailing_n": 8,
+      "opp_per_gm": 6.8,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jerry Jeudy",
+      "player_id": "00-0036407",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Receiving Yds",
+      "line": 33.5,
+      "projected": 33.3,
+      "model_over_prob": 0.41,
+      "ladder": [
+        {
+          "line": 20.0,
+          "over_prob": 0.699,
+          "over_prob_raw": 0.743
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.602,
+          "over_prob_raw": 0.621
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.484,
+          "over_prob_raw": 0.466
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.389,
+          "over_prob_raw": 0.343
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.332,
+          "over_prob_raw": 0.273
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.286,
+          "over_prob_raw": 0.22
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.249,
+          "over_prob_raw": 0.18
+        }
+      ],
+      "model_over_prob_raw": 0.369,
+      "actual_value": 15.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jerry Jeudy",
+      "player_id": "00-0036407",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.6,
+      "model_over_prob": 0.47,
+      "actual_value": 4.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Jerry Jeudy",
+      "player_id": "00-0036407",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Anytime TD",
+      "model_prob": 0.153,
+      "trailing_n": 8,
+      "opp_per_gm": 4.2,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Harold Fannin Jr.",
+      "player_id": "00-0040663",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Receiving Yds",
+      "line": 54.5,
+      "projected": 54.3,
+      "model_over_prob": 0.41,
+      "ladder": [
+        {
+          "line": 40.0,
+          "over_prob": 0.716,
+          "over_prob_raw": 0.763
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.624,
+          "over_prob_raw": 0.65
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.508,
+          "over_prob_raw": 0.497
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.402,
+          "over_prob_raw": 0.359
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.342,
+          "over_prob_raw": 0.285
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.295,
+          "over_prob_raw": 0.23
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.255,
+          "over_prob_raw": 0.187
+        }
+      ],
+      "model_over_prob_raw": 0.369,
+      "actual_value": 45.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Harold Fannin Jr.",
+      "player_id": "00-0040663",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Receptions",
+      "line": 4.5,
+      "projected": 4.3,
+      "model_over_prob": 0.414,
+      "actual_value": 6.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Harold Fannin Jr.",
+      "player_id": "00-0040663",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Anytime TD",
+      "model_prob": 0.162,
+      "trailing_n": 8,
+      "opp_per_gm": 7.0,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Kicking",
+      "player": "Andre Szmyt",
+      "player_id": "00-0038428",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.496,
+      "actual_value": 2.0,
+      "hit": true
+    },
+    {
+      "section": "Kicking",
+      "player": "Andre Szmyt",
+      "player_id": "00-0038428",
+      "team": "CLE",
+      "opp": "ATL",
+      "market": "Kicking Points",
+      "line": 7.0,
+      "projected": 6.9,
+      "model_over_prob": 0.456,
+      "actual_value": 9.0,
+      "hit": true
+    }
+  ]
 }

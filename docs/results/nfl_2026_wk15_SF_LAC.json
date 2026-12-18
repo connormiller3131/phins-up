@@ -13,6 +13,1648 @@
   "qb_out_diff": 0.0,
   "win_prob_model": "elo+qb1",
   "market_home_prob": 0.1607,
-  "graded": false,
-  "actual": null
+  "graded": true,
+  "actual": {
+    "away_score": 31,
+    "home_score": 21,
+    "winner": "SF",
+    "model_pick": "SF",
+    "model_correct": true,
+    "market_pick": "SF",
+    "market_correct": true
+  },
+  "graded_at": "2026-12-18T12:16:18",
+  "props_graded": [
+    {
+      "section": "Passing",
+      "player": "Brock Purdy",
+      "player_id": "00-0037834",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Passing Yds",
+      "line": 263.0,
+      "projected": 262.9,
+      "model_over_prob": 0.51,
+      "ladder": [
+        {
+          "line": 200.0,
+          "over_prob": 0.719,
+          "over_prob_raw": 0.767
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.64,
+          "over_prob_raw": 0.67
+        },
+        {
+          "line": 250.0,
+          "over_prob": 0.555,
+          "over_prob_raw": 0.559
+        },
+        {
+          "line": 275.0,
+          "over_prob": 0.468,
+          "over_prob_raw": 0.444
+        },
+        {
+          "line": 300.0,
+          "over_prob": 0.382,
+          "over_prob_raw": 0.333
+        },
+        {
+          "line": 325.0,
+          "over_prob": 0.3,
+          "over_prob_raw": 0.235
+        },
+        {
+          "line": 350.0,
+          "over_prob": 0.226,
+          "over_prob_raw": 0.156
+        }
+      ],
+      "model_over_prob_raw": 0.499,
+      "actual_value": 327.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Brock Purdy",
+      "player_id": "00-0037834",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Passing TDs",
+      "line": 2.0,
+      "projected": 2.0,
+      "model_over_prob": 0.326,
+      "actual_value": 3.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Brock Purdy",
+      "player_id": "00-0037834",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Completions",
+      "line": 20.5,
+      "projected": 20.6,
+      "model_over_prob": 0.503,
+      "actual_value": 24.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Brock Purdy",
+      "player_id": "00-0037834",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Pass Attempts",
+      "line": 28.0,
+      "projected": 28.1,
+      "model_over_prob": 0.503,
+      "actual_value": 33.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Brock Purdy",
+      "player_id": "00-0037834",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Rushing Yds",
+      "line": 15.5,
+      "projected": 15.7,
+      "model_over_prob": 0.415,
+      "model_over_prob_raw": 0.375,
+      "actual_value": 15.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Christian McCaffrey",
+      "player_id": "00-0033280",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Rushing Yds",
+      "line": 60.5,
+      "projected": 60.4,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 45.0,
+          "over_prob": 0.692,
+          "over_prob_raw": 0.735
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.613,
+          "over_prob_raw": 0.635
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.514,
+          "over_prob_raw": 0.505
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.423,
+          "over_prob_raw": 0.385
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.368,
+          "over_prob_raw": 0.316
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.326,
+          "over_prob_raw": 0.265
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.287,
+          "over_prob_raw": 0.22
+        }
+      ],
+      "model_over_prob_raw": 0.376,
+      "actual_value": 39.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Christian McCaffrey",
+      "player_id": "00-0033280",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Carries",
+      "line": 14.0,
+      "projected": 13.8,
+      "model_over_prob": 0.394,
+      "actual_value": 15.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Christian McCaffrey",
+      "player_id": "00-0033280",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Anytime TD",
+      "model_prob": 0.745,
+      "trailing_n": 8,
+      "opp_per_gm": 19.4,
+      "dk_odds": -265,
+      "dk_implied_prob": 0.726,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Christian McCaffrey",
+      "player_id": "00-0033280",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Rush + Rec Yds",
+      "line": 100.0,
+      "projected": 99.9,
+      "model_over_prob": 0.431,
+      "ladder": [
+        {
+          "line": 85.0,
+          "over_prob": 0.64,
+          "over_prob_raw": 0.67
+        },
+        {
+          "line": 90.0,
+          "over_prob": 0.568,
+          "over_prob_raw": 0.576
+        },
+        {
+          "line": 95.0,
+          "over_prob": 0.493,
+          "over_prob_raw": 0.477
+        },
+        {
+          "line": 100.0,
+          "over_prob": 0.431,
+          "over_prob_raw": 0.396
+        },
+        {
+          "line": 105.0,
+          "over_prob": 0.388,
+          "over_prob_raw": 0.34
+        },
+        {
+          "line": 110.0,
+          "over_prob": 0.349,
+          "over_prob_raw": 0.292
+        },
+        {
+          "line": 115.0,
+          "over_prob": 0.314,
+          "over_prob_raw": 0.251
+        }
+      ],
+      "model_over_prob_raw": 0.396,
+      "actual_value": 152.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Christian McCaffrey",
+      "player_id": "00-0033280",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Receiving Yds",
+      "line": 49.0,
+      "projected": 49.2,
+      "model_over_prob": 0.418,
+      "ladder": [
+        {
+          "line": 35.0,
+          "over_prob": 0.714,
+          "over_prob_raw": 0.761
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.623,
+          "over_prob_raw": 0.648
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.506,
+          "over_prob_raw": 0.494
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.402,
+          "over_prob_raw": 0.358
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.342,
+          "over_prob_raw": 0.284
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.295,
+          "over_prob_raw": 0.229
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.255,
+          "over_prob_raw": 0.186
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": 113.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Christian McCaffrey",
+      "player_id": "00-0033280",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Receptions",
+      "line": 4.0,
+      "projected": 4.1,
+      "model_over_prob": 0.387,
+      "actual_value": 7.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Kaelon Black",
+      "player_id": "00-0041052",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Rushing Yds",
+      "line": 39.0,
+      "projected": 39.0,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 25.0,
+          "over_prob": 0.669,
+          "over_prob_raw": 0.706
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.587,
+          "over_prob_raw": 0.602
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.484,
+          "over_prob_raw": 0.465
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.403,
+          "over_prob_raw": 0.36
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.355,
+          "over_prob_raw": 0.3
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.314,
+          "over_prob_raw": 0.251
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.279,
+          "over_prob_raw": 0.211
+        }
+      ],
+      "model_over_prob_raw": 0.377,
+      "actual_value": 31.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Kaelon Black",
+      "player_id": "00-0041052",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Carries",
+      "line": 8.5,
+      "projected": 8.3,
+      "model_over_prob": 0.392,
+      "actual_value": 9.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Kaelon Black",
+      "player_id": "00-0041052",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Anytime TD",
+      "model_prob": 0.371,
+      "trailing_n": 8,
+      "opp_per_gm": 9.0,
+      "dk_odds": 310,
+      "dk_implied_prob": 0.2439,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Kaelon Black",
+      "player_id": "00-0041052",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Rush + Rec Yds",
+      "line": 45.0,
+      "projected": 45.0,
+      "model_over_prob": 0.432,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.64,
+          "over_prob_raw": 0.67
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.568,
+          "over_prob_raw": 0.576
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.493,
+          "over_prob_raw": 0.477
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.432,
+          "over_prob_raw": 0.397
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.388,
+          "over_prob_raw": 0.341
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.349,
+          "over_prob_raw": 0.293
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.314,
+          "over_prob_raw": 0.251
+        }
+      ],
+      "model_over_prob_raw": 0.397,
+      "actual_value": 31.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Kaelon Black",
+      "player_id": "00-0041052",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Receiving Yds",
+      "line": 11.0,
+      "projected": 10.8,
+      "model_over_prob": 0.411,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.547,
+          "over_prob_raw": 0.549
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.429,
+          "over_prob_raw": 0.393
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.36,
+          "over_prob_raw": 0.306
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.31,
+          "over_prob_raw": 0.246
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.269,
+          "over_prob_raw": 0.2
+        }
+      ],
+      "model_over_prob_raw": 0.37,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Kaelon Black",
+      "player_id": "00-0041052",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Receptions",
+      "line": 1.0,
+      "projected": 1.2,
+      "model_over_prob": 0.33,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Mike Evans",
+      "player_id": "00-0031408",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Receiving Yds",
+      "line": 60.5,
+      "projected": 60.3,
+      "model_over_prob": 0.41,
+      "ladder": [
+        {
+          "line": 45.0,
+          "over_prob": 0.731,
+          "over_prob_raw": 0.781
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.645,
+          "over_prob_raw": 0.676
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.534,
+          "over_prob_raw": 0.531
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.419,
+          "over_prob_raw": 0.38
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.354,
+          "over_prob_raw": 0.299
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.304,
+          "over_prob_raw": 0.24
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.264,
+          "over_prob_raw": 0.195
+        }
+      ],
+      "model_over_prob_raw": 0.369,
+      "actual_value": 106.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Mike Evans",
+      "player_id": "00-0031408",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Receptions",
+      "line": 4.0,
+      "projected": 4.0,
+      "model_over_prob": 0.371,
+      "actual_value": 5.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Mike Evans",
+      "player_id": "00-0031408",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Anytime TD",
+      "model_prob": 0.323,
+      "trailing_n": 8,
+      "opp_per_gm": 6.6,
+      "dk_odds": 130,
+      "dk_implied_prob": 0.4348,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Deebo Samuel Sr.",
+      "player_id": "00-0035719",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Receiving Yds",
+      "line": 43.5,
+      "projected": 43.4,
+      "model_over_prob": 0.414,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.701,
+          "over_prob_raw": 0.746
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.607,
+          "over_prob_raw": 0.627
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.489,
+          "over_prob_raw": 0.471
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.392,
+          "over_prob_raw": 0.345
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.334,
+          "over_prob_raw": 0.275
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.289,
+          "over_prob_raw": 0.222
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.251,
+          "over_prob_raw": 0.181
+        }
+      ],
+      "model_over_prob_raw": 0.373,
+      "actual_value": 51.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Deebo Samuel Sr.",
+      "player_id": "00-0035719",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.3,
+      "model_over_prob": 0.414,
+      "actual_value": 4.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Deebo Samuel Sr.",
+      "player_id": "00-0035719",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Anytime TD",
+      "model_prob": 0.328,
+      "trailing_n": 8,
+      "opp_per_gm": 6.9,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Keenan Allen",
+      "player_id": "00-0030279",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Receiving Yds",
+      "line": 45.0,
+      "projected": 44.8,
+      "model_over_prob": 0.412,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.725,
+          "over_prob_raw": 0.774
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.636,
+          "over_prob_raw": 0.665
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.524,
+          "over_prob_raw": 0.518
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.412,
+          "over_prob_raw": 0.371
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.349,
+          "over_prob_raw": 0.293
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.3,
+          "over_prob_raw": 0.235
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.26,
+          "over_prob_raw": 0.191
+        }
+      ],
+      "model_over_prob_raw": 0.371,
+      "actual_value": 13.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Keenan Allen",
+      "player_id": "00-0030279",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Receptions",
+      "line": 4.0,
+      "projected": 3.9,
+      "model_over_prob": 0.352,
+      "actual_value": 2.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Keenan Allen",
+      "player_id": "00-0030279",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Anytime TD",
+      "model_prob": 0.231,
+      "trailing_n": 8,
+      "opp_per_gm": 5.2,
+      "dk_odds": 260,
+      "dk_implied_prob": 0.2778,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "George Kittle",
+      "player_id": "00-0033288",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Receiving Yds",
+      "line": 55.5,
+      "projected": 55.3,
+      "model_over_prob": 0.411,
+      "ladder": [
+        {
+          "line": 40.0,
+          "over_prob": 0.732,
+          "over_prob_raw": 0.782
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.646,
+          "over_prob_raw": 0.678
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.535,
+          "over_prob_raw": 0.533
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.421,
+          "over_prob_raw": 0.382
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.354,
+          "over_prob_raw": 0.299
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.304,
+          "over_prob_raw": 0.24
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.265,
+          "over_prob_raw": 0.196
+        }
+      ],
+      "model_over_prob_raw": 0.37,
+      "actual_value": 38.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "George Kittle",
+      "player_id": "00-0033288",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Receptions",
+      "line": 4.0,
+      "projected": 4.2,
+      "model_over_prob": 0.407,
+      "actual_value": 4.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "George Kittle",
+      "player_id": "00-0033288",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Anytime TD",
+      "model_prob": 0.404,
+      "trailing_n": 8,
+      "opp_per_gm": 6.8,
+      "dk_odds": 120,
+      "dk_implied_prob": 0.4545,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Kicking",
+      "player": "Eddy Pineiro",
+      "player_id": "00-0034173",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.506,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Eddy Pineiro",
+      "player_id": "00-0034173",
+      "team": "SF",
+      "opp": "LAC",
+      "market": "Kicking Points",
+      "line": 8.5,
+      "projected": 8.5,
+      "model_over_prob": 0.476,
+      "actual_value": 7.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Justin Herbert",
+      "player_id": "00-0036355",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Passing Yds",
+      "line": 205.5,
+      "projected": 205.3,
+      "model_over_prob": 0.51,
+      "ladder": [
+        {
+          "line": 125.0,
+          "over_prob": 0.769,
+          "over_prob_raw": 0.824
+        },
+        {
+          "line": 150.0,
+          "over_prob": 0.696,
+          "over_prob_raw": 0.74
+        },
+        {
+          "line": 175.0,
+          "over_prob": 0.614,
+          "over_prob_raw": 0.637
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.529,
+          "over_prob_raw": 0.525
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.442,
+          "over_prob_raw": 0.41
+        },
+        {
+          "line": 250.0,
+          "over_prob": 0.357,
+          "over_prob_raw": 0.302
+        },
+        {
+          "line": 275.0,
+          "over_prob": 0.277,
+          "over_prob_raw": 0.209
+        }
+      ],
+      "model_over_prob_raw": 0.499,
+      "actual_value": 291.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Justin Herbert",
+      "player_id": "00-0036355",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Passing TDs",
+      "line": 1.0,
+      "projected": 1.1,
+      "model_over_prob": 0.283,
+      "actual_value": 2.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Justin Herbert",
+      "player_id": "00-0036355",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Completions",
+      "line": 18.5,
+      "projected": 18.7,
+      "model_over_prob": 0.509,
+      "actual_value": 29.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Justin Herbert",
+      "player_id": "00-0036355",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Pass Attempts",
+      "line": 28.5,
+      "projected": 28.4,
+      "model_over_prob": 0.498,
+      "actual_value": 45.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Justin Herbert",
+      "player_id": "00-0036355",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Rushing Yds",
+      "line": 27.5,
+      "projected": 27.6,
+      "model_over_prob": 0.413,
+      "model_over_prob_raw": 0.372,
+      "actual_value": 8.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Omarion Hampton",
+      "player_id": "00-0040666",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Rushing Yds",
+      "line": 55.0,
+      "projected": 55.0,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 40.0,
+          "over_prob": 0.686,
+          "over_prob_raw": 0.728
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.605,
+          "over_prob_raw": 0.625
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.505,
+          "over_prob_raw": 0.493
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.417,
+          "over_prob_raw": 0.377
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.364,
+          "over_prob_raw": 0.311
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.323,
+          "over_prob_raw": 0.261
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.285,
+          "over_prob_raw": 0.218
+        }
+      ],
+      "model_over_prob_raw": 0.377,
+      "actual_value": 44.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Omarion Hampton",
+      "player_id": "00-0040666",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Carries",
+      "line": 14.5,
+      "projected": 14.5,
+      "model_over_prob": 0.41,
+      "actual_value": 12.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Omarion Hampton",
+      "player_id": "00-0040666",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Anytime TD",
+      "model_prob": 0.389,
+      "trailing_n": 8,
+      "opp_per_gm": 16.5,
+      "dk_odds": 120,
+      "dk_implied_prob": 0.4545,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Omarion Hampton",
+      "player_id": "00-0040666",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Rush + Rec Yds",
+      "line": 64.0,
+      "projected": 63.8,
+      "model_over_prob": 0.431,
+      "ladder": [
+        {
+          "line": 50.0,
+          "over_prob": 0.624,
+          "over_prob_raw": 0.65
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.55,
+          "over_prob_raw": 0.553
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.477,
+          "over_prob_raw": 0.456
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.421,
+          "over_prob_raw": 0.383
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.378,
+          "over_prob_raw": 0.328
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.34,
+          "over_prob_raw": 0.282
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.307,
+          "over_prob_raw": 0.243
+        }
+      ],
+      "model_over_prob_raw": 0.395,
+      "actual_value": 66.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Omarion Hampton",
+      "player_id": "00-0040666",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Receiving Yds",
+      "line": 11.5,
+      "projected": 11.4,
+      "model_over_prob": 0.413,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.562,
+          "over_prob_raw": 0.568
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.441,
+          "over_prob_raw": 0.408
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.367,
+          "over_prob_raw": 0.314
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.315,
+          "over_prob_raw": 0.252
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.272,
+          "over_prob_raw": 0.204
+        }
+      ],
+      "model_over_prob_raw": 0.372,
+      "actual_value": 22.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Omarion Hampton",
+      "player_id": "00-0040666",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Receptions",
+      "line": 1.5,
+      "projected": 1.5,
+      "model_over_prob": 0.436,
+      "actual_value": 4.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Keaton Mitchell",
+      "player_id": "00-0038454",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Rushing Yds",
+      "line": 8.5,
+      "projected": 8.7,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.479,
+          "over_prob_raw": 0.458
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.4,
+          "over_prob_raw": 0.356
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.353,
+          "over_prob_raw": 0.297
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.311,
+          "over_prob_raw": 0.248
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.277,
+          "over_prob_raw": 0.209
+        }
+      ],
+      "model_over_prob_raw": 0.38,
+      "actual_value": 6.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Keaton Mitchell",
+      "player_id": "00-0038454",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Carries",
+      "line": 3.0,
+      "projected": 3.1,
+      "model_over_prob": 0.423,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Keaton Mitchell",
+      "player_id": "00-0038454",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Anytime TD",
+      "model_prob": 0.126,
+      "trailing_n": 8,
+      "opp_per_gm": 5.5,
+      "dk_odds": 700,
+      "dk_implied_prob": 0.125,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Keaton Mitchell",
+      "player_id": "00-0038454",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Rush + Rec Yds",
+      "line": 18.5,
+      "projected": 18.4,
+      "model_over_prob": 0.431,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.619,
+          "over_prob_raw": 0.643
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.544,
+          "over_prob_raw": 0.544
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.47,
+          "over_prob_raw": 0.446
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.417,
+          "over_prob_raw": 0.377
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.375,
+          "over_prob_raw": 0.324
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.337,
+          "over_prob_raw": 0.278
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.304,
+          "over_prob_raw": 0.24
+        }
+      ],
+      "model_over_prob_raw": 0.395,
+      "actual_value": 9.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Keaton Mitchell",
+      "player_id": "00-0038454",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Receiving Yds",
+      "line": 14.5,
+      "projected": 14.7,
+      "model_over_prob": 0.418,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.634,
+          "over_prob_raw": 0.662
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.519,
+          "over_prob_raw": 0.512
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.41,
+          "over_prob_raw": 0.368
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.348,
+          "over_prob_raw": 0.291
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.299,
+          "over_prob_raw": 0.234
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.259,
+          "over_prob_raw": 0.19
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": 3.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Keaton Mitchell",
+      "player_id": "00-0038454",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Receptions",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.478,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Ladd McConkey",
+      "player_id": "00-0039915",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Receiving Yds",
+      "line": 46.5,
+      "projected": 46.3,
+      "model_over_prob": 0.412,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.748,
+          "over_prob_raw": 0.8
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.666,
+          "over_prob_raw": 0.703
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.56,
+          "over_prob_raw": 0.566
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.44,
+          "over_prob_raw": 0.407
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.367,
+          "over_prob_raw": 0.314
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.315,
+          "over_prob_raw": 0.252
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.272,
+          "over_prob_raw": 0.204
+        }
+      ],
+      "model_over_prob_raw": 0.371,
+      "actual_value": 33.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Ladd McConkey",
+      "player_id": "00-0039915",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.5,
+      "model_over_prob": 0.448,
+      "actual_value": 3.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Ladd McConkey",
+      "player_id": "00-0039915",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Anytime TD",
+      "model_prob": 0.168,
+      "trailing_n": 8,
+      "opp_per_gm": 5.5,
+      "dk_odds": 190,
+      "dk_implied_prob": 0.3448,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Quentin Johnston",
+      "player_id": "00-0038544",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Receiving Yds",
+      "line": 36.0,
+      "projected": 36.1,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 20.0,
+          "over_prob": 0.744,
+          "over_prob_raw": 0.796
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.661,
+          "over_prob_raw": 0.697
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.553,
+          "over_prob_raw": 0.557
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.435,
+          "over_prob_raw": 0.4
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.363,
+          "over_prob_raw": 0.31
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.312,
+          "over_prob_raw": 0.249
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.27,
+          "over_prob_raw": 0.202
+        }
+      ],
+      "model_over_prob_raw": 0.376,
+      "actual_value": 62.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Quentin Johnston",
+      "player_id": "00-0038544",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.3,
+      "model_over_prob": 0.396,
+      "actual_value": 6.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Quentin Johnston",
+      "player_id": "00-0038544",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Anytime TD",
+      "model_prob": 0.149,
+      "trailing_n": 8,
+      "opp_per_gm": 3.9,
+      "dk_odds": 320,
+      "dk_implied_prob": 0.2381,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Tre Harris",
+      "player_id": "00-0040727",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Receiving Yds",
+      "line": 35.5,
+      "projected": 35.7,
+      "model_over_prob": 0.418,
+      "ladder": [
+        {
+          "line": 20.0,
+          "over_prob": 0.737,
+          "over_prob_raw": 0.788
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.653,
+          "over_prob_raw": 0.687
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.544,
+          "over_prob_raw": 0.545
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.427,
+          "over_prob_raw": 0.39
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.359,
+          "over_prob_raw": 0.304
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.308,
+          "over_prob_raw": 0.244
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.268,
+          "over_prob_raw": 0.199
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Tre Harris",
+      "player_id": "00-0040727",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Receptions",
+      "line": 3.0,
+      "projected": 3.2,
+      "model_over_prob": 0.387,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Tre Harris",
+      "player_id": "00-0040727",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Anytime TD",
+      "model_prob": 0.117,
+      "trailing_n": 8,
+      "opp_per_gm": 4.6,
+      "dk_odds": 330,
+      "dk_implied_prob": 0.2326,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "David Njoku",
+      "player_id": "00-0033885",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Receiving Yds",
+      "line": 22.0,
+      "projected": 22.2,
+      "model_over_prob": 0.418,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.759,
+          "over_prob_raw": 0.813
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.681,
+          "over_prob_raw": 0.721
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.58,
+          "over_prob_raw": 0.592
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.458,
+          "over_prob_raw": 0.431
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.376,
+          "over_prob_raw": 0.325
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.323,
+          "over_prob_raw": 0.261
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.279,
+          "over_prob_raw": 0.211
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": 48.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "David Njoku",
+      "player_id": "00-0033885",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.3,
+      "model_over_prob": 0.4,
+      "actual_value": 4.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "David Njoku",
+      "player_id": "00-0033885",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Anytime TD",
+      "model_prob": 0.121,
+      "trailing_n": 8,
+      "opp_per_gm": 3.1,
+      "dk_odds": 320,
+      "dk_implied_prob": 0.2381,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Cameron Dicker",
+      "player_id": "00-0037224",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.52,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Cameron Dicker",
+      "player_id": "00-0037224",
+      "team": "LAC",
+      "opp": "SF",
+      "market": "Kicking Points",
+      "line": 7.0,
+      "projected": 7.0,
+      "model_over_prob": 0.467,
+      "actual_value": 1.0,
+      "hit": false
+    }
+  ]
 }

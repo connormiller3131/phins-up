@@ -13,6 +13,1643 @@
   "qb_out_diff": 0.0,
   "win_prob_model": "elo+qb1",
   "market_home_prob": 0.2511,
-  "graded": false,
-  "actual": null
+  "graded": true,
+  "actual": {
+    "away_score": 17,
+    "home_score": 13,
+    "winner": "HOU",
+    "model_pick": "HOU",
+    "model_correct": true,
+    "market_pick": "HOU",
+    "market_correct": true
+  },
+  "graded_at": "2026-12-25T13:21:22",
+  "props_graded": [
+    {
+      "section": "Passing",
+      "player": "C.J. Stroud",
+      "player_id": "00-0039163",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Passing Yds",
+      "line": 241.5,
+      "projected": 241.6,
+      "model_over_prob": 0.513,
+      "ladder": [
+        {
+          "line": 175.0,
+          "over_prob": 0.73,
+          "over_prob_raw": 0.78
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.653,
+          "over_prob_raw": 0.686
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.57,
+          "over_prob_raw": 0.577
+        },
+        {
+          "line": 250.0,
+          "over_prob": 0.483,
+          "over_prob_raw": 0.461
+        },
+        {
+          "line": 275.0,
+          "over_prob": 0.397,
+          "over_prob_raw": 0.349
+        },
+        {
+          "line": 300.0,
+          "over_prob": 0.315,
+          "over_prob_raw": 0.249
+        },
+        {
+          "line": 325.0,
+          "over_prob": 0.24,
+          "over_prob_raw": 0.167
+        }
+      ],
+      "model_over_prob_raw": 0.501,
+      "actual_value": 114.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "C.J. Stroud",
+      "player_id": "00-0039163",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Passing TDs",
+      "line": 2.0,
+      "projected": 1.8,
+      "model_over_prob": 0.271,
+      "actual_value": 2.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "C.J. Stroud",
+      "player_id": "00-0039163",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Completions",
+      "line": 22.0,
+      "projected": 22.1,
+      "model_over_prob": 0.504,
+      "actual_value": 16.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "C.J. Stroud",
+      "player_id": "00-0039163",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Pass Attempts",
+      "line": 35.0,
+      "projected": 35.0,
+      "model_over_prob": 0.5,
+      "actual_value": 28.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "C.J. Stroud",
+      "player_id": "00-0039163",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Rushing Yds",
+      "line": 14.5,
+      "projected": 14.3,
+      "model_over_prob": 0.409,
+      "model_over_prob_raw": 0.364,
+      "actual_value": 15.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Woody Marks",
+      "player_id": "00-0040583",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Rushing Yds",
+      "line": 47.5,
+      "projected": 47.7,
+      "model_over_prob": 0.422,
+      "ladder": [
+        {
+          "line": 35.0,
+          "over_prob": 0.651,
+          "over_prob_raw": 0.684
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.564,
+          "over_prob_raw": 0.57
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.463,
+          "over_prob_raw": 0.435
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.393,
+          "over_prob_raw": 0.344
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.347,
+          "over_prob_raw": 0.287
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.306,
+          "over_prob_raw": 0.239
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.273,
+          "over_prob_raw": 0.202
+        }
+      ],
+      "model_over_prob_raw": 0.381,
+      "actual_value": 68.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Woody Marks",
+      "player_id": "00-0040583",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Carries",
+      "line": 14.0,
+      "projected": 13.8,
+      "model_over_prob": 0.389,
+      "actual_value": 17.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Woody Marks",
+      "player_id": "00-0040583",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Anytime TD",
+      "model_prob": 0.285,
+      "trailing_n": 8,
+      "opp_per_gm": 15.9,
+      "dk_odds": 145,
+      "dk_implied_prob": 0.4082,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Woody Marks",
+      "player_id": "00-0040583",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Rush + Rec Yds",
+      "line": 63.0,
+      "projected": 63.1,
+      "model_over_prob": 0.436,
+      "ladder": [
+        {
+          "line": 50.0,
+          "over_prob": 0.616,
+          "over_prob_raw": 0.638
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.541,
+          "over_prob_raw": 0.539
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.468,
+          "over_prob_raw": 0.442
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.416,
+          "over_prob_raw": 0.373
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.375,
+          "over_prob_raw": 0.321
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.339,
+          "over_prob_raw": 0.277
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.304,
+          "over_prob_raw": 0.237
+        }
+      ],
+      "model_over_prob_raw": 0.399,
+      "actual_value": 79.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Woody Marks",
+      "player_id": "00-0040583",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Receiving Yds",
+      "line": 21.5,
+      "projected": 21.3,
+      "model_over_prob": 0.413,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.747,
+          "over_prob_raw": 0.8
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.666,
+          "over_prob_raw": 0.702
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.561,
+          "over_prob_raw": 0.565
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.44,
+          "over_prob_raw": 0.405
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.368,
+          "over_prob_raw": 0.313
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.317,
+          "over_prob_raw": 0.251
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.275,
+          "over_prob_raw": 0.204
+        }
+      ],
+      "model_over_prob_raw": 0.37,
+      "actual_value": 11.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Woody Marks",
+      "player_id": "00-0040583",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Receptions",
+      "line": 2.0,
+      "projected": 2.2,
+      "model_over_prob": 0.375,
+      "actual_value": 2.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Emari Demercado",
+      "player_id": "00-0038705",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Rushing Yds",
+      "line": 19.5,
+      "projected": 19.5,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.678,
+          "over_prob_raw": 0.718
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.599,
+          "over_prob_raw": 0.616
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.498,
+          "over_prob_raw": 0.481
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.413,
+          "over_prob_raw": 0.369
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.363,
+          "over_prob_raw": 0.307
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.321,
+          "over_prob_raw": 0.256
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.284,
+          "over_prob_raw": 0.214
+        }
+      ],
+      "model_over_prob_raw": 0.378,
+      "actual_value": 54.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Emari Demercado",
+      "player_id": "00-0038705",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Carries",
+      "line": 5.0,
+      "projected": 5.2,
+      "model_over_prob": 0.431,
+      "actual_value": 14.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Emari Demercado",
+      "player_id": "00-0038705",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Anytime TD",
+      "model_prob": 0.132,
+      "trailing_n": 8,
+      "opp_per_gm": 5.0,
+      "dk_odds": 2000,
+      "dk_implied_prob": 0.0476,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Emari Demercado",
+      "player_id": "00-0038705",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Rush + Rec Yds",
+      "line": 24.0,
+      "projected": 23.8,
+      "model_over_prob": 0.433,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.626,
+          "over_prob_raw": 0.651
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.553,
+          "over_prob_raw": 0.555
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.481,
+          "over_prob_raw": 0.458
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.424,
+          "over_prob_raw": 0.384
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.381,
+          "over_prob_raw": 0.329
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.343,
+          "over_prob_raw": 0.282
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.31,
+          "over_prob_raw": 0.243
+        }
+      ],
+      "model_over_prob_raw": 0.395,
+      "actual_value": 62.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Emari Demercado",
+      "player_id": "00-0038705",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Receiving Yds",
+      "line": 8.0,
+      "projected": 8.2,
+      "model_over_prob": 0.421,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.486,
+          "over_prob_raw": 0.465
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.391,
+          "over_prob_raw": 0.342
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.335,
+          "over_prob_raw": 0.273
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.289,
+          "over_prob_raw": 0.22
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.252,
+          "over_prob_raw": 0.18
+        }
+      ],
+      "model_over_prob_raw": 0.38,
+      "actual_value": 8.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Emari Demercado",
+      "player_id": "00-0038705",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Receptions",
+      "line": 1.0,
+      "projected": 1.0,
+      "model_over_prob": 0.272,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Nico Collins",
+      "player_id": "00-0036554",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Receiving Yds",
+      "line": 54.0,
+      "projected": 54.0,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 40.0,
+          "over_prob": 0.71,
+          "over_prob_raw": 0.757
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.62,
+          "over_prob_raw": 0.643
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.504,
+          "over_prob_raw": 0.489
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.401,
+          "over_prob_raw": 0.354
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.343,
+          "over_prob_raw": 0.282
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.296,
+          "over_prob_raw": 0.227
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.256,
+          "over_prob_raw": 0.184
+        }
+      ],
+      "model_over_prob_raw": 0.373,
+      "actual_value": 8.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Nico Collins",
+      "player_id": "00-0036554",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Receptions",
+      "line": 4.5,
+      "projected": 4.6,
+      "model_over_prob": 0.457,
+      "actual_value": 3.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Nico Collins",
+      "player_id": "00-0036554",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Anytime TD",
+      "model_prob": 0.242,
+      "trailing_n": 8,
+      "opp_per_gm": 7.6,
+      "dk_odds": 170,
+      "dk_implied_prob": 0.3704,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Xavier Hutchinson",
+      "player_id": "00-0038618",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Receiving Yds",
+      "line": 38.5,
+      "projected": 38.5,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 25.0,
+          "over_prob": 0.703,
+          "over_prob_raw": 0.748
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.609,
+          "over_prob_raw": 0.629
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.493,
+          "over_prob_raw": 0.474
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.395,
+          "over_prob_raw": 0.347
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.338,
+          "over_prob_raw": 0.276
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.291,
+          "over_prob_raw": 0.222
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.254,
+          "over_prob_raw": 0.182
+        }
+      ],
+      "model_over_prob_raw": 0.375,
+      "actual_value": 5.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Xavier Hutchinson",
+      "player_id": "00-0038618",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.4,
+      "model_over_prob": 0.434,
+      "actual_value": 3.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Xavier Hutchinson",
+      "player_id": "00-0038618",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Anytime TD",
+      "model_prob": 0.253,
+      "trailing_n": 8,
+      "opp_per_gm": 6.4,
+      "dk_odds": 425,
+      "dk_implied_prob": 0.1905,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Marvin Harrison Jr.",
+      "player_id": "00-0039849",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Receiving Yds",
+      "line": 34.5,
+      "projected": 34.3,
+      "model_over_prob": 0.413,
+      "ladder": [
+        {
+          "line": 20.0,
+          "over_prob": 0.715,
+          "over_prob_raw": 0.763
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.626,
+          "over_prob_raw": 0.651
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.51,
+          "over_prob_raw": 0.498
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.405,
+          "over_prob_raw": 0.359
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.345,
+          "over_prob_raw": 0.285
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.298,
+          "over_prob_raw": 0.23
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.259,
+          "over_prob_raw": 0.187
+        }
+      ],
+      "model_over_prob_raw": 0.369,
+      "actual_value": 66.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Marvin Harrison Jr.",
+      "player_id": "00-0039849",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Receptions",
+      "line": 3.0,
+      "projected": 2.9,
+      "model_over_prob": 0.338,
+      "actual_value": 6.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Marvin Harrison Jr.",
+      "player_id": "00-0039849",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Anytime TD",
+      "model_prob": 0.227,
+      "trailing_n": 8,
+      "opp_per_gm": 4.8,
+      "dk_odds": 400,
+      "dk_implied_prob": 0.2,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Dalton Schultz",
+      "player_id": "00-0034383",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Receiving Yds",
+      "line": 28.5,
+      "projected": 28.4,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.701,
+          "over_prob_raw": 0.746
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.607,
+          "over_prob_raw": 0.627
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.49,
+          "over_prob_raw": 0.471
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.394,
+          "over_prob_raw": 0.345
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.337,
+          "over_prob_raw": 0.275
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.291,
+          "over_prob_raw": 0.222
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.253,
+          "over_prob_raw": 0.181
+        }
+      ],
+      "model_over_prob_raw": 0.373,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Dalton Schultz",
+      "player_id": "00-0034383",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.7,
+      "model_over_prob": 0.472,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Dalton Schultz",
+      "player_id": "00-0034383",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Anytime TD",
+      "model_prob": 0.168,
+      "trailing_n": 8,
+      "opp_per_gm": 4.4,
+      "dk_odds": 400,
+      "dk_implied_prob": 0.2,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Ka'imi Fairbairn",
+      "player_id": "00-0032726",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.516,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Ka'imi Fairbairn",
+      "player_id": "00-0032726",
+      "team": "HOU",
+      "opp": "PHI",
+      "market": "Kicking Points",
+      "line": 7.5,
+      "projected": 7.3,
+      "model_over_prob": 0.452,
+      "actual_value": 5.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Joe Milton III",
+      "player_id": "00-0039398",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Passing Yds",
+      "line": 156.0,
+      "projected": 155.8,
+      "model_over_prob": 0.511,
+      "ladder": [
+        {
+          "line": 75.0,
+          "over_prob": 0.771,
+          "over_prob_raw": 0.826
+        },
+        {
+          "line": 100.0,
+          "over_prob": 0.698,
+          "over_prob_raw": 0.742
+        },
+        {
+          "line": 125.0,
+          "over_prob": 0.617,
+          "over_prob_raw": 0.64
+        },
+        {
+          "line": 150.0,
+          "over_prob": 0.532,
+          "over_prob_raw": 0.527
+        },
+        {
+          "line": 175.0,
+          "over_prob": 0.446,
+          "over_prob_raw": 0.412
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.361,
+          "over_prob_raw": 0.304
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.281,
+          "over_prob_raw": 0.211
+        }
+      ],
+      "model_over_prob_raw": 0.499,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Passing",
+      "player": "Joe Milton III",
+      "player_id": "00-0039398",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Passing TDs",
+      "line": 0.5,
+      "projected": 0.7,
+      "model_over_prob": 0.479,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Passing",
+      "player": "Joe Milton III",
+      "player_id": "00-0039398",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Completions",
+      "line": 13.0,
+      "projected": 13.0,
+      "model_over_prob": 0.499,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Passing",
+      "player": "Joe Milton III",
+      "player_id": "00-0039398",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Pass Attempts",
+      "line": 23.0,
+      "projected": 23.2,
+      "model_over_prob": 0.506,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Joe Milton III",
+      "player_id": "00-0039398",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Rushing Yds",
+      "line": 20.5,
+      "projected": 20.6,
+      "model_over_prob": 0.415,
+      "model_over_prob_raw": 0.372,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Saquon Barkley",
+      "player_id": "00-0034844",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Rushing Yds",
+      "line": 46.5,
+      "projected": 46.6,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.707,
+          "over_prob_raw": 0.753
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.633,
+          "over_prob_raw": 0.661
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.539,
+          "over_prob_raw": 0.536
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.443,
+          "over_prob_raw": 0.408
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.383,
+          "over_prob_raw": 0.331
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.337,
+          "over_prob_raw": 0.275
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.299,
+          "over_prob_raw": 0.231
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Saquon Barkley",
+      "player_id": "00-0034844",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Carries",
+      "line": 12.5,
+      "projected": 12.3,
+      "model_over_prob": 0.398,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Saquon Barkley",
+      "player_id": "00-0034844",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Anytime TD",
+      "model_prob": 0.315,
+      "trailing_n": 8,
+      "opp_per_gm": 12.1,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Saquon Barkley",
+      "player_id": "00-0034844",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Rush + Rec Yds",
+      "line": 53.5,
+      "projected": 53.3,
+      "model_over_prob": 0.432,
+      "ladder": [
+        {
+          "line": 40.0,
+          "over_prob": 0.619,
+          "over_prob_raw": 0.642
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.544,
+          "over_prob_raw": 0.543
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.471,
+          "over_prob_raw": 0.445
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.418,
+          "over_prob_raw": 0.376
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.376,
+          "over_prob_raw": 0.323
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.339,
+          "over_prob_raw": 0.278
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.306,
+          "over_prob_raw": 0.239
+        }
+      ],
+      "model_over_prob_raw": 0.394,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Saquon Barkley",
+      "player_id": "00-0034844",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Receiving Yds",
+      "line": 7.0,
+      "projected": 6.9,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.454,
+          "over_prob_raw": 0.423
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.375,
+          "over_prob_raw": 0.322
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.323,
+          "over_prob_raw": 0.258
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.279,
+          "over_prob_raw": 0.209
+        }
+      ],
+      "model_over_prob_raw": 0.373,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Saquon Barkley",
+      "player_id": "00-0034844",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Receptions",
+      "line": 1.0,
+      "projected": 0.8,
+      "model_over_prob": 0.193,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Will Shipley",
+      "player_id": "00-0039746",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Rushing Yds",
+      "line": 20.5,
+      "projected": 20.3,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.691,
+          "over_prob_raw": 0.734
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.611,
+          "over_prob_raw": 0.632
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.513,
+          "over_prob_raw": 0.501
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.423,
+          "over_prob_raw": 0.382
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.369,
+          "over_prob_raw": 0.314
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.328,
+          "over_prob_raw": 0.264
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.289,
+          "over_prob_raw": 0.219
+        }
+      ],
+      "model_over_prob_raw": 0.374,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Will Shipley",
+      "player_id": "00-0039746",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Carries",
+      "line": 5.5,
+      "projected": 5.6,
+      "model_over_prob": 0.424,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Will Shipley",
+      "player_id": "00-0039746",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Anytime TD",
+      "model_prob": 0.115,
+      "trailing_n": 8,
+      "opp_per_gm": 5.6,
+      "dk_odds": 390,
+      "dk_implied_prob": 0.2041,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Will Shipley",
+      "player_id": "00-0039746",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Rush + Rec Yds",
+      "line": 23.0,
+      "projected": 22.9,
+      "model_over_prob": 0.434,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.614,
+          "over_prob_raw": 0.636
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.539,
+          "over_prob_raw": 0.536
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.467,
+          "over_prob_raw": 0.44
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.414,
+          "over_prob_raw": 0.371
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.373,
+          "over_prob_raw": 0.319
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.338,
+          "over_prob_raw": 0.276
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.304,
+          "over_prob_raw": 0.236
+        }
+      ],
+      "model_over_prob_raw": 0.397,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Will Shipley",
+      "player_id": "00-0039746",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Receiving Yds",
+      "line": 4.0,
+      "projected": 4.0,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.402,
+          "over_prob_raw": 0.355
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.344,
+          "over_prob_raw": 0.283
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.296,
+          "over_prob_raw": 0.227
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.257,
+          "over_prob_raw": 0.185
+        }
+      ],
+      "model_over_prob_raw": 0.375,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Will Shipley",
+      "player_id": "00-0039746",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Receptions",
+      "line": 0.5,
+      "projected": 0.5,
+      "model_over_prob": 0.383,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "DeVonta Smith",
+      "player_id": "00-0036912",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Receiving Yds",
+      "line": 72.0,
+      "projected": 72.2,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 55.0,
+          "over_prob": 0.759,
+          "over_prob_raw": 0.813
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.68,
+          "over_prob_raw": 0.72
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.581,
+          "over_prob_raw": 0.592
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.459,
+          "over_prob_raw": 0.43
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.378,
+          "over_prob_raw": 0.325
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.325,
+          "over_prob_raw": 0.261
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.281,
+          "over_prob_raw": 0.211
+        }
+      ],
+      "model_over_prob_raw": 0.378,
+      "actual_value": 44.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "DeVonta Smith",
+      "player_id": "00-0036912",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Receptions",
+      "line": 5.5,
+      "projected": 5.5,
+      "model_over_prob": 0.444,
+      "actual_value": 3.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "DeVonta Smith",
+      "player_id": "00-0036912",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Anytime TD",
+      "model_prob": 0.275,
+      "trailing_n": 8,
+      "opp_per_gm": 10.0,
+      "dk_odds": 215,
+      "dk_implied_prob": 0.3175,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Makai Lemon",
+      "player_id": "00-0040867",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Receiving Yds",
+      "line": 42.0,
+      "projected": 42.0,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 25.0,
+          "over_prob": 0.756,
+          "over_prob_raw": 0.81
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.677,
+          "over_prob_raw": 0.716
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.576,
+          "over_prob_raw": 0.586
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.455,
+          "over_prob_raw": 0.424
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.375,
+          "over_prob_raw": 0.322
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.323,
+          "over_prob_raw": 0.258
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.279,
+          "over_prob_raw": 0.209
+        }
+      ],
+      "model_over_prob_raw": 0.373,
+      "actual_value": 34.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Makai Lemon",
+      "player_id": "00-0040867",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Receptions",
+      "line": 4.0,
+      "projected": 3.9,
+      "model_over_prob": 0.346,
+      "actual_value": 4.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Makai Lemon",
+      "player_id": "00-0040867",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Anytime TD",
+      "model_prob": 0.139,
+      "trailing_n": 8,
+      "opp_per_gm": 6.1,
+      "dk_odds": 550,
+      "dk_implied_prob": 0.1538,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Darius Cooper",
+      "player_id": "00-0040024",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Receiving Yds",
+      "line": 23.5,
+      "projected": 23.6,
+      "model_over_prob": 0.418,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.704,
+          "over_prob_raw": 0.749
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.61,
+          "over_prob_raw": 0.63
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.494,
+          "over_prob_raw": 0.476
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.395,
+          "over_prob_raw": 0.347
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.338,
+          "over_prob_raw": 0.276
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.292,
+          "over_prob_raw": 0.223
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.254,
+          "over_prob_raw": 0.182
+        }
+      ],
+      "model_over_prob_raw": 0.376,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Darius Cooper",
+      "player_id": "00-0040024",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Receptions",
+      "line": 2.0,
+      "projected": 2.1,
+      "model_over_prob": 0.337,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Darius Cooper",
+      "player_id": "00-0040024",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Anytime TD",
+      "model_prob": 0.103,
+      "trailing_n": 8,
+      "opp_per_gm": 4.2,
+      "dk_odds": 600,
+      "dk_implied_prob": 0.1429,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Dallas Goedert",
+      "player_id": "00-0034351",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Receiving Yds",
+      "line": 32.0,
+      "projected": 32.2,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.759,
+          "over_prob_raw": 0.813
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.68,
+          "over_prob_raw": 0.72
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.581,
+          "over_prob_raw": 0.592
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.459,
+          "over_prob_raw": 0.43
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.378,
+          "over_prob_raw": 0.325
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.325,
+          "over_prob_raw": 0.261
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.281,
+          "over_prob_raw": 0.211
+        }
+      ],
+      "model_over_prob_raw": 0.378,
+      "actual_value": 39.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Dallas Goedert",
+      "player_id": "00-0034351",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Receptions",
+      "line": 3.0,
+      "projected": 3.1,
+      "model_over_prob": 0.374,
+      "actual_value": 3.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Dallas Goedert",
+      "player_id": "00-0034351",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Anytime TD",
+      "model_prob": 0.094,
+      "trailing_n": 8,
+      "opp_per_gm": 5.0,
+      "dk_odds": 425,
+      "dk_implied_prob": 0.1905,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Jake Elliott",
+      "player_id": "00-0033787",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.5,
+      "model_over_prob": 0.456,
+      "actual_value": 2.0,
+      "hit": true
+    },
+    {
+      "section": "Kicking",
+      "player": "Jake Elliott",
+      "player_id": "00-0033787",
+      "team": "PHI",
+      "opp": "HOU",
+      "market": "Kicking Points",
+      "line": 6.0,
+      "projected": 5.8,
+      "model_over_prob": 0.456,
+      "actual_value": 7.0,
+      "hit": true
+    }
+  ]
 }

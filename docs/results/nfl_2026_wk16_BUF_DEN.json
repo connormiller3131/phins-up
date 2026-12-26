@@ -13,6 +13,1655 @@
   "qb_out_diff": 0.0,
   "win_prob_model": "elo+qb1",
   "market_home_prob": 0.3874,
-  "graded": false,
-  "actual": null
+  "graded": true,
+  "actual": {
+    "away_score": 24,
+    "home_score": 20,
+    "winner": "BUF",
+    "model_pick": "BUF",
+    "model_correct": true,
+    "market_pick": "BUF",
+    "market_correct": true
+  },
+  "graded_at": "2026-12-26T12:40:38",
+  "props_graded": [
+    {
+      "section": "Passing",
+      "player": "Josh Allen",
+      "player_id": "00-0034857",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Passing Yds",
+      "line": 220.0,
+      "projected": 220.2,
+      "model_over_prob": 0.513,
+      "ladder": [
+        {
+          "line": 150.0,
+          "over_prob": 0.741,
+          "over_prob_raw": 0.793
+        },
+        {
+          "line": 175.0,
+          "over_prob": 0.664,
+          "over_prob_raw": 0.7
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.582,
+          "over_prob_raw": 0.593
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.496,
+          "over_prob_raw": 0.478
+        },
+        {
+          "line": 250.0,
+          "over_prob": 0.41,
+          "over_prob_raw": 0.365
+        },
+        {
+          "line": 275.0,
+          "over_prob": 0.327,
+          "over_prob_raw": 0.263
+        },
+        {
+          "line": 300.0,
+          "over_prob": 0.25,
+          "over_prob_raw": 0.177
+        }
+      ],
+      "model_over_prob_raw": 0.501,
+      "actual_value": 291.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Josh Allen",
+      "player_id": "00-0034857",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Passing TDs",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.505,
+      "actual_value": 3.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Josh Allen",
+      "player_id": "00-0034857",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Completions",
+      "line": 18.0,
+      "projected": 18.1,
+      "model_over_prob": 0.507,
+      "actual_value": 26.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Josh Allen",
+      "player_id": "00-0034857",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Pass Attempts",
+      "line": 29.0,
+      "projected": 28.9,
+      "model_over_prob": 0.498,
+      "actual_value": 39.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Josh Allen",
+      "player_id": "00-0034857",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Rushing Yds",
+      "line": 29.0,
+      "projected": 29.0,
+      "model_over_prob": 0.413,
+      "model_over_prob_raw": 0.37,
+      "actual_value": 25.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "James Cook",
+      "player_id": "00-0037248",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Rushing Yds",
+      "line": 91.0,
+      "projected": 90.8,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 75.0,
+          "over_prob": 0.698,
+          "over_prob_raw": 0.742
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.62,
+          "over_prob_raw": 0.644
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.523,
+          "over_prob_raw": 0.515
+        },
+        {
+          "line": 90.0,
+          "over_prob": 0.43,
+          "over_prob_raw": 0.392
+        },
+        {
+          "line": 95.0,
+          "over_prob": 0.375,
+          "over_prob_raw": 0.321
+        },
+        {
+          "line": 100.0,
+          "over_prob": 0.331,
+          "over_prob_raw": 0.268
+        },
+        {
+          "line": 105.0,
+          "over_prob": 0.293,
+          "over_prob_raw": 0.224
+        }
+      ],
+      "model_over_prob_raw": 0.374,
+      "actual_value": 56.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "James Cook",
+      "player_id": "00-0037248",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Carries",
+      "line": 20.5,
+      "projected": 20.6,
+      "model_over_prob": 0.421,
+      "actual_value": 16.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "James Cook",
+      "player_id": "00-0037248",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Anytime TD",
+      "model_prob": 0.765,
+      "trailing_n": 8,
+      "opp_per_gm": 23.2,
+      "dk_odds": -170,
+      "dk_implied_prob": 0.6296,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "James Cook",
+      "player_id": "00-0037248",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Rush + Rec Yds",
+      "line": 104.5,
+      "projected": 104.3,
+      "model_over_prob": 0.433,
+      "ladder": [
+        {
+          "line": 90.0,
+          "over_prob": 0.633,
+          "over_prob_raw": 0.66
+        },
+        {
+          "line": 95.0,
+          "over_prob": 0.561,
+          "over_prob_raw": 0.565
+        },
+        {
+          "line": 100.0,
+          "over_prob": 0.487,
+          "over_prob_raw": 0.466
+        },
+        {
+          "line": 105.0,
+          "over_prob": 0.428,
+          "over_prob_raw": 0.389
+        },
+        {
+          "line": 110.0,
+          "over_prob": 0.384,
+          "over_prob_raw": 0.333
+        },
+        {
+          "line": 115.0,
+          "over_prob": 0.347,
+          "over_prob_raw": 0.287
+        },
+        {
+          "line": 120.0,
+          "over_prob": 0.313,
+          "over_prob_raw": 0.247
+        }
+      ],
+      "model_over_prob_raw": 0.395,
+      "actual_value": 96.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "James Cook",
+      "player_id": "00-0037248",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Receiving Yds",
+      "line": 11.5,
+      "projected": 11.5,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.567,
+          "over_prob_raw": 0.574
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.446,
+          "over_prob_raw": 0.412
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.371,
+          "over_prob_raw": 0.316
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.319,
+          "over_prob_raw": 0.254
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.276,
+          "over_prob_raw": 0.205
+        }
+      ],
+      "model_over_prob_raw": 0.375,
+      "actual_value": 40.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "James Cook",
+      "player_id": "00-0037248",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Receptions",
+      "line": 1.5,
+      "projected": 1.3,
+      "model_over_prob": 0.38,
+      "actual_value": 4.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Ty Johnson",
+      "player_id": "00-0035537",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Rushing Yds",
+      "line": 6.5,
+      "projected": 6.5,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.442,
+          "over_prob_raw": 0.407
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.382,
+          "over_prob_raw": 0.33
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.337,
+          "over_prob_raw": 0.275
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.299,
+          "over_prob_raw": 0.231
+        }
+      ],
+      "model_over_prob_raw": 0.377,
+      "actual_value": -2.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Ty Johnson",
+      "player_id": "00-0035537",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Carries",
+      "line": 1.5,
+      "projected": 1.5,
+      "model_over_prob": 0.413,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Ty Johnson",
+      "player_id": "00-0035537",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Anytime TD",
+      "model_prob": 0.149,
+      "trailing_n": 8,
+      "opp_per_gm": 3.8,
+      "dk_odds": 800,
+      "dk_implied_prob": 0.1111,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Ty Johnson",
+      "player_id": "00-0035537",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Rush + Rec Yds",
+      "line": 25.5,
+      "projected": 25.3,
+      "model_over_prob": 0.433,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.646,
+          "over_prob_raw": 0.677
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.576,
+          "over_prob_raw": 0.585
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.501,
+          "over_prob_raw": 0.485
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.438,
+          "over_prob_raw": 0.402
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.393,
+          "over_prob_raw": 0.344
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.355,
+          "over_prob_raw": 0.297
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.319,
+          "over_prob_raw": 0.254
+        }
+      ],
+      "model_over_prob_raw": 0.395,
+      "actual_value": 13.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Ty Johnson",
+      "player_id": "00-0035537",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Receiving Yds",
+      "line": 21.0,
+      "projected": 20.9,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.741,
+          "over_prob_raw": 0.793
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.658,
+          "over_prob_raw": 0.693
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.552,
+          "over_prob_raw": 0.553
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.433,
+          "over_prob_raw": 0.396
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.364,
+          "over_prob_raw": 0.308
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.313,
+          "over_prob_raw": 0.247
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.272,
+          "over_prob_raw": 0.201
+        }
+      ],
+      "model_over_prob_raw": 0.373,
+      "actual_value": 15.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Ty Johnson",
+      "player_id": "00-0035537",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Receptions",
+      "line": 2.0,
+      "projected": 2.2,
+      "model_over_prob": 0.362,
+      "actual_value": 4.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "DJ Moore",
+      "player_id": "00-0034827",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Receiving Yds",
+      "line": 59.0,
+      "projected": 58.9,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 45.0,
+          "over_prob": 0.71,
+          "over_prob_raw": 0.757
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.619,
+          "over_prob_raw": 0.642
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.503,
+          "over_prob_raw": 0.488
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.4,
+          "over_prob_raw": 0.353
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.342,
+          "over_prob_raw": 0.281
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.295,
+          "over_prob_raw": 0.226
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.256,
+          "over_prob_raw": 0.184
+        }
+      ],
+      "model_over_prob_raw": 0.373,
+      "actual_value": 70.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "DJ Moore",
+      "player_id": "00-0034827",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Receptions",
+      "line": 4.5,
+      "projected": 4.4,
+      "model_over_prob": 0.428,
+      "actual_value": 3.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "DJ Moore",
+      "player_id": "00-0034827",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Anytime TD",
+      "model_prob": 0.361,
+      "trailing_n": 8,
+      "opp_per_gm": 7.4,
+      "dk_odds": 170,
+      "dk_implied_prob": 0.3704,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Khalil Shakir",
+      "player_id": "00-0037261",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Receiving Yds",
+      "line": 58.0,
+      "projected": 58.1,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 45.0,
+          "over_prob": 0.696,
+          "over_prob_raw": 0.74
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.6,
+          "over_prob_raw": 0.618
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.482,
+          "over_prob_raw": 0.46
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.39,
+          "over_prob_raw": 0.34
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.334,
+          "over_prob_raw": 0.271
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.289,
+          "over_prob_raw": 0.219
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.251,
+          "over_prob_raw": 0.179
+        }
+      ],
+      "model_over_prob_raw": 0.377,
+      "actual_value": 103.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Khalil Shakir",
+      "player_id": "00-0037261",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Receptions",
+      "line": 4.0,
+      "projected": 4.2,
+      "model_over_prob": 0.401,
+      "actual_value": 7.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Khalil Shakir",
+      "player_id": "00-0037261",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Anytime TD",
+      "model_prob": 0.28,
+      "trailing_n": 8,
+      "opp_per_gm": 7.0,
+      "dk_odds": 225,
+      "dk_implied_prob": 0.3077,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Keon Coleman",
+      "player_id": "00-0039901",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Receiving Yds",
+      "line": 24.5,
+      "projected": 24.4,
+      "model_over_prob": 0.414,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.717,
+          "over_prob_raw": 0.765
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.628,
+          "over_prob_raw": 0.654
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.513,
+          "over_prob_raw": 0.501
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.406,
+          "over_prob_raw": 0.361
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.347,
+          "over_prob_raw": 0.287
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.299,
+          "over_prob_raw": 0.231
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.259,
+          "over_prob_raw": 0.187
+        }
+      ],
+      "model_over_prob_raw": 0.371,
+      "actual_value": 12.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Keon Coleman",
+      "player_id": "00-0039901",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Receptions",
+      "line": 2.0,
+      "projected": 2.2,
+      "model_over_prob": 0.38,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Keon Coleman",
+      "player_id": "00-0039901",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Anytime TD",
+      "model_prob": 0.202,
+      "trailing_n": 8,
+      "opp_per_gm": 4.1,
+      "dk_odds": 425,
+      "dk_implied_prob": 0.1905,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Dalton Kincaid",
+      "player_id": "00-0038933",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Receiving Yds",
+      "line": 37.0,
+      "projected": 36.8,
+      "model_over_prob": 0.414,
+      "ladder": [
+        {
+          "line": 20.0,
+          "over_prob": 0.754,
+          "over_prob_raw": 0.808
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.674,
+          "over_prob_raw": 0.713
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.574,
+          "over_prob_raw": 0.583
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.453,
+          "over_prob_raw": 0.421
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.375,
+          "over_prob_raw": 0.321
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.322,
+          "over_prob_raw": 0.257
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.279,
+          "over_prob_raw": 0.208
+        }
+      ],
+      "model_over_prob_raw": 0.371,
+      "actual_value": 51.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Dalton Kincaid",
+      "player_id": "00-0038933",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Receptions",
+      "line": 3.0,
+      "projected": 3.2,
+      "model_over_prob": 0.384,
+      "actual_value": 7.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Dalton Kincaid",
+      "player_id": "00-0038933",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Anytime TD",
+      "model_prob": 0.212,
+      "trailing_n": 8,
+      "opp_per_gm": 4.8,
+      "dk_odds": 245,
+      "dk_implied_prob": 0.2899,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Kicking",
+      "player": "Tyler Bass",
+      "player_id": "00-0036162",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.509,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Tyler Bass",
+      "player_id": "00-0036162",
+      "team": "BUF",
+      "opp": "DEN",
+      "market": "Kicking Points",
+      "line": 8.0,
+      "projected": 7.9,
+      "model_over_prob": 0.464,
+      "actual_value": 6.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Bo Nix",
+      "player_id": "00-0039732",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Passing Yds",
+      "line": 230.0,
+      "projected": 230.0,
+      "model_over_prob": 0.512,
+      "ladder": [
+        {
+          "line": 150.0,
+          "over_prob": 0.768,
+          "over_prob_raw": 0.823
+        },
+        {
+          "line": 175.0,
+          "over_prob": 0.695,
+          "over_prob_raw": 0.738
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.614,
+          "over_prob_raw": 0.636
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.529,
+          "over_prob_raw": 0.523
+        },
+        {
+          "line": 250.0,
+          "over_prob": 0.443,
+          "over_prob_raw": 0.408
+        },
+        {
+          "line": 275.0,
+          "over_prob": 0.358,
+          "over_prob_raw": 0.301
+        },
+        {
+          "line": 300.0,
+          "over_prob": 0.279,
+          "over_prob_raw": 0.208
+        }
+      ],
+      "model_over_prob_raw": 0.5,
+      "actual_value": 311.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Bo Nix",
+      "player_id": "00-0039732",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Passing TDs",
+      "line": 1.5,
+      "projected": 1.6,
+      "model_over_prob": 0.478,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Bo Nix",
+      "player_id": "00-0039732",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Completions",
+      "line": 20.5,
+      "projected": 20.4,
+      "model_over_prob": 0.495,
+      "actual_value": 28.0,
+      "hit": true
+    },
+    {
+      "section": "Passing",
+      "player": "Bo Nix",
+      "player_id": "00-0039732",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Pass Attempts",
+      "line": 32.5,
+      "projected": 32.6,
+      "model_over_prob": 0.502,
+      "actual_value": 46.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Bo Nix",
+      "player_id": "00-0039732",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Rushing Yds",
+      "line": 14.0,
+      "projected": 13.9,
+      "model_over_prob": 0.41,
+      "model_over_prob_raw": 0.366,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Jonah Coleman",
+      "player_id": "00-0041496",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Rushing Yds",
+      "line": 55.0,
+      "projected": 55.0,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 40.0,
+          "over_prob": 0.687,
+          "over_prob_raw": 0.729
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.607,
+          "over_prob_raw": 0.626
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.507,
+          "over_prob_raw": 0.494
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.419,
+          "over_prob_raw": 0.377
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.367,
+          "over_prob_raw": 0.311
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.325,
+          "over_prob_raw": 0.261
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.288,
+          "over_prob_raw": 0.218
+        }
+      ],
+      "model_over_prob_raw": 0.377,
+      "actual_value": 30.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Jonah Coleman",
+      "player_id": "00-0041496",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Carries",
+      "line": 14.0,
+      "projected": 14.2,
+      "model_over_prob": 0.43,
+      "actual_value": 10.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Jonah Coleman",
+      "player_id": "00-0041496",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Anytime TD",
+      "model_prob": 0.614,
+      "trailing_n": 8,
+      "opp_per_gm": 18.8,
+      "dk_odds": -115,
+      "dk_implied_prob": 0.5349,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Jonah Coleman",
+      "player_id": "00-0041496",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Rush + Rec Yds",
+      "line": 78.5,
+      "projected": 78.7,
+      "model_over_prob": 0.437,
+      "ladder": [
+        {
+          "line": 65.0,
+          "over_prob": 0.624,
+          "over_prob_raw": 0.649
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.55,
+          "over_prob_raw": 0.551
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.478,
+          "over_prob_raw": 0.454
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.423,
+          "over_prob_raw": 0.382
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.38,
+          "over_prob_raw": 0.328
+        },
+        {
+          "line": 90.0,
+          "over_prob": 0.342,
+          "over_prob_raw": 0.281
+        },
+        {
+          "line": 95.0,
+          "over_prob": 0.309,
+          "over_prob_raw": 0.242
+        }
+      ],
+      "model_over_prob_raw": 0.401,
+      "actual_value": 52.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jonah Coleman",
+      "player_id": "00-0041496",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Receiving Yds",
+      "line": 27.5,
+      "projected": 27.5,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 10.0,
+          "over_prob": 0.763,
+          "over_prob_raw": 0.818
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.686,
+          "over_prob_raw": 0.727
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.588,
+          "over_prob_raw": 0.601
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.467,
+          "over_prob_raw": 0.44
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.382,
+          "over_prob_raw": 0.33
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.328,
+          "over_prob_raw": 0.264
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.284,
+          "over_prob_raw": 0.214
+        }
+      ],
+      "model_over_prob_raw": 0.374,
+      "actual_value": 22.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jonah Coleman",
+      "player_id": "00-0041496",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Receptions",
+      "line": 3.0,
+      "projected": 3.0,
+      "model_over_prob": 0.352,
+      "actual_value": 3.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "RJ Harvey",
+      "player_id": "00-0040730",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Rushing Yds",
+      "line": 15.5,
+      "projected": 15.7,
+      "model_over_prob": 0.421,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.619,
+          "over_prob_raw": 0.642
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.521,
+          "over_prob_raw": 0.512
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.429,
+          "over_prob_raw": 0.39
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.374,
+          "over_prob_raw": 0.32
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.33,
+          "over_prob_raw": 0.267
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.292,
+          "over_prob_raw": 0.223
+        }
+      ],
+      "model_over_prob_raw": 0.38,
+      "actual_value": 33.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "RJ Harvey",
+      "player_id": "00-0040730",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Carries",
+      "line": 4.0,
+      "projected": 3.9,
+      "model_over_prob": 0.4,
+      "actual_value": 8.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "RJ Harvey",
+      "player_id": "00-0040730",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Anytime TD",
+      "model_prob": 0.293,
+      "trailing_n": 8,
+      "opp_per_gm": 9.4,
+      "dk_odds": 180,
+      "dk_implied_prob": 0.3571,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "RJ Harvey",
+      "player_id": "00-0040730",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Rush + Rec Yds",
+      "line": 49.5,
+      "projected": 49.3,
+      "model_over_prob": 0.432,
+      "ladder": [
+        {
+          "line": 35.0,
+          "over_prob": 0.632,
+          "over_prob_raw": 0.659
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.56,
+          "over_prob_raw": 0.564
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.486,
+          "over_prob_raw": 0.465
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.427,
+          "over_prob_raw": 0.388
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.384,
+          "over_prob_raw": 0.333
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.347,
+          "over_prob_raw": 0.287
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.312,
+          "over_prob_raw": 0.246
+        }
+      ],
+      "model_over_prob_raw": 0.394,
+      "actual_value": 82.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "RJ Harvey",
+      "player_id": "00-0040730",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Receiving Yds",
+      "line": 40.0,
+      "projected": 40.2,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 25.0,
+          "over_prob": 0.731,
+          "over_prob_raw": 0.781
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.645,
+          "over_prob_raw": 0.676
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.535,
+          "over_prob_raw": 0.531
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.42,
+          "over_prob_raw": 0.379
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.356,
+          "over_prob_raw": 0.298
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.307,
+          "over_prob_raw": 0.24
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.267,
+          "over_prob_raw": 0.195
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": 49.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "RJ Harvey",
+      "player_id": "00-0040730",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Receptions",
+      "line": 4.0,
+      "projected": 4.0,
+      "model_over_prob": 0.37,
+      "actual_value": 5.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Pat Bryant",
+      "player_id": "00-0040134",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Receiving Yds",
+      "line": 51.0,
+      "projected": 50.9,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 35.0,
+          "over_prob": 0.741,
+          "over_prob_raw": 0.793
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.658,
+          "over_prob_raw": 0.692
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.551,
+          "over_prob_raw": 0.552
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.433,
+          "over_prob_raw": 0.395
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.363,
+          "over_prob_raw": 0.307
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.313,
+          "over_prob_raw": 0.247
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.271,
+          "over_prob_raw": 0.2
+        }
+      ],
+      "model_over_prob_raw": 0.372,
+      "actual_value": 131.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Pat Bryant",
+      "player_id": "00-0040134",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Receptions",
+      "line": 4.0,
+      "projected": 3.8,
+      "model_over_prob": 0.337,
+      "actual_value": 10.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Pat Bryant",
+      "player_id": "00-0040134",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Anytime TD",
+      "model_prob": 0.292,
+      "trailing_n": 8,
+      "opp_per_gm": 5.5,
+      "dk_odds": 210,
+      "dk_implied_prob": 0.3226,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Jaylen Waddle",
+      "player_id": "00-0036613",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Receiving Yds",
+      "line": 40.5,
+      "projected": 40.7,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 25.0,
+          "over_prob": 0.738,
+          "over_prob_raw": 0.789
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.654,
+          "over_prob_raw": 0.687
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.546,
+          "over_prob_raw": 0.546
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.429,
+          "over_prob_raw": 0.39
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.361,
+          "over_prob_raw": 0.304
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.311,
+          "over_prob_raw": 0.244
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.27,
+          "over_prob_raw": 0.199
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": 49.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Jaylen Waddle",
+      "player_id": "00-0036613",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.4,
+      "model_over_prob": 0.421,
+      "actual_value": 5.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Jaylen Waddle",
+      "player_id": "00-0036613",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Anytime TD",
+      "model_prob": 0.204,
+      "trailing_n": 8,
+      "opp_per_gm": 5.9,
+      "dk_odds": 245,
+      "dk_implied_prob": 0.2899,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Courtland Sutton",
+      "player_id": "00-0034348",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Receiving Yds",
+      "line": 29.5,
+      "projected": 29.5,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.72,
+          "over_prob_raw": 0.768
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.63,
+          "over_prob_raw": 0.657
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.516,
+          "over_prob_raw": 0.506
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.409,
+          "over_prob_raw": 0.364
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.348,
+          "over_prob_raw": 0.288
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.3,
+          "over_prob_raw": 0.232
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.261,
+          "over_prob_raw": 0.189
+        }
+      ],
+      "model_over_prob_raw": 0.374,
+      "actual_value": 8.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Courtland Sutton",
+      "player_id": "00-0034348",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.5,
+      "model_over_prob": 0.443,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Courtland Sutton",
+      "player_id": "00-0034348",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Anytime TD",
+      "model_prob": 0.163,
+      "trailing_n": 8,
+      "opp_per_gm": 4.8,
+      "dk_odds": 330,
+      "dk_implied_prob": 0.2326,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Evan Engram",
+      "player_id": "00-0033881",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Receiving Yds",
+      "line": 22.5,
+      "projected": 22.4,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.762,
+          "over_prob_raw": 0.816
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.684,
+          "over_prob_raw": 0.725
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.585,
+          "over_prob_raw": 0.598
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.465,
+          "over_prob_raw": 0.437
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.381,
+          "over_prob_raw": 0.329
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.327,
+          "over_prob_raw": 0.263
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.283,
+          "over_prob_raw": 0.213
+        }
+      ],
+      "model_over_prob_raw": 0.372,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Evan Engram",
+      "player_id": "00-0033881",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Receptions",
+      "line": 2.0,
+      "projected": 1.9,
+      "model_over_prob": 0.302,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Evan Engram",
+      "player_id": "00-0033881",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Anytime TD",
+      "model_prob": 0.147,
+      "trailing_n": 8,
+      "opp_per_gm": 3.4,
+      "dk_odds": 400,
+      "dk_implied_prob": 0.2,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Wil Lutz",
+      "player_id": "00-0032569",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.495,
+      "actual_value": 4.0,
+      "hit": true
+    },
+    {
+      "section": "Kicking",
+      "player": "Wil Lutz",
+      "player_id": "00-0032569",
+      "team": "DEN",
+      "opp": "BUF",
+      "market": "Kicking Points",
+      "line": 7.5,
+      "projected": 7.4,
+      "model_over_prob": 0.464,
+      "actual_value": 12.0,
+      "hit": true
+    }
+  ]
 }

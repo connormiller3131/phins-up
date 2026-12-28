@@ -13,6 +13,1663 @@
   "qb_out_diff": 0.0,
   "win_prob_model": "elo+qb1",
   "market_home_prob": 0.4193,
-  "graded": false,
-  "actual": null
+  "graded": true,
+  "actual": {
+    "away_score": 16,
+    "home_score": 6,
+    "winner": "CAR",
+    "model_pick": "PIT",
+    "model_correct": false,
+    "market_pick": "CAR",
+    "market_correct": true
+  },
+  "graded_at": "2026-12-28T15:55:59",
+  "props_graded": [
+    {
+      "section": "Passing",
+      "player": "Bryce Young",
+      "player_id": "00-0039150",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Passing Yds",
+      "line": 251.0,
+      "projected": 250.9,
+      "model_over_prob": 0.512,
+      "ladder": [
+        {
+          "line": 175.0,
+          "over_prob": 0.757,
+          "over_prob_raw": 0.811
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.682,
+          "over_prob_raw": 0.723
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.6,
+          "over_prob_raw": 0.618
+        },
+        {
+          "line": 250.0,
+          "over_prob": 0.515,
+          "over_prob_raw": 0.504
+        },
+        {
+          "line": 275.0,
+          "over_prob": 0.429,
+          "over_prob_raw": 0.39
+        },
+        {
+          "line": 300.0,
+          "over_prob": 0.344,
+          "over_prob_raw": 0.284
+        },
+        {
+          "line": 325.0,
+          "over_prob": 0.267,
+          "over_prob_raw": 0.195
+        }
+      ],
+      "model_over_prob_raw": 0.5,
+      "actual_value": 172.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Bryce Young",
+      "player_id": "00-0039150",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Passing TDs",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.503,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Bryce Young",
+      "player_id": "00-0039150",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Completions",
+      "line": 22.0,
+      "projected": 22.1,
+      "model_over_prob": 0.506,
+      "actual_value": 18.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Bryce Young",
+      "player_id": "00-0039150",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Pass Attempts",
+      "line": 32.5,
+      "projected": 32.5,
+      "model_over_prob": 0.501,
+      "actual_value": 34.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Bryce Young",
+      "player_id": "00-0039150",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Rushing Yds",
+      "line": 3.0,
+      "projected": 2.8,
+      "model_over_prob": 0.408,
+      "model_over_prob_raw": 0.363,
+      "actual_value": 24.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Chuba Hubbard",
+      "player_id": "00-0036555",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Rushing Yds",
+      "line": 93.0,
+      "projected": 92.9,
+      "model_over_prob": 0.418,
+      "ladder": [
+        {
+          "line": 80.0,
+          "over_prob": 0.654,
+          "over_prob_raw": 0.687
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.568,
+          "over_prob_raw": 0.575
+        },
+        {
+          "line": 90.0,
+          "over_prob": 0.467,
+          "over_prob_raw": 0.44
+        },
+        {
+          "line": 95.0,
+          "over_prob": 0.395,
+          "over_prob_raw": 0.346
+        },
+        {
+          "line": 100.0,
+          "over_prob": 0.349,
+          "over_prob_raw": 0.289
+        },
+        {
+          "line": 105.0,
+          "over_prob": 0.308,
+          "over_prob_raw": 0.241
+        },
+        {
+          "line": 110.0,
+          "over_prob": 0.274,
+          "over_prob_raw": 0.203
+        }
+      ],
+      "model_over_prob_raw": 0.376,
+      "actual_value": 124.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Chuba Hubbard",
+      "player_id": "00-0036555",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Carries",
+      "line": 20.0,
+      "projected": 20.2,
+      "model_over_prob": 0.435,
+      "actual_value": 27.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Chuba Hubbard",
+      "player_id": "00-0036555",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Anytime TD",
+      "model_prob": 0.745,
+      "trailing_n": 8,
+      "opp_per_gm": 26.8,
+      "dk_odds": -180,
+      "dk_implied_prob": 0.6429,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Chuba Hubbard",
+      "player_id": "00-0036555",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Rush + Rec Yds",
+      "line": 121.5,
+      "projected": 121.7,
+      "model_over_prob": 0.437,
+      "ladder": [
+        {
+          "line": 105.0,
+          "over_prob": 0.666,
+          "over_prob_raw": 0.702
+        },
+        {
+          "line": 110.0,
+          "over_prob": 0.596,
+          "over_prob_raw": 0.612
+        },
+        {
+          "line": 115.0,
+          "over_prob": 0.519,
+          "over_prob_raw": 0.51
+        },
+        {
+          "line": 120.0,
+          "over_prob": 0.452,
+          "over_prob_raw": 0.42
+        },
+        {
+          "line": 125.0,
+          "over_prob": 0.406,
+          "over_prob_raw": 0.36
+        },
+        {
+          "line": 130.0,
+          "over_prob": 0.365,
+          "over_prob_raw": 0.309
+        },
+        {
+          "line": 135.0,
+          "over_prob": 0.329,
+          "over_prob_raw": 0.265
+        }
+      ],
+      "model_over_prob_raw": 0.401,
+      "actual_value": 137.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Chuba Hubbard",
+      "player_id": "00-0036555",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Receiving Yds",
+      "line": 30.0,
+      "projected": 29.9,
+      "model_over_prob": 0.414,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.725,
+          "over_prob_raw": 0.774
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.637,
+          "over_prob_raw": 0.666
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.525,
+          "over_prob_raw": 0.518
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.414,
+          "over_prob_raw": 0.371
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.353,
+          "over_prob_raw": 0.294
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.303,
+          "over_prob_raw": 0.235
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.264,
+          "over_prob_raw": 0.192
+        }
+      ],
+      "model_over_prob_raw": 0.371,
+      "actual_value": 13.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Chuba Hubbard",
+      "player_id": "00-0036555",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.3,
+      "model_over_prob": 0.402,
+      "actual_value": 2.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Jonathon Brooks",
+      "player_id": "00-0039344",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Rushing Yds",
+      "line": 16.0,
+      "projected": 16.1,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.625,
+          "over_prob_raw": 0.65
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.528,
+          "over_prob_raw": 0.522
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.434,
+          "over_prob_raw": 0.397
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.377,
+          "over_prob_raw": 0.324
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.334,
+          "over_prob_raw": 0.271
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.295,
+          "over_prob_raw": 0.226
+        }
+      ],
+      "model_over_prob_raw": 0.378,
+      "actual_value": 25.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Jonathon Brooks",
+      "player_id": "00-0039344",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Carries",
+      "line": 4.5,
+      "projected": 4.4,
+      "model_over_prob": 0.407,
+      "actual_value": 6.0,
+      "hit": true
+    },
+    {
+      "section": "Rushing",
+      "player": "Jonathon Brooks",
+      "player_id": "00-0039344",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Anytime TD",
+      "model_prob": 0.164,
+      "trailing_n": 8,
+      "opp_per_gm": 6.0,
+      "dk_odds": 600,
+      "dk_implied_prob": 0.1429,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Jonathon Brooks",
+      "player_id": "00-0039344",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Rush + Rec Yds",
+      "line": 28.5,
+      "projected": 28.5,
+      "model_over_prob": 0.435,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.623,
+          "over_prob_raw": 0.647
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.548,
+          "over_prob_raw": 0.548
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.474,
+          "over_prob_raw": 0.45
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.42,
+          "over_prob_raw": 0.379
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.379,
+          "over_prob_raw": 0.326
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.341,
+          "over_prob_raw": 0.28
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.307,
+          "over_prob_raw": 0.24
+        }
+      ],
+      "model_over_prob_raw": 0.398,
+      "actual_value": 25.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jonathon Brooks",
+      "player_id": "00-0039344",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Receiving Yds",
+      "line": 12.0,
+      "projected": 12.1,
+      "model_over_prob": 0.418,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.579,
+          "over_prob_raw": 0.59
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.457,
+          "over_prob_raw": 0.427
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.377,
+          "over_prob_raw": 0.324
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.324,
+          "over_prob_raw": 0.26
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.28,
+          "over_prob_raw": 0.21
+        }
+      ],
+      "model_over_prob_raw": 0.376,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jonathon Brooks",
+      "player_id": "00-0039344",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Receptions",
+      "line": 1.0,
+      "projected": 1.2,
+      "model_over_prob": 0.339,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Tetairoa McMillan",
+      "player_id": "00-0040124",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Receiving Yds",
+      "line": 65.5,
+      "projected": 65.6,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 50.0,
+          "over_prob": 0.737,
+          "over_prob_raw": 0.788
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.653,
+          "over_prob_raw": 0.686
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.545,
+          "over_prob_raw": 0.544
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.428,
+          "over_prob_raw": 0.389
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.36,
+          "over_prob_raw": 0.303
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.31,
+          "over_prob_raw": 0.243
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.269,
+          "over_prob_raw": 0.198
+        }
+      ],
+      "model_over_prob_raw": 0.377,
+      "actual_value": 117.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Tetairoa McMillan",
+      "player_id": "00-0040124",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Receptions",
+      "line": 4.5,
+      "projected": 4.7,
+      "model_over_prob": 0.477,
+      "actual_value": 10.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Tetairoa McMillan",
+      "player_id": "00-0040124",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Anytime TD",
+      "model_prob": 0.31,
+      "trailing_n": 8,
+      "opp_per_gm": 7.6,
+      "dk_odds": 145,
+      "dk_implied_prob": 0.4082,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jalen Coker",
+      "player_id": "00-0039491",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Receiving Yds",
+      "line": 44.5,
+      "projected": 44.3,
+      "model_over_prob": 0.413,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.715,
+          "over_prob_raw": 0.763
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.626,
+          "over_prob_raw": 0.651
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.51,
+          "over_prob_raw": 0.498
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.405,
+          "over_prob_raw": 0.359
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.345,
+          "over_prob_raw": 0.285
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.298,
+          "over_prob_raw": 0.23
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.259,
+          "over_prob_raw": 0.187
+        }
+      ],
+      "model_over_prob_raw": 0.369,
+      "actual_value": 38.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jalen Coker",
+      "player_id": "00-0039491",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Receptions",
+      "line": 3.5,
+      "projected": 3.5,
+      "model_over_prob": 0.442,
+      "actual_value": 5.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Jalen Coker",
+      "player_id": "00-0039491",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Anytime TD",
+      "model_prob": 0.189,
+      "trailing_n": 8,
+      "opp_per_gm": 6.0,
+      "dk_odds": 245,
+      "dk_implied_prob": 0.2899,
+      "actual_scored": true,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "John Metchie III",
+      "player_id": "00-0037614",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Receiving Yds",
+      "line": 21.5,
+      "projected": 21.6,
+      "model_over_prob": 0.419,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.752,
+          "over_prob_raw": 0.805
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.671,
+          "over_prob_raw": 0.709
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.569,
+          "over_prob_raw": 0.576
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.447,
+          "over_prob_raw": 0.414
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.371,
+          "over_prob_raw": 0.317
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.32,
+          "over_prob_raw": 0.255
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.277,
+          "over_prob_raw": 0.206
+        }
+      ],
+      "model_over_prob_raw": 0.377,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "John Metchie III",
+      "player_id": "00-0037614",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Receptions",
+      "line": 2.0,
+      "projected": 1.9,
+      "model_over_prob": 0.297,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "John Metchie III",
+      "player_id": "00-0037614",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Anytime TD",
+      "model_prob": 0.126,
+      "trailing_n": 8,
+      "opp_per_gm": 2.5,
+      "dk_odds": 850,
+      "dk_implied_prob": 0.1053,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Tommy Tremble",
+      "player_id": "00-0037005",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Receiving Yds",
+      "line": 34.0,
+      "projected": 33.9,
+      "model_over_prob": 0.416,
+      "ladder": [
+        {
+          "line": 20.0,
+          "over_prob": 0.71,
+          "over_prob_raw": 0.757
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.619,
+          "over_prob_raw": 0.642
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.503,
+          "over_prob_raw": 0.488
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.4,
+          "over_prob_raw": 0.353
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.342,
+          "over_prob_raw": 0.281
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.295,
+          "over_prob_raw": 0.226
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.256,
+          "over_prob_raw": 0.184
+        }
+      ],
+      "model_over_prob_raw": 0.373,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Tommy Tremble",
+      "player_id": "00-0037005",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Receptions",
+      "line": 3.0,
+      "projected": 3.1,
+      "model_over_prob": 0.365,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Tommy Tremble",
+      "player_id": "00-0037005",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Anytime TD",
+      "model_prob": 0.195,
+      "trailing_n": 8,
+      "opp_per_gm": 4.5,
+      "dk_odds": 250,
+      "dk_implied_prob": 0.2857,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Ryan Fitzgerald",
+      "player_id": "00-0040279",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.6,
+      "model_over_prob": 0.47,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Ryan Fitzgerald",
+      "player_id": "00-0040279",
+      "team": "CAR",
+      "opp": "PIT",
+      "market": "Kicking Points",
+      "line": 7.0,
+      "projected": 7.1,
+      "model_over_prob": 0.482,
+      "actual_value": 4.0,
+      "hit": false
+    },
+    {
+      "section": "Passing",
+      "player": "Mason Rudolph",
+      "player_id": "00-0034771",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Passing Yds",
+      "line": 139.5,
+      "projected": 139.4,
+      "model_over_prob": 0.511,
+      "ladder": [
+        {
+          "line": 75.0,
+          "over_prob": 0.724,
+          "over_prob_raw": 0.773
+        },
+        {
+          "line": 100.0,
+          "over_prob": 0.645,
+          "over_prob_raw": 0.676
+        },
+        {
+          "line": 125.0,
+          "over_prob": 0.561,
+          "over_prob_raw": 0.566
+        },
+        {
+          "line": 150.0,
+          "over_prob": 0.475,
+          "over_prob_raw": 0.451
+        },
+        {
+          "line": 175.0,
+          "over_prob": 0.39,
+          "over_prob_raw": 0.34
+        },
+        {
+          "line": 200.0,
+          "over_prob": 0.308,
+          "over_prob_raw": 0.241
+        },
+        {
+          "line": 225.0,
+          "over_prob": 0.233,
+          "over_prob_raw": 0.16
+        }
+      ],
+      "model_over_prob_raw": 0.499,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Passing",
+      "player": "Mason Rudolph",
+      "player_id": "00-0034771",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Passing TDs",
+      "line": 0.5,
+      "projected": 0.5,
+      "model_over_prob": 0.406,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Passing",
+      "player": "Mason Rudolph",
+      "player_id": "00-0034771",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Completions",
+      "line": 12.5,
+      "projected": 12.7,
+      "model_over_prob": 0.51,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Passing",
+      "player": "Mason Rudolph",
+      "player_id": "00-0034771",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Pass Attempts",
+      "line": 20.0,
+      "projected": 19.8,
+      "model_over_prob": 0.492,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Mason Rudolph",
+      "player_id": "00-0034771",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Rushing Yds",
+      "line": 7.0,
+      "projected": 6.8,
+      "model_over_prob": 0.408,
+      "model_over_prob_raw": 0.363,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Rushing",
+      "player": "Jaylen Warren",
+      "player_id": "00-0037228",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Rushing Yds",
+      "line": 54.5,
+      "projected": 54.6,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 40.0,
+          "over_prob": 0.68,
+          "over_prob_raw": 0.72
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.6,
+          "over_prob_raw": 0.617
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.499,
+          "over_prob_raw": 0.483
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.413,
+          "over_prob_raw": 0.37
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.363,
+          "over_prob_raw": 0.307
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.322,
+          "over_prob_raw": 0.257
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.285,
+          "over_prob_raw": 0.215
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": 23.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Jaylen Warren",
+      "player_id": "00-0037228",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Carries",
+      "line": 13.5,
+      "projected": 13.6,
+      "model_over_prob": 0.427,
+      "actual_value": 13.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Jaylen Warren",
+      "player_id": "00-0037228",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Anytime TD",
+      "model_prob": 0.327,
+      "trailing_n": 8,
+      "opp_per_gm": 17.8,
+      "dk_odds": 120,
+      "dk_implied_prob": 0.4545,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Jaylen Warren",
+      "player_id": "00-0037228",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Rush + Rec Yds",
+      "line": 71.0,
+      "projected": 70.9,
+      "model_over_prob": 0.433,
+      "ladder": [
+        {
+          "line": 55.0,
+          "over_prob": 0.655,
+          "over_prob_raw": 0.688
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.585,
+          "over_prob_raw": 0.597
+        },
+        {
+          "line": 65.0,
+          "over_prob": 0.508,
+          "over_prob_raw": 0.495
+        },
+        {
+          "line": 70.0,
+          "over_prob": 0.443,
+          "over_prob_raw": 0.409
+        },
+        {
+          "line": 75.0,
+          "over_prob": 0.398,
+          "over_prob_raw": 0.35
+        },
+        {
+          "line": 80.0,
+          "over_prob": 0.359,
+          "over_prob_raw": 0.302
+        },
+        {
+          "line": 85.0,
+          "over_prob": 0.323,
+          "over_prob_raw": 0.258
+        }
+      ],
+      "model_over_prob_raw": 0.396,
+      "actual_value": 31.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jaylen Warren",
+      "player_id": "00-0037228",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Receiving Yds",
+      "line": 19.5,
+      "projected": 19.5,
+      "model_over_prob": 0.417,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.72,
+          "over_prob_raw": 0.768
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.63,
+          "over_prob_raw": 0.656
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.516,
+          "over_prob_raw": 0.505
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.409,
+          "over_prob_raw": 0.364
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.348,
+          "over_prob_raw": 0.288
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.3,
+          "over_prob_raw": 0.232
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.261,
+          "over_prob_raw": 0.189
+        }
+      ],
+      "model_over_prob_raw": 0.374,
+      "actual_value": 8.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Jaylen Warren",
+      "player_id": "00-0037228",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.5,
+      "model_over_prob": 0.428,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Rico Dowdle",
+      "player_id": "00-0036139",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Rushing Yds",
+      "line": 31.5,
+      "projected": 31.6,
+      "model_over_prob": 0.42,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.707,
+          "over_prob_raw": 0.753
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.634,
+          "over_prob_raw": 0.662
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.54,
+          "over_prob_raw": 0.537
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.443,
+          "over_prob_raw": 0.409
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.383,
+          "over_prob_raw": 0.331
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.337,
+          "over_prob_raw": 0.275
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.299,
+          "over_prob_raw": 0.231
+        }
+      ],
+      "model_over_prob_raw": 0.379,
+      "actual_value": 20.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Rico Dowdle",
+      "player_id": "00-0036139",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Carries",
+      "line": 8.0,
+      "projected": 7.8,
+      "model_over_prob": 0.393,
+      "actual_value": 7.0,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Rico Dowdle",
+      "player_id": "00-0036139",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Anytime TD",
+      "model_prob": 0.209,
+      "trailing_n": 8,
+      "opp_per_gm": 10.9,
+      "dk_odds": 255,
+      "dk_implied_prob": 0.2817,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Rushing",
+      "player": "Rico Dowdle",
+      "player_id": "00-0036139",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Rush + Rec Yds",
+      "line": 44.5,
+      "projected": 44.5,
+      "model_over_prob": 0.435,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.635,
+          "over_prob_raw": 0.663
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.563,
+          "over_prob_raw": 0.568
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.489,
+          "over_prob_raw": 0.469
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.43,
+          "over_prob_raw": 0.391
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.387,
+          "over_prob_raw": 0.336
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.349,
+          "over_prob_raw": 0.289
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.313,
+          "over_prob_raw": 0.247
+        }
+      ],
+      "model_over_prob_raw": 0.398,
+      "actual_value": 31.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Rico Dowdle",
+      "player_id": "00-0036139",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Receiving Yds",
+      "line": 16.0,
+      "projected": 16.1,
+      "model_over_prob": 0.418,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.662,
+          "over_prob_raw": 0.697
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.555,
+          "over_prob_raw": 0.557
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.436,
+          "over_prob_raw": 0.399
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.366,
+          "over_prob_raw": 0.31
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.315,
+          "over_prob_raw": 0.249
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.273,
+          "over_prob_raw": 0.202
+        }
+      ],
+      "model_over_prob_raw": 0.376,
+      "actual_value": 11.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Rico Dowdle",
+      "player_id": "00-0036139",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Receptions",
+      "line": 2.5,
+      "projected": 2.3,
+      "model_over_prob": 0.396,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "DK Metcalf",
+      "player_id": "00-0035640",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Receiving Yds",
+      "line": 43.0,
+      "projected": 42.9,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 30.0,
+          "over_prob": 0.693,
+          "over_prob_raw": 0.736
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.597,
+          "over_prob_raw": 0.613
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.477,
+          "over_prob_raw": 0.453
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.387,
+          "over_prob_raw": 0.336
+        },
+        {
+          "line": 50.0,
+          "over_prob": 0.332,
+          "over_prob_raw": 0.269
+        },
+        {
+          "line": 55.0,
+          "over_prob": 0.287,
+          "over_prob_raw": 0.217
+        },
+        {
+          "line": 60.0,
+          "over_prob": 0.25,
+          "over_prob_raw": 0.177
+        }
+      ],
+      "model_over_prob_raw": 0.372,
+      "actual_value": 47.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "DK Metcalf",
+      "player_id": "00-0035640",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Receptions",
+      "line": 3.0,
+      "projected": 3.1,
+      "model_over_prob": 0.374,
+      "actual_value": 4.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "DK Metcalf",
+      "player_id": "00-0035640",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Anytime TD",
+      "model_prob": 0.166,
+      "trailing_n": 8,
+      "opp_per_gm": 5.8,
+      "dk_odds": 255,
+      "dk_implied_prob": 0.2817,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Germie Bernard",
+      "player_id": "00-0041489",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Receiving Yds",
+      "line": 32.0,
+      "projected": 31.8,
+      "model_over_prob": 0.413,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.754,
+          "over_prob_raw": 0.808
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.674,
+          "over_prob_raw": 0.713
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.573,
+          "over_prob_raw": 0.582
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.452,
+          "over_prob_raw": 0.42
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.374,
+          "over_prob_raw": 0.32
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.322,
+          "over_prob_raw": 0.257
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.279,
+          "over_prob_raw": 0.208
+        }
+      ],
+      "model_over_prob_raw": 0.37,
+      "actual_value": 53.0,
+      "hit": true
+    },
+    {
+      "section": "Receiving",
+      "player": "Germie Bernard",
+      "player_id": "00-0041489",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Receptions",
+      "line": 3.0,
+      "projected": 3.1,
+      "model_over_prob": 0.379,
+      "actual_value": 3.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Germie Bernard",
+      "player_id": "00-0041489",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Anytime TD",
+      "model_prob": 0.119,
+      "trailing_n": 8,
+      "opp_per_gm": 5.2,
+      "dk_odds": 500,
+      "dk_implied_prob": 0.1667,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Michael Pittman",
+      "player_id": "00-0036252",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Receiving Yds",
+      "line": 20.0,
+      "projected": 19.9,
+      "model_over_prob": 0.415,
+      "ladder": [
+        {
+          "line": 5.0,
+          "over_prob": 0.726,
+          "over_prob_raw": 0.775
+        },
+        {
+          "line": 10.0,
+          "over_prob": 0.638,
+          "over_prob_raw": 0.667
+        },
+        {
+          "line": 15.0,
+          "over_prob": 0.526,
+          "over_prob_raw": 0.519
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.415,
+          "over_prob_raw": 0.372
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.353,
+          "over_prob_raw": 0.294
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.304,
+          "over_prob_raw": 0.236
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.264,
+          "over_prob_raw": 0.192
+        }
+      ],
+      "model_over_prob_raw": 0.372,
+      "actual_value": 4.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Michael Pittman",
+      "player_id": "00-0036252",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Receptions",
+      "line": 2.0,
+      "projected": 2.0,
+      "model_over_prob": 0.316,
+      "actual_value": 1.0,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Michael Pittman",
+      "player_id": "00-0036252",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Anytime TD",
+      "model_prob": 0.1,
+      "trailing_n": 8,
+      "opp_per_gm": 3.0,
+      "actual_scored": false,
+      "hit": false
+    },
+    {
+      "section": "Receiving",
+      "player": "Pat Freiermuth",
+      "player_id": "00-0036894",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Receiving Yds",
+      "line": 29.5,
+      "projected": 29.3,
+      "model_over_prob": 0.413,
+      "ladder": [
+        {
+          "line": 15.0,
+          "over_prob": 0.716,
+          "over_prob_raw": 0.764
+        },
+        {
+          "line": 20.0,
+          "over_prob": 0.627,
+          "over_prob_raw": 0.653
+        },
+        {
+          "line": 25.0,
+          "over_prob": 0.512,
+          "over_prob_raw": 0.5
+        },
+        {
+          "line": 30.0,
+          "over_prob": 0.406,
+          "over_prob_raw": 0.36
+        },
+        {
+          "line": 35.0,
+          "over_prob": 0.346,
+          "over_prob_raw": 0.286
+        },
+        {
+          "line": 40.0,
+          "over_prob": 0.298,
+          "over_prob_raw": 0.23
+        },
+        {
+          "line": 45.0,
+          "over_prob": 0.259,
+          "over_prob_raw": 0.187
+        }
+      ],
+      "model_over_prob_raw": 0.37,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Pat Freiermuth",
+      "player_id": "00-0036894",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Receptions",
+      "line": 3.0,
+      "projected": 2.9,
+      "model_over_prob": 0.325,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Receiving",
+      "player": "Pat Freiermuth",
+      "player_id": "00-0036894",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Anytime TD",
+      "model_prob": 0.173,
+      "trailing_n": 8,
+      "opp_per_gm": 4.4,
+      "dk_odds": 310,
+      "dk_implied_prob": 0.2439,
+      "actual_value": null,
+      "hit": null
+    },
+    {
+      "section": "Kicking",
+      "player": "Chris Boswell",
+      "player_id": "00-0031136",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "FG Made",
+      "line": 1.5,
+      "projected": 1.7,
+      "model_over_prob": 0.507,
+      "actual_value": 0.0,
+      "hit": false
+    },
+    {
+      "section": "Kicking",
+      "player": "Chris Boswell",
+      "player_id": "00-0031136",
+      "team": "PIT",
+      "opp": "CAR",
+      "market": "Kicking Points",
+      "line": 7.0,
+      "projected": 6.9,
+      "model_over_prob": 0.457,
+      "actual_value": 0.0,
+      "hit": false
+    }
+  ]
 }
